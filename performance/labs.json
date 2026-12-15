@@ -88,5 +88,50 @@
     "license": "MIT",
     "status": "unverified",
     "lessonId": null
+  },
+  {
+    "id": "performance-local-demo-server",
+    "path": "performance/labs/local-demo-server",
+    "language": "javascript",
+    "runCommand": "node --test server.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-k6-smoke",
+    "path": "performance/labs/k6-smoke",
+    "language": "javascript",
+    "runCommand": "k6 run smoke.js",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-k6-checks-thresholds",
+    "path": "performance/labs/k6-checks-thresholds",
+    "language": "javascript",
+    "runCommand": "k6 run checks.js",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-k6-scenarios-executors",
+    "path": "performance/labs/k6-scenarios-executors",
+    "language": "javascript",
+    "runCommand": "k6 run scenarios.js",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-k6-parameterization",
+    "path": "performance/labs/k6-parameterization",
+    "language": "javascript",
+    "runCommand": "k6 run data.js",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
   }
 ]
