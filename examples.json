@@ -223,5 +223,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-141-shadow-dom-locators",
+    "academy": "playwright",
+    "lessonId": 141,
+    "path": "playwright/lessons/141-shadow-dom-locators",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-142-keyboard-and-pointer-interactions",
+    "academy": "playwright",
+    "lessonId": 142,
+    "path": "playwright/lessons/142-keyboard-and-pointer-interactions",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-143-date-timezone-and-locale-testing",
+    "academy": "playwright",
+    "lessonId": 143,
+    "path": "playwright/lessons/143-date-timezone-and-locale-testing",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-144-permissions-and-browser-settings",
+    "academy": "playwright",
+    "lessonId": 144,
+    "path": "playwright/lessons/144-permissions-and-browser-settings",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-145-api-setup-for-ui-tests",
+    "academy": "playwright",
+    "lessonId": 145,
+    "path": "playwright/lessons/145-api-setup-for-ui-tests",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
