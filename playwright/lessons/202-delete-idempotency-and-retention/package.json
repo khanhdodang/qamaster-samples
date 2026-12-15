@@ -1,0 +1,13 @@
+{
+  "name": "qamaster-playwright-lesson-202",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA Masterclass lesson 202: DELETE idempotency and retention",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
