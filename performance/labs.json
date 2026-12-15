@@ -43,5 +43,50 @@
     "license": "MIT",
     "status": "unverified",
     "lessonId": null
+  },
+  {
+    "id": "performance-load-profiles",
+    "path": "performance/labs/load-profiles",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-ramp-up-calculator",
+    "path": "performance/labs/ramp-up-calculator",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-littles-law",
+    "path": "performance/labs/littles-law",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-test-data-volume",
+    "path": "performance/labs/test-data-volume",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-baseline-regression",
+    "path": "performance/labs/baseline-regression",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
   }
 ]
