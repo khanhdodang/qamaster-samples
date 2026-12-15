@@ -43,5 +43,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-121-authentication-state-and-secret-handling",
+    "academy": "playwright",
+    "lessonId": 121,
+    "path": "playwright/lessons/121-authentication-state-and-secret-handling",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-122-network-interception-and-api-mocking",
+    "academy": "playwright",
+    "lessonId": 122,
+    "path": "playwright/lessons/122-network-interception-and-api-mocking",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-123-page-object-model-boundaries",
+    "academy": "playwright",
+    "lessonId": 123,
+    "path": "playwright/lessons/123-page-object-model-boundaries",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-124-custom-fixtures-and-dependency-scope",
+    "academy": "playwright",
+    "lessonId": 124,
+    "path": "playwright/lessons/124-custom-fixtures-and-dependency-scope",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-125-test-data-factories-and-cleanup",
+    "academy": "playwright",
+    "lessonId": 125,
+    "path": "playwright/lessons/125-test-data-factories-and-cleanup",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
