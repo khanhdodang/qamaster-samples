@@ -1,0 +1,13 @@
+{
+  "name": "qamaster-playwright-lesson-139",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA Masterclass lesson 139: Popup and tab handling",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
