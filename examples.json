@@ -358,5 +358,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-196-create-a-product-with-playwright-apirequestcontext",
+    "academy": "playwright",
+    "lessonId": 196,
+    "path": "playwright/lessons/196-create-a-product-with-playwright-apirequestcontext",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-197-postman-collections-and-environment-safety",
+    "academy": "playwright",
+    "lessonId": 197,
+    "path": "playwright/lessons/197-postman-collections-and-environment-safety",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-198-get-tests-filtering-pagination-and-sorting",
+    "academy": "playwright",
+    "lessonId": 198,
+    "path": "playwright/lessons/198-get-tests-filtering-pagination-and-sorting",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-199-post-tests-creation-and-duplicate-behavior",
+    "academy": "playwright",
+    "lessonId": 199,
+    "path": "playwright/lessons/199-post-tests-creation-and-duplicate-behavior",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-200-put-replacement-semantics",
+    "academy": "playwright",
+    "lessonId": 200,
+    "path": "playwright/lessons/200-put-replacement-semantics",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
