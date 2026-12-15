@@ -178,5 +178,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-136-timeout-budgets",
+    "academy": "playwright",
+    "lessonId": 136,
+    "path": "playwright/lessons/136-timeout-budgets",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-137-network-failure-diagnosis",
+    "academy": "playwright",
+    "lessonId": 137,
+    "path": "playwright/lessons/137-network-failure-diagnosis",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-138-downloads-and-temporary-files",
+    "academy": "playwright",
+    "lessonId": 138,
+    "path": "playwright/lessons/138-downloads-and-temporary-files",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-139-popup-and-tab-handling",
+    "academy": "playwright",
+    "lessonId": 139,
+    "path": "playwright/lessons/139-popup-and-tab-handling",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-140-frames-and-iframe-boundaries",
+    "academy": "playwright",
+    "lessonId": 140,
+    "path": "playwright/lessons/140-frames-and-iframe-boundaries",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
