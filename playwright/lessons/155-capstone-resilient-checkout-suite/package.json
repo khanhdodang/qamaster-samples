@@ -1,0 +1,13 @@
+{
+  "name": "qamaster-playwright-lesson-155",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA Masterclass lesson 120: File upload and download verification",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
