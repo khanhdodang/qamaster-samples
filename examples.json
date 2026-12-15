@@ -403,5 +403,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-201-patch-partial-update-semantics",
+    "academy": "playwright",
+    "lessonId": 201,
+    "path": "playwright/lessons/201-patch-partial-update-semantics",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-202-delete-idempotency-and-retention",
+    "academy": "playwright",
+    "lessonId": 202,
+    "path": "playwright/lessons/202-delete-idempotency-and-retention",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-203-response-status-header-and-body-contracts",
+    "academy": "playwright",
+    "lessonId": 203,
+    "path": "playwright/lessons/203-response-status-header-and-body-contracts",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-204-authentication-token-handling",
+    "academy": "playwright",
+    "lessonId": 204,
+    "path": "playwright/lessons/204-authentication-token-handling",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-205-authorization-roles-and-object-ownership",
+    "academy": "playwright",
+    "lessonId": 205,
+    "path": "playwright/lessons/205-authorization-roles-and-object-ownership",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
