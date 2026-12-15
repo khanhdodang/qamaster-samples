@@ -548,5 +548,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-216-factories-with-unique-parallel-safe-records",
+    "academy": "playwright",
+    "lessonId": 216,
+    "path": "playwright/lessons/216-factories-with-unique-parallel-safe-records",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-217-cleanup-and-compensation-patterns",
+    "academy": "playwright",
+    "lessonId": 217,
+    "path": "playwright/lessons/217-cleanup-and-compensation-patterns",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-218-database-assertions-with-read-only-access",
+    "academy": "playwright",
+    "lessonId": 218,
+    "path": "playwright/lessons/218-database-assertions-with-read-only-access",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-219-transactions-and-eventual-consistency",
+    "academy": "playwright",
+    "lessonId": 219,
+    "path": "playwright/lessons/219-transactions-and-eventual-consistency",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-220-api-security-injection-and-mass-assignment",
+    "academy": "playwright",
+    "lessonId": 220,
+    "path": "playwright/lessons/220-api-security-injection-and-mass-assignment",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
