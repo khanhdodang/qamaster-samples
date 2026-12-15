@@ -638,5 +638,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-226-webhooks-signature-and-replay-protection",
+    "academy": "playwright",
+    "lessonId": 226,
+    "path": "playwright/lessons/226-webhooks-signature-and-replay-protection",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-227-api-ui-workflow-integration",
+    "academy": "playwright",
+    "lessonId": 227,
+    "path": "playwright/lessons/227-api-ui-workflow-integration",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-228-test-against-a-local-deterministic-service",
+    "academy": "playwright",
+    "lessonId": 228,
+    "path": "playwright/lessons/228-test-against-a-local-deterministic-service",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-229-environment-configuration-and-baseurl",
+    "academy": "playwright",
+    "lessonId": 229,
+    "path": "playwright/lessons/229-environment-configuration-and-baseurl",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-230-parallel-api-tests-and-data-collisions",
+    "academy": "playwright",
+    "lessonId": 230,
+    "path": "playwright/lessons/230-parallel-api-tests-and-data-collisions",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
