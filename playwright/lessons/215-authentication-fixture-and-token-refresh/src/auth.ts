@@ -1,0 +1,2 @@
+import type {APIRequestContext} from '@playwright/test';
+export class AuthClient{private token='';constructor(private base:string,private request:APIRequestContext){}async login(){return this.refresh();}async refresh(){const r=await this.request.post(this.base+'/token');if(!r.ok())throw Error('Token request failed');this.token=(await r.json()).accessToken;return this.token;}async privateStatus(){return (await this.request.get(this.base+'/private',{headers:{Authorization:'Bearer '+this.token}})).status();}}
