@@ -1,0 +1,13 @@
+{
+  "name": "qamaster-playwright-lesson-132",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA Masterclass lesson 132: Visual and accessibility checks",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
