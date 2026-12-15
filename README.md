@@ -10,16 +10,7 @@ examples.json                           index of the samples that exist in this 
 .github/workflows/validate.yml          CI that installs and runs each sample
 ```
 
-Currently available:
-
-| Academy | Sample | Lesson |
-| --- | --- | --- |
-| `playwright/` | `lessons/116-accessible-locators-and-selector-contracts` | 116 |
-| `playwright/` | `lessons/117-assertions-and-auto-waiting` | 117 |
-| `playwright/` | `lessons/118-browser-contexts-and-page-lifecycle` | 118 |
-| `playwright/` | `lessons/119-reliable-form-workflows` | 119 |
-
-Other academies are not added yet. `examples.json` lists only samples that actually exist.
+Currently available: 40 indexed Playwright source projects for lessons 116–155. See [examples.json](examples.json) for exact paths. Source availability is not execution verification; newer samples remain unverified and app links remain planned. Other academies are not added yet. Some samples require additional browsers, baseline creation or special commands; follow each README.
 
 ## Run a sample
 
@@ -32,7 +23,7 @@ npx playwright install chromium
 npx playwright test
 ```
 
-The sample opens a local `data:` URL page, so it makes no network calls and needs no secrets or credentials.
+Samples use synthetic pages, intercepted requests or local loopback servers. No production credentials are needed.
 
 ## How the app pins a sample
 
