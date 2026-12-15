@@ -10,7 +10,7 @@ examples.json                           index of the samples that exist in this 
 .github/workflows/validate.yml          CI that installs and runs each sample
 ```
 
-Currently available: 40 indexed Playwright source projects for lessons 116–155. See [examples.json](examples.json) for exact paths. Source availability is not execution verification; newer samples remain unverified and app links remain planned. Other academies are not added yet. Some samples require additional browsers, baseline creation or special commands; follow each README.
+Currently available: 40 indexed web testing projects for lessons 116–155 and 10 API testing projects for lessons 196–205. See [examples.json](examples.json) for exact paths. Source availability is not execution verification; newer samples remain unverified and app links remain planned. Other sample blocks are not added yet. Some samples require additional browsers, baseline creation or special commands; follow each README.
 
 ## Run a sample
 
