@@ -313,5 +313,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-151-quality-gates-from-test-results",
+    "academy": "playwright",
+    "lessonId": 151,
+    "path": "playwright/lessons/151-quality-gates-from-test-results",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-152-safe-test-account-provisioning",
+    "academy": "playwright",
+    "lessonId": 152,
+    "path": "playwright/lessons/152-safe-test-account-provisioning",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-153-test-review-standards",
+    "academy": "playwright",
+    "lessonId": 153,
+    "path": "playwright/lessons/153-test-review-standards",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-154-migration-from-brittle-selectors",
+    "academy": "playwright",
+    "lessonId": 154,
+    "path": "playwright/lessons/154-migration-from-brittle-selectors",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-155-capstone-resilient-checkout-suite",
+    "academy": "playwright",
+    "lessonId": 155,
+    "path": "playwright/lessons/155-capstone-resilient-checkout-suite",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
