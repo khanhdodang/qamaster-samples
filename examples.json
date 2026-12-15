@@ -34,5 +34,14 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-120-file-upload-and-download-verification",
+    "academy": "playwright",
+    "lessonId": 120,
+    "path": "playwright/lessons/120-file-upload-and-download-verification",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
