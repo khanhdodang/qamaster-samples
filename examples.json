@@ -498,5 +498,55 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-211-playwright-apirequestcontext-setup",
+    "academy": "playwright",
+    "lessonId": 211,
+    "title": "Playwright APIRequestContext setup",
+    "path": "playwright/lessons/211-playwright-apirequestcontext-setup",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-212-apirequestcontext-lifecycle-and-isolation",
+    "academy": "playwright",
+    "lessonId": 212,
+    "title": "APIRequestContext lifecycle and isolation",
+    "path": "playwright/lessons/212-apirequestcontext-lifecycle-and-isolation",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-213-reusable-typed-api-clients",
+    "academy": "playwright",
+    "lessonId": 213,
+    "title": "Reusable typed API clients",
+    "path": "playwright/lessons/213-reusable-typed-api-clients",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-214-request-and-response-typescript-models",
+    "academy": "playwright",
+    "lessonId": 214,
+    "title": "Request and response TypeScript models",
+    "path": "playwright/lessons/214-request-and-response-typescript-models",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-215-authentication-fixture-and-token-refresh",
+    "academy": "playwright",
+    "lessonId": 215,
+    "title": "Authentication fixture and token refresh",
+    "path": "playwright/lessons/215-authentication-fixture-and-token-refresh",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
