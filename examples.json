@@ -88,5 +88,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-126-parallel-workers-and-isolation",
+    "academy": "playwright",
+    "lessonId": 126,
+    "path": "playwright/lessons/126-parallel-workers-and-isolation",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-127-debugging-with-inspector-and-trace-viewer",
+    "academy": "playwright",
+    "lessonId": 127,
+    "path": "playwright/lessons/127-debugging-with-inspector-and-trace-viewer",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-128-html-and-junit-reporting",
+    "academy": "playwright",
+    "lessonId": 128,
+    "path": "playwright/lessons/128-html-and-junit-reporting",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-129-continuous-integration-for-playwright",
+    "academy": "playwright",
+    "lessonId": 129,
+    "path": "playwright/lessons/129-continuous-integration-for-playwright",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-130-advanced-framework-architecture",
+    "academy": "playwright",
+    "lessonId": 130,
+    "path": "playwright/lessons/130-advanced-framework-architecture",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]

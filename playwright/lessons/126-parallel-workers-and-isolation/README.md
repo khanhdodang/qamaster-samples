@@ -1,0 +1,18 @@
+# Lesson 126 — Parallel workers and isolation
+
+Execution unverified.
+
+## English
+Node.js 22+, npm, Chromium. From this directory run:
+```sh
+npm ci
+npx playwright install chromium
+npx playwright test
+```
+Run with two workers; both tests must pass with independent pages. Exercise: add gamma to the array; expect three passes.
+Troubleshooting: install browser OS dependencies if needed; inspect the failure output. All targets are synthetic local pages.
+
+## Tiếng Việt
+Node.js 22+, npm, Chromium. Chạy các lệnh trên trong thư mục này.
+Chạy hai worker; mỗi test có trang riêng. Bài tập: thêm gamma; mong đợi ba test thành công.
+Khắc phục: cài thư viện hệ thống cho trình duyệt nếu thiếu; xem thông báo lỗi. Chỉ dùng trang giả lập cục bộ.

@@ -1,0 +1,24 @@
+# Teaching example: not an active workflow. Place under root .github/workflows only after review.
+name: Lesson 129 example
+on: [workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: playwright/lessons/129-continuous-integration-for-playwright
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lesson-129-report
+          path: playwright/lessons/129-continuous-integration-for-playwright/playwright-report
