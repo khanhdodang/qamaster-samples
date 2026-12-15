@@ -1,0 +1,13 @@
+{
+  "name": "qamaster-playwright-lesson-133",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA Masterclass lesson 133: Cross-browser projects",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
