@@ -1,0 +1,11 @@
+[
+  {
+    "id": "playwright-lesson-116-accessible-locators-and-selector-contracts",
+    "academy": "playwright",
+    "lessonId": 116,
+    "path": "playwright/lessons/116-accessible-locators-and-selector-contracts",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  }
+]
