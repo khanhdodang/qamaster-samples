@@ -36,3 +36,7 @@ The core app does not depend on this repository. All lessons and code snippets s
 ## Source coverage milestone
 
 The sample index now contains 40 web projects (116–155) and 40 API projects (196–235). Source presence is not runtime verification. App manifest pinning, dependency and fixture corrections, and full execution evidence remain pending.
+
+## Performance foundation labs
+
+Five dependency-free calculation labs are indexed in [performance/labs.json](performance/labs.json). Canonical app lesson mapping and runtime verification are pending. These are synthetic calculations, not load tests.
