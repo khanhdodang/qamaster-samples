@@ -133,5 +133,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-131-retries-and-flaky-test-diagnosis",
+    "academy": "playwright",
+    "lessonId": 131,
+    "path": "playwright/lessons/131-retries-and-flaky-test-diagnosis",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-132-visual-and-accessibility-checks",
+    "academy": "playwright",
+    "lessonId": 132,
+    "path": "playwright/lessons/132-visual-and-accessibility-checks",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-133-cross-browser-projects",
+    "academy": "playwright",
+    "lessonId": 133,
+    "path": "playwright/lessons/133-cross-browser-projects",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-134-mobile-emulation-limits",
+    "academy": "playwright",
+    "lessonId": 134,
+    "path": "playwright/lessons/134-mobile-emulation-limits",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-135-test-tagging-and-selective-execution",
+    "academy": "playwright",
+    "lessonId": 135,
+    "path": "playwright/lessons/135-test-tagging-and-selective-execution",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
