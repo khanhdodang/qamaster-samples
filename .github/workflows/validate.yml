@@ -23,3 +23,51 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npx playwright test
+
+  playwright-lesson-117:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: playwright/lessons/117-assertions-and-auto-waiting
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: playwright/lessons/117-assertions-and-auto-waiting/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test
+
+  playwright-lesson-118:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: playwright/lessons/118-browser-contexts-and-page-lifecycle
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: playwright/lessons/118-browser-contexts-and-page-lifecycle/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test
+
+  playwright-lesson-119:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: playwright/lessons/119-reliable-form-workflows
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: playwright/lessons/119-reliable-form-workflows/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test

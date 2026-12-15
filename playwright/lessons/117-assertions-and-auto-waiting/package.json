@@ -1,0 +1,13 @@
+{
+  "name": "qamaster-playwright-lesson-117",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA Masterclass lesson 117: Assertions and auto-waiting",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}

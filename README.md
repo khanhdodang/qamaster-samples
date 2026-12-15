@@ -15,6 +15,9 @@ Currently available:
 | Academy | Sample | Lesson |
 | --- | --- | --- |
 | `playwright/` | `lessons/116-accessible-locators-and-selector-contracts` | 116 |
+| `playwright/` | `lessons/117-assertions-and-auto-waiting` | 117 |
+| `playwright/` | `lessons/118-browser-contexts-and-page-lifecycle` | 118 |
+| `playwright/` | `lessons/119-reliable-form-workflows` | 119 |
 
 Other academies are not added yet. `examples.json` lists only samples that actually exist.
 

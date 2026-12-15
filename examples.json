@@ -7,5 +7,32 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-117-assertions-and-auto-waiting",
+    "academy": "playwright",
+    "lessonId": 117,
+    "path": "playwright/lessons/117-assertions-and-auto-waiting",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-118-browser-contexts-and-page-lifecycle",
+    "academy": "playwright",
+    "lessonId": 118,
+    "path": "playwright/lessons/118-browser-contexts-and-page-lifecycle",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-119-reliable-form-workflows",
+    "academy": "playwright",
+    "lessonId": 119,
+    "path": "playwright/lessons/119-reliable-form-workflows",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
