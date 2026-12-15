@@ -40,3 +40,7 @@ The sample index now contains 40 web projects (116–155) and 40 API projects (1
 ## Performance foundation labs
 
 Ten dependency-free calculation labs are indexed in [performance/labs.json](performance/labs.json). Canonical app lesson mapping and runtime verification are pending. These are synthetic calculations, not load tests.
+
+## Practical k6 labs
+
+Five additional labs provide a local demo server and four bounded k6 scripts. Install k6 separately; follow each lab README. Only loopback traffic is configured. Tool versions and execution remain unverified.
