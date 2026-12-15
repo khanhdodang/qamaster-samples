@@ -1,13 +1,7 @@
 # Lesson 206 — Negative payload and schema cases
 
-Execution unverified. Node.js 22+, npm.
+Node 22+, npm ci, npx playwright test. Test-scoped loopback server starts automatically. Expected one pass; execution unverified.
 
-## English
-Run `npm ci` then `npx playwright test`. Invalid types, unknown fields and valid payload.
+English: validates exact fields, types and inclusive price range 0–999999. Exercise: add a missing name case, expect 400.
 
-
-Exercise: add one more negative case and its expected result.
-
-## Tiếng Việt
-Chạy `npm ci` rồi `npx playwright test`. Kiểu dữ liệu sai, trường không hợp lệ và payload đúng.
-Bài tập: thêm một trường hợp không hợp lệ và kết quả mong đợi.
+Tiếng Việt: kiểm tra trường, kiểu dữ liệu và khoảng giá 0–999999. Bài tập: thiếu name, mong đợi 400.
