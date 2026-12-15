@@ -593,5 +593,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-221-rate-limits-and-retry-after-behavior",
+    "academy": "playwright",
+    "lessonId": 221,
+    "path": "playwright/lessons/221-rate-limits-and-retry-after-behavior",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-222-idempotency-keys-and-duplicate-payments",
+    "academy": "playwright",
+    "lessonId": 222,
+    "path": "playwright/lessons/222-idempotency-keys-and-duplicate-payments",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-223-pagination-and-cursor-consistency",
+    "academy": "playwright",
+    "lessonId": 223,
+    "path": "playwright/lessons/223-pagination-and-cursor-consistency",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-224-filtering-and-sorting-correctness",
+    "academy": "playwright",
+    "lessonId": 224,
+    "path": "playwright/lessons/224-filtering-and-sorting-correctness",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-225-uploads-and-multipart-requests",
+    "academy": "playwright",
+    "lessonId": 225,
+    "path": "playwright/lessons/225-uploads-and-multipart-requests",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
