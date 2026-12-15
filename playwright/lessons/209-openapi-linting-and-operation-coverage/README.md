@@ -1,13 +1,5 @@
-# Lesson 209 — OpenAPI linting and operation coverage
+# Lesson 209 — OpenAPI operation coverage
 
-Execution unverified. Node.js 22+, npm.
+Node 22+, run `npm ci` then `npx playwright test` from this project directory. Execution unverified. Structural checks only, not full OpenAPI linting. A pinned external linter remains pending.
 
-## English
-Run `npm ci` then `npx playwright test`. Run npx @redocly/cli lint openapi.json for linting; test checks operation inventory only, not complete schema conformance.
-
-Run npx @redocly/cli lint openapi.json after installing the CLI.
-Exercise: add one more negative case and its expected result.
-
-## Tiếng Việt
-Chạy `npm ci` rồi `npx playwright test`. Chạy npx @redocly/cli lint openapi.json; test chỉ kiểm tra danh sách operation, không đảm bảo toàn bộ schema.
-Bài tập: thêm một trường hợp không hợp lệ và kết quả mong đợi.
+Tiếng Việt: chạy các lệnh trên trong thư mục dự án. Chỉ kiểm tra cấu trúc, chưa lint OpenAPI đầy đủ.

@@ -1,3 +1,4 @@
 import {test,expect} from '@playwright/test';
-test('OpenAPI linting and operation coverage',async({request})=>{const url='http://127.0.0.1:8765';import {readFile} from 'node:fs/promises';
-const spec=JSON.parse(await readFile(new URL('../openapi.json',import.meta.url),'utf8'));expect(spec.openapi).toBe('3.1.0');expect(spec.paths['/products'].get).toBeDefined();expect(spec.paths['/products'].post).toBeDefined();expect(spec.paths['/products/{id}'].patch).toBeDefined();expect(spec.paths['/products/{id}'].delete).toBeDefined();});
+import {readFile} from 'node:fs/promises';
+import {resolve} from 'node:path';
+test('OpenAPI operation inventory and structural checks',async()=>{const spec=JSON.parse(await readFile(resolve(process.cwd(),'openapi.json'),'utf8'));expect(spec.openapi).toBe('3.1.0');const ids:string[]=[];for(const [path,method] of [['/products','get'],['/products','post'],['/products/{id}','patch'],['/products/{id}','delete']]){const op=spec.paths[path][method];expect(op.operationId).toEqual(expect.any(String));expect(Object.keys(op.responses).length).toBeGreaterThan(0);ids.push(op.operationId);}expect(new Set(ids).size).toBe(ids.length);expect(spec.paths['/products/{id}'].parameters).toContainEqual({name:'id',in:'path',required:true,schema:{type:'string'}});});
