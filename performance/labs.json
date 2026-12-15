@@ -1,0 +1,47 @@
+[
+  {
+    "id": "performance-latency-percentiles",
+    "path": "performance/labs/latency-percentiles",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-throughput-error-rate",
+    "path": "performance/labs/throughput-error-rate",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-closed-workload-model",
+    "path": "performance/labs/closed-workload-model",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-transaction-mix",
+    "path": "performance/labs/transaction-mix",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  },
+  {
+    "id": "performance-performance-quality-gate",
+    "path": "performance/labs/performance-quality-gate",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": null
+  }
+]
