@@ -448,5 +448,55 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-206-negative-payload-and-schema-cases",
+    "academy": "playwright",
+    "lessonId": 206,
+    "title": "Negative payload and schema cases",
+    "path": "playwright/lessons/206-negative-payload-and-schema-cases",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-207-boundary-and-equivalence-partitions",
+    "academy": "playwright",
+    "lessonId": 207,
+    "title": "Boundary and equivalence partitions",
+    "path": "playwright/lessons/207-boundary-and-equivalence-partitions",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-208-json-schema-validation-with-ajv",
+    "academy": "playwright",
+    "lessonId": 208,
+    "title": "JSON Schema validation with Ajv",
+    "path": "playwright/lessons/208-json-schema-validation-with-ajv",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-209-openapi-linting-and-operation-coverage",
+    "academy": "playwright",
+    "lessonId": 209,
+    "title": "OpenAPI linting and operation coverage",
+    "path": "playwright/lessons/209-openapi-linting-and-operation-coverage",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-210-consumer-driven-contract-boundaries",
+    "academy": "playwright",
+    "lessonId": 210,
+    "title": "Consumer-driven contract boundaries",
+    "path": "playwright/lessons/210-consumer-driven-contract-boundaries",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
