@@ -683,5 +683,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-231-failure-diagnostics-and-redacted-logging",
+    "academy": "playwright",
+    "lessonId": 231,
+    "path": "playwright/lessons/231-failure-diagnostics-and-redacted-logging",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-232-html-junit-and-ci-artifacts",
+    "academy": "playwright",
+    "lessonId": 232,
+    "path": "playwright/lessons/232-html-junit-and-ci-artifacts",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-233-api-quality-gates-and-failure-triage",
+    "academy": "playwright",
+    "lessonId": 233,
+    "path": "playwright/lessons/233-api-quality-gates-and-failure-triage",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-234-framework-design-capstone",
+    "academy": "playwright",
+    "lessonId": 234,
+    "path": "playwright/lessons/234-framework-design-capstone",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-235-release-report-for-api-quality",
+    "academy": "playwright",
+    "lessonId": 235,
+    "path": "playwright/lessons/235-release-report-for-api-quality",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]

@@ -32,3 +32,7 @@ The QA Masterclass app lists each sample in its `src/data/samples.json` manifest
 ## Offline
 
 The core app does not depend on this repository. All lessons and code snippets ship inside the app and work without network access; these samples are an optional extra.
+
+## Source coverage milestone
+
+The sample index now contains 40 web projects (116–155) and 40 API projects (196–235). Source presence is not runtime verification. App manifest pinning, dependency and fixture corrections, and full execution evidence remain pending.
