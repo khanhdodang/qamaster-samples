@@ -39,4 +39,4 @@ The sample index now contains 40 web projects (116–155) and 40 API projects (1
 
 ## Performance foundation labs
 
-Five dependency-free calculation labs are indexed in [performance/labs.json](performance/labs.json). Canonical app lesson mapping and runtime verification are pending. These are synthetic calculations, not load tests.
+Ten dependency-free calculation labs are indexed in [performance/labs.json](performance/labs.json). Canonical app lesson mapping and runtime verification are pending. These are synthetic calculations, not load tests.
