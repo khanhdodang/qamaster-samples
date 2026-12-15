@@ -1,0 +1,13 @@
+{
+  "name": "qamaster-playwright-lesson-199",
+  "version": "1.0.0",
+  "private": true,
+  "description": "QA Masterclass lesson 199: POST tests: creation and duplicate behavior",
+  "license": "MIT",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0"
+  }
+}
