@@ -11,3 +11,7 @@ Troubleshooting: check Node version and loopback socket permissions.
 Chạy `npm ci` rồi `npx playwright test`. Mong đợi một test thành công. Không cần trình duyệt. Server loopback và dữ liệu giả lập riêng cho mỗi test.
 Bài tập: Chỉ dùng collection với baseUrl loopback. Test tự động minh họa kiểm tra môi trường, không chạy Postman. Bài tập: đổi total mong đợi thành 3 và xem lỗi.
 Khắc phục: kiểm tra Node và quyền socket loopback.
+
+## Postman / Thực hành Postman
+Run `node demo-server.cjs`, import `collection.json` in Postman, send List products, expect HTTP 200, stop server with Ctrl+C. Do not change baseUrl to a remote target.
+Chạy server, import collection, gửi List products, mong đợi HTTP 200, dừng bằng Ctrl+C. Không đổi baseUrl sang hệ thống từ xa.
