@@ -268,5 +268,50 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-146-storage-state-rotation",
+    "academy": "playwright",
+    "lessonId": 146,
+    "path": "playwright/lessons/146-storage-state-rotation",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-147-component-test-boundaries",
+    "academy": "playwright",
+    "lessonId": 147,
+    "path": "playwright/lessons/147-component-test-boundaries",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-148-monorepo-configuration",
+    "academy": "playwright",
+    "lessonId": 148,
+    "path": "playwright/lessons/148-monorepo-configuration",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-149-sharding-large-suites",
+    "academy": "playwright",
+    "lessonId": 149,
+    "path": "playwright/lessons/149-sharding-large-suites",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
+  },
+  {
+    "id": "playwright-lesson-150-trace-retention-and-privacy",
+    "academy": "playwright",
+    "lessonId": 150,
+    "path": "playwright/lessons/150-trace-retention-and-privacy",
+    "language": "typescript",
+    "runCommand": "npx playwright test",
+    "license": "MIT"
   }
 ]
