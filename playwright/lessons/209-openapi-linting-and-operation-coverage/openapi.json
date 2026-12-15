@@ -11,14 +11,16 @@
           "200": {
             "description": "List"
           }
-        }
+        },
+        "operationId": "getProducts"
       },
       "post": {
         "responses": {
           "201": {
             "description": "Created"
           }
-        }
+        },
+        "operationId": "postProduct"
       }
     },
     "/products/{id}": {
@@ -27,15 +29,27 @@
           "200": {
             "description": "Updated"
           }
-        }
+        },
+        "operationId": "patchProduct"
       },
       "delete": {
         "responses": {
           "204": {
             "description": "Deleted"
           }
+        },
+        "operationId": "deleteProduct"
+      },
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string"
+          }
         }
-      }
+      ]
     }
   }
 }
