@@ -6,7 +6,7 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 253
   },
   {
     "id": "performance-throughput-error-rate",
@@ -15,7 +15,7 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 254
   },
   {
     "id": "performance-closed-workload-model",
@@ -24,7 +24,7 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 256
   },
   {
     "id": "performance-transaction-mix",
@@ -33,7 +33,7 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 252
   },
   {
     "id": "performance-performance-quality-gate",
@@ -42,7 +42,7 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 264
   },
   {
     "id": "performance-load-profiles",
@@ -51,7 +51,7 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 255
   },
   {
     "id": "performance-ramp-up-calculator",
@@ -60,7 +60,7 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 256
   },
   {
     "id": "performance-littles-law",
@@ -69,7 +69,7 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 522
   },
   {
     "id": "performance-test-data-volume",
@@ -78,7 +78,7 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 252
   },
   {
     "id": "performance-baseline-regression",
@@ -87,7 +87,7 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 257
   },
   {
     "id": "performance-local-demo-server",
@@ -96,7 +96,7 @@
     "runCommand": "node --test server.test.mjs",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 259
   },
   {
     "id": "performance-k6-smoke",
@@ -105,7 +105,7 @@
     "runCommand": "k6 run smoke.js",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 258
   },
   {
     "id": "performance-k6-checks-thresholds",
@@ -114,7 +114,7 @@
     "runCommand": "k6 run checks.js",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 257
   },
   {
     "id": "performance-k6-scenarios-executors",
@@ -123,7 +123,7 @@
     "runCommand": "k6 run scenarios.js",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 256
   },
   {
     "id": "performance-k6-parameterization",
@@ -132,6 +132,6 @@
     "runCommand": "k6 run data.js",
     "license": "MIT",
     "status": "unverified",
-    "lessonId": null
+    "lessonId": 259
   }
 ]
