@@ -49,3 +49,7 @@ Five additional labs provide a local demo server and four bounded k6 scripts. In
 
 - [Device matrix](mobile-testing/device-matrix/README.md) — lesson 402, synthetic coverage planning.
 - [Offline synchronization and lost acknowledgement](mobile-testing/offline-sync/README.md) — lesson 405, loopback retry and conflict exercise. Local Node tests passed; physical device behavior remains unverified. App integration pending approval.
+
+## Optional programming practice
+
+- [Python and Java contract validation](programming/contract-validation/README.md) — original bilingual exercise, standard libraries only, no canonical lecture ID assigned. Local Python tests and Java assertions passed. App integration requires approval.
