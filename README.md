@@ -57,3 +57,7 @@ Five additional labs provide a local demo server and four bounded k6 scripts. In
 ## AI Quality Engineering practice
 
 - [Evaluation gate](ai-quality/evaluation-gate/README.md) — lesson 340, synthetic versioned case dataset and fail-closed critical gate. Local execution and four tests passed; live model and app publication not verified.
+
+## Security testing practice
+
+- [Authorization matrix](security/authorization-matrix/README.md) — lesson 432, original synthetic in-memory service and eleven positive/negative policy tests. Locally executed; no real system tested. App publication gated by #65.
