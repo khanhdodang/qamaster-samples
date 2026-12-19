@@ -53,3 +53,7 @@ Five additional labs provide a local demo server and four bounded k6 scripts. In
 ## Optional programming practice
 
 - [Python and Java contract validation](programming/contract-validation/README.md) — original bilingual exercise, standard libraries only, no canonical lecture ID assigned. Local Python tests and Java assertions passed. App integration requires approval.
+
+## AI Quality Engineering practice
+
+- [Evaluation gate](ai-quality/evaluation-gate/README.md) — lesson 340, synthetic versioned case dataset and fail-closed critical gate. Local execution and four tests passed; live model and app publication not verified.
