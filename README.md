@@ -44,3 +44,8 @@ Ten dependency-free calculation labs are indexed in [performance/labs.json](perf
 ## Practical k6 labs
 
 Five additional labs provide a local demo server and four bounded k6 scripts. Install k6 separately; follow each lab README. Only loopback traffic is configured. Tool versions and execution remain unverified.
+
+## Mobile testing companions
+
+- [Device matrix](mobile-testing/device-matrix/README.md) — lesson 402, synthetic coverage planning.
+- [Offline synchronization and lost acknowledgement](mobile-testing/offline-sync/README.md) — lesson 405, loopback retry and conflict exercise. Local Node tests passed; physical device behavior remains unverified. App integration pending approval.
