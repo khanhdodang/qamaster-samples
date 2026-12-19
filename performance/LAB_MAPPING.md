@@ -17,3 +17,4 @@ Canonical references point to store.qamaster catalog IDs. Foundational reference
 - performance-k6-checks-thresholds: lesson 257
 - performance-k6-scenarios-executors: lesson 256
 - performance-k6-parameterization: lesson 259
+- performance-database-query-plan: lesson 261 (local Node test executed; app integration and formal verification pending)
