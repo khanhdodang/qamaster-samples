@@ -133,5 +133,14 @@
     "license": "MIT",
     "status": "unverified",
     "lessonId": 259
+  },
+  {
+    "id": "performance-database-query-plan",
+    "path": "performance/labs/database-query-plan",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 261
   }
 ]
