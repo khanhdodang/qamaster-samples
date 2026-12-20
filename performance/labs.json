@@ -145,7 +145,7 @@
   },
   {
     "id": "performance-jmeter-health-smoke",
-    "lessonId": 423,
+    "lessonId": 654,
     "path": "performance/labs/jmeter-health-smoke",
     "language": "xml",
     "runCommand": "jmeter -n -t health.jmx -l health.jtl && python3 check_jtl.py health.jtl",
@@ -154,7 +154,7 @@
   },
   {
     "id": "performance-locust-shopping-smoke",
-    "lessonId": 424,
+    "lessonId": 656,
     "path": "performance/labs/locust-shopping-smoke",
     "language": "python",
     "runCommand": "locust -f locustfile.py --headless -u 2 -r 1 -t 10s --exit-code-on-error 1",
@@ -163,7 +163,7 @@
   },
   {
     "id": "performance-monitoring-window-analysis",
-    "lessonId": 427,
+    "lessonId": 666,
     "path": "performance/labs/monitoring-window-analysis",
     "language": "javascript",
     "runCommand": "node --test model.test.mjs",

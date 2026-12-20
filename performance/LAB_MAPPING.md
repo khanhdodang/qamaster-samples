@@ -19,9 +19,9 @@ Canonical references point to store.qamaster catalog IDs. Foundational reference
 - performance-k6-parameterization: lesson 259
 - performance-database-query-plan: lesson 261 (local Node test executed; app integration and formal verification pending)
 
-- performance-jmeter-health-smoke: lesson 423 (JMeter gate/XML checks passed; JMeter runtime unverified)
-- performance-locust-shopping-smoke: lesson 424 (pure response checks and loopback fixture verified; Locust runtime unverified)
-- performance-monitoring-window-analysis: lesson 427 (three local Node tests passed; synthetic telemetry only)
+- performance-jmeter-health-smoke: lesson 654 (JMeter gate/XML checks passed; JMeter runtime unverified)
+- performance-locust-shopping-smoke: lesson 656 (pure response checks and loopback fixture verified; Locust runtime unverified)
+- performance-monitoring-window-analysis: lesson 666 (three local Node tests passed; synthetic telemetry only)
 
 - performance-jmeter-csv-data-allocation: lesson 650 (model only; no load tool run)
 - performance-jmeter-correlation-extraction: lesson 651 (model only; no load tool run)
@@ -35,3 +35,5 @@ Canonical references point to store.qamaster catalog IDs. Foundational reference
 - performance-cost-per-transaction: lesson 530 (model only; no load tool run)
 - performance-error-budget-burn-rate: lesson 533 (model only; no load tool run)
 - performance-regression-noise-band: lesson 671 (model only; no load tool run)
+
+Legacy references 423, 424 and 427 remain valid lectures; the three sample IDs are unchanged. Canonical links follow the dedicated app lessons 654 (JMeter CLI), 656 (Locust tasks) and 666 (monitoring root-cause workflow).
