@@ -1,0 +1,32 @@
+[
+  {
+    "name": "browse",
+    "weight": 40,
+    "p95": 500
+  },
+  {
+    "name": "search",
+    "weight": 25,
+    "p95": 800
+  },
+  {
+    "name": "detail",
+    "weight": 15,
+    "p95": 500
+  },
+  {
+    "name": "cart",
+    "weight": 10,
+    "p95": 700
+  },
+  {
+    "name": "checkout",
+    "weight": 7,
+    "p95": 1500
+  },
+  {
+    "name": "payment",
+    "weight": 3,
+    "p95": 2000
+  }
+]
