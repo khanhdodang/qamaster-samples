@@ -61,3 +61,10 @@ Five additional labs provide a local demo server and four bounded k6 scripts. In
 ## Security testing practice
 
 - [Authorization matrix](security/authorization-matrix/README.md) — lesson 432, original synthetic in-memory service and eleven positive/negative policy tests. Locally executed; no real system tested. App publication gated by #65.
+
+
+## JMeter, Locust and monitoring companions
+
+- [JMeter health smoke](performance/labs/jmeter-health-smoke/README.md): bounded loopback JMX and CSV gate (lesson 423). Python XML/gate tests passed; JMeter execution unverified.
+- [Locust shopping smoke](performance/labs/locust-shopping-smoke/README.md): bounded loopback workload (lesson 424). Pure Python assertions and local fixture checked; Locust execution unverified.
+- [Monitoring window analysis](performance/labs/monitoring-window-analysis/README.md): synthetic aligned windows, limits and hypotheses (lesson 427). Three local Node tests passed; not production telemetry.

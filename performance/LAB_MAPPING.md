@@ -18,3 +18,7 @@ Canonical references point to store.qamaster catalog IDs. Foundational reference
 - performance-k6-scenarios-executors: lesson 256
 - performance-k6-parameterization: lesson 259
 - performance-database-query-plan: lesson 261 (local Node test executed; app integration and formal verification pending)
+
+- performance-jmeter-health-smoke: lesson 423 (JMeter gate/XML checks passed; JMeter runtime unverified)
+- performance-locust-shopping-smoke: lesson 424 (pure response checks and loopback fixture verified; Locust runtime unverified)
+- performance-monitoring-window-analysis: lesson 427 (three local Node tests passed; synthetic telemetry only)
