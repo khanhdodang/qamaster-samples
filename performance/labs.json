@@ -169,5 +169,113 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified"
+  },
+  {
+    "id": "performance-jmeter-csv-data-allocation",
+    "path": "performance/labs/jmeter-csv-data-allocation",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 650
+  },
+  {
+    "id": "performance-jmeter-correlation-extraction",
+    "path": "performance/labs/jmeter-correlation-extraction",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 651
+  },
+  {
+    "id": "performance-k6-tagged-thresholds",
+    "path": "performance/labs/k6-tagged-thresholds",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 258
+  },
+  {
+    "id": "performance-locust-weighted-task-mix",
+    "path": "performance/labs/locust-weighted-task-mix",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 657
+  },
+  {
+    "id": "performance-think-time-uniform-jitter",
+    "path": "performance/labs/think-time-uniform-jitter",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 256
+  },
+  {
+    "id": "performance-queueing-utilisation-wait",
+    "path": "performance/labs/queueing-utilisation-wait",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 521
+  },
+  {
+    "id": "performance-connection-pool-sizing",
+    "path": "performance/labs/connection-pool-sizing",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 526
+  },
+  {
+    "id": "performance-cache-stampede-coalescing",
+    "path": "performance/labs/cache-stampede-coalescing",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 525
+  },
+  {
+    "id": "performance-capacity-instance-planner",
+    "path": "performance/labs/capacity-instance-planner",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 532
+  },
+  {
+    "id": "performance-cost-per-transaction",
+    "path": "performance/labs/cost-per-transaction",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 530
+  },
+  {
+    "id": "performance-error-budget-burn-rate",
+    "path": "performance/labs/error-budget-burn-rate",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 533
+  },
+  {
+    "id": "performance-regression-noise-band",
+    "path": "performance/labs/regression-noise-band",
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified",
+    "lessonId": 671
   }
 ]
