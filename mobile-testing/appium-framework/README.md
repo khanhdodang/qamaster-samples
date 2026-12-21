@@ -7,7 +7,7 @@ Original synthetic, offline demo apps (Android Java and iOS SwiftUI) share stabl
 ## Install / Cài đặt
 Node 22+, npm; separate Appium installation in an isolated tools folder:
 ```sh
-npm install
+npm ci
 npm run typecheck
 npm test
 npx --yes appium@2.19.0 driver install uiautomator2@4.2.9
