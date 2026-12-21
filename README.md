@@ -110,3 +110,7 @@ The [mobile lab index](mobile-testing/labs.json) now contains 40 labs: 2 origina
 - [JMeter health smoke](performance/labs/jmeter-health-smoke/README.md): bounded loopback JMX and CSV gate (lesson 423). Python XML/gate tests passed; JMeter execution unverified.
 - [Locust shopping smoke](performance/labs/locust-shopping-smoke/README.md): bounded loopback workload (lesson 424). Pure Python assertions and local fixture checked; Locust execution unverified.
 - [Monitoring window analysis](performance/labs/monitoring-window-analysis/README.md): synthetic aligned windows, limits and hypotheses (lesson 427). Three local Node tests passed; not production telemetry.
+
+## Native BookCart framework (#64)
+
+[Android and iOS demo + Appium/WebdriverIO](mobile-testing/appium-framework/README.md): native source, one cross-platform E2E scenario, pinned npm dependencies, checked TypeScript and local capability tests. Native builds and E2E execution are not verified. The 40 existing lab models remain unchanged.
