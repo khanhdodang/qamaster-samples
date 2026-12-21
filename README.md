@@ -48,7 +48,26 @@ Five additional labs provide a local demo server and four bounded k6 scripts. In
 ## Mobile testing companions
 
 - [Device matrix](mobile-testing/device-matrix/README.md) — lesson 402, synthetic coverage planning.
-- [Offline synchronization and lost acknowledgement](mobile-testing/offline-sync/README.md) — lesson 405, loopback retry and conflict exercise. Local Node tests passed; physical device behavior remains unverified. App integration pending approval.
+- [Offline synchronization and lost acknowledgement](mobile-testing/offline-sync/README.md) — lesson 405, loopback retry and conflict exercise. Local Node tests passed; physical device behavior remains unverified.
+
+The [mobile lab index](mobile-testing/labs.json) now contains 18 labs: 2 existing companions and 16 new original BookCart manual-testing oracles. Run all with `node mobile-testing/run-labs.mjs` from the repository root (Node 22+). Each new folder has bilingual instructions, a worked model, four executable checks and an authorized-device follow-up. Node 24.24.0 local verification: 71/71 tests passed (64 new + 7 existing); see [verification](mobile-testing/VERIFICATION.md). These are synthetic models and a loopback fixture, not native device or Appium results. App mapping must use the squash commit SHA and retain pinned status pending broader acceptance.
+
+- [Install and upgrade migration / Cài đặt và di chuyển khi nâng cấp](mobile-testing/install-upgrade-migration/README.md) — lesson 403
+- [Permission denial and recovery / Từ chối quyền và khôi phục](mobile-testing/permission-recovery/README.md) — lesson 404
+- [Lifecycle and pending checkout / Vòng đời và thanh toán đang chờ](mobile-testing/lifecycle-pending-request/README.md) — lesson 406
+- [Orientation and viewport evidence / Bằng chứng xoay và vùng hiển thị](mobile-testing/responsive-evidence/README.md) — lesson 407
+- [Cold, warm and hot startup evidence / Bằng chứng khởi động cold, warm và hot](mobile-testing/startup-path-metrics/README.md) — lesson 685
+- [Gesture boundary and hit targets / Ranh giới cử chỉ và vùng chạm](mobile-testing/gesture-contract/README.md) — lesson 691
+- [Notification inbox deduplication / Loại trùng hộp thông báo](mobile-testing/notification-dedup/README.md) — lesson 693
+- [Validated deep link routing / Điều hướng deep link đã xác minh](mobile-testing/deep-link-routing/README.md) — lesson 694
+- [Localization and money formatting / Bản địa hóa và định dạng tiền](mobile-testing/localized-money/README.md) — lesson 695
+- [Uninstall and reinstall state / Trạng thái gỡ và cài lại](mobile-testing/reinstall-state-policy/README.md) — lesson 697
+- [Mobile keyboard input boundaries / Biên đầu vào bàn phím di động](mobile-testing/quantity-boundaries/README.md) — lesson 704
+- [Checkout state transitions / Chuyển trạng thái thanh toán](mobile-testing/checkout-transitions/README.md) — lesson 705
+- [Evidence correlation without sensitive fields / Tương quan bằng chứng không dữ liệu nhạy cảm](mobile-testing/evidence-correlation/README.md) — lesson 708
+- [Mobile release readiness gate / Điều kiện sẵn sàng phát hành di động](mobile-testing/mobile-release-gate/README.md) — lesson 709
+- [Synthetic storage privacy policy / Chính sách riêng tư lưu trữ giả lập](mobile-testing/privacy-storage-policy/README.md) — lesson 711
+- [Accessibility control evidence / Bằng chứng truy cập nút điều khiển](mobile-testing/accessibility-control-evidence/README.md) — lesson 714
 
 ## Optional programming practice
 

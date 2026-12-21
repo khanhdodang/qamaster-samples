@@ -1,0 +1,164 @@
+[
+  {
+    "id": "mobile-device-matrix",
+    "path": "mobile-testing/device-matrix",
+    "lessonId": 402,
+    "language": "javascript",
+    "runCommand": "node --test matrix.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-offline-sync",
+    "path": "mobile-testing/offline-sync",
+    "lessonId": 405,
+    "language": "javascript",
+    "runCommand": "node --test queue.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-install-upgrade-migration",
+    "path": "mobile-testing/install-upgrade-migration",
+    "lessonId": 403,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-permission-recovery",
+    "path": "mobile-testing/permission-recovery",
+    "lessonId": 404,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-lifecycle-pending-request",
+    "path": "mobile-testing/lifecycle-pending-request",
+    "lessonId": 406,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-responsive-evidence",
+    "path": "mobile-testing/responsive-evidence",
+    "lessonId": 407,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-startup-path-metrics",
+    "path": "mobile-testing/startup-path-metrics",
+    "lessonId": 685,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-gesture-contract",
+    "path": "mobile-testing/gesture-contract",
+    "lessonId": 691,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-notification-dedup",
+    "path": "mobile-testing/notification-dedup",
+    "lessonId": 693,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-deep-link-routing",
+    "path": "mobile-testing/deep-link-routing",
+    "lessonId": 694,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-localized-money",
+    "path": "mobile-testing/localized-money",
+    "lessonId": 695,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-reinstall-state-policy",
+    "path": "mobile-testing/reinstall-state-policy",
+    "lessonId": 697,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-quantity-boundaries",
+    "path": "mobile-testing/quantity-boundaries",
+    "lessonId": 704,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-checkout-transitions",
+    "path": "mobile-testing/checkout-transitions",
+    "lessonId": 705,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-evidence-correlation",
+    "path": "mobile-testing/evidence-correlation",
+    "lessonId": 708,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-mobile-release-gate",
+    "path": "mobile-testing/mobile-release-gate",
+    "lessonId": 709,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-privacy-storage-policy",
+    "path": "mobile-testing/privacy-storage-policy",
+    "lessonId": 711,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-accessibility-control-evidence",
+    "path": "mobile-testing/accessibility-control-evidence",
+    "lessonId": 714,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  }
+]
