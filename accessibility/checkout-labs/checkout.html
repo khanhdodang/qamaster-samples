@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>QA Masterclass — fictional checkout accessibility fixture</title>
+<style>
+body{font:1rem/1.6 system-ui,sans-serif;max-width:42rem;margin:auto;padding:1rem;color:#202020;background:#fff}
+button,input{font:inherit;padding:.65rem;min-height:44px;box-sizing:border-box;max-width:100%}
+button{border:2px solid #174a80;background:#fff;color:#174a80;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #b34e00;outline-offset:3px}
+label{display:block;font-weight:600}input{width:100%;margin-bottom:.5rem}
+.error{color:#992222;font-weight:700}dialog{max-width:calc(100% - 3rem);padding:1rem}
+section{border:1px solid #888;padding:1rem;margin:1rem 0}a{color:#174a80}
+@media(prefers-color-scheme:dark){body{background:#151515;color:#eee}button{background:#252525;color:#c7e0ff;border-color:#c7e0ff}.error{color:#fda4a4}a{color:#c7e0ff}dialog{background:#252525;color:#eee}}
+</style></head>
+<body>
+<a href="#main">Skip to checkout</a>
+<main id="main" tabindex="-1">
+<h1>Checkout</h1>
+<p>Offline fictional book order; no payment or network request is made.</p>
+<section aria-labelledby="items"><h2 id="items">Order summary</h2><p>Book A — 199 cents</p><button type="button" id="remove" aria-label="Remove Book A">Remove</button><p id="cart" role="status">Total: 199 cents</p></section>
+<section aria-labelledby="shipping"><h2 id="shipping">Shipping address</h2>
+<button id="edit-shipping" type="button">Edit shipping details</button>
+<form id="order" novalidate>
+<label for="name">Name (fictional)</label><input id="name" autocomplete="off" required>
+<label for="address">Address (fictional)</label><input id="address" autocomplete="off" required aria-describedby="address-error">
+<p id="address-error" class="error" hidden>Enter a shipping address.</p>
+<button type="submit">Place order</button></form>
+<p id="confirmation" role="status"></p></section>
+</main>
+<dialog id="details" aria-labelledby="dialog-heading"><h2 id="dialog-heading" tabindex="-1">Shipping details</h2><p>Use fictional information only.</p><button id="close" type="button">Close</button></dialog>
+<script>
+const by=id=>document.getElementById(id),dialog=by('details'),edit=by('edit-shipping');
+edit.addEventListener('click',()=>{dialog.showModal();by('dialog-heading').focus()});
+by('close').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>edit.focus());
+let hasBook=true;by('remove').addEventListener('click',()=>{hasBook=false;by('cart').textContent='Total: 0 cents';by('remove').disabled=true;by('cart').setAttribute('tabindex','-1');by('cart').focus()});
+by('order').addEventListener('submit',e=>{e.preventDefault();const address=by('address'),error=by('address-error'),name=by('name');by('confirmation').textContent='';
+if(!name.value.trim()){name.setCustomValidity('Enter a fictional name.');name.reportValidity();name.focus();return;}name.setCustomValidity('');
+if(!address.value.trim()){error.hidden=false;address.setAttribute('aria-invalid','true');address.focus();return;}
+error.hidden=true;address.removeAttribute('aria-invalid');by('confirmation').textContent=hasBook?'Order confirmed':'Add a book before placing an order';});
+by('name').addEventListener('input',()=>by('name').setCustomValidity(''));
+</script>
+</body></html>
