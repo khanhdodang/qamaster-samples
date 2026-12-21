@@ -51,3 +51,8 @@ Dự đoán kết quả khi đăng nhập sai, đúng, thêm sách, thanh toán,
 
 ## Troubleshooting / Khắc phục sự cố
 For session failure, verify server address, installed driver, explicit device and artifact path. For locator failure, inspect the accessibility tree with Appium Inspector; do not replace assertions with sleeps. iOS requires Xcode and simulator; physical signing is outside this sample. / Nếu lỗi session, kiểm tra server, driver, thiết bị và đường dẫn app; nếu lỗi locator, kiểm tra cây accessibility bằng Inspector, không thay assertion bằng sleep. iOS cần Xcode và simulator; ký thiết bị thật ngoài phạm vi.
+
+## Native CI / CI native
+The manually dispatched native-mobile workflow in this repository uses an Android emulator worker and macOS iPhone simulator worker. Both build the included source, install the pinned Appium driver in an isolated runner directory, run the same tests and retain JUnit, failure screenshots and Appium logs. Execute from GitHub Actions only when you intentionally authorize runner cost; no production devices or services are used. The workflow has not been executed here.
+
+Workflow native-mobile chạy thủ công dùng worker emulator Android và worker simulator iPhone macOS. Cả hai build source mẫu, cài driver Appium đã ghim trong thư mục runner cô lập, chạy cùng test và giữ JUnit, ảnh lỗi, log Appium. Chỉ chạy khi chủ động duyệt chi phí runner; không dùng thiết bị hay dịch vụ production. Chưa chạy workflow ở môi trường này.
