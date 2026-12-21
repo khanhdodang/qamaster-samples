@@ -11,6 +11,7 @@ export class BookCart {
   async expectHome(){ await expect(byId('home-title')).toBeDisplayed(); }
   async add(){await byId('add-book').click(); await expect(byId('cart-count')).toHaveText('1');}
   async checkout(){await byId('checkout').click(); await expect(byId('order-confirmed')).toBeDisplayed();}
+  async expectCheckoutDisabled(){await expect(byId('checkout')).toBeDisabled();}
   async expectEmpty(){await expect(byId('cart-count')).toHaveText('0');}
   async signOut(){await byId('sign-out').click(); await expect(byId('login')).toBeDisplayed();}
 }
