@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="460" viewBox="0 0 1040 460" role="img" aria-labelledby="title desc">
+<title id="title">Hosted device: preflight only / Thiết bị cloud: chỉ preflight</title>
+<desc id="desc">Approve budget: MOBILE_ALLOW_CLOUD / Duyệt ngân sách; Pin build: SHA + app id / Ghim build; Target device: OS + device / Chọn thiết bị; Evidence: session / log / video / Bằng chứng. No upload, session or billing without explicit authorization / Không upload, chạy phiên hay tính phí khi chưa duyệt. Original illustration, not a screenshot.</desc>
+<rect width="1040" height="460" rx="24" fill="#f1f5f9"/>
+<rect x="24" y="24" width="992" height="112" rx="15" fill="#102e4b"/>
+<text x="48" y="62" font-family="sans-serif" font-size="28" fill="#ffffff" font-weight="bold" text-anchor="start">Hosted device: preflight only</text>
+<text x="48" y="93" font-family="sans-serif" font-size="23" fill="#dce9fa" font-weight="normal" text-anchor="start">Thiết bị cloud: chỉ preflight</text>
+<text x="992" y="116" font-family="sans-serif" font-size="14" fill="#99f6e4" font-weight="normal" text-anchor="end">Illustration / Minh họa</text>
+<rect x="35" y="165" width="222" height="198" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="61" cy="192" r="16" fill="#167b78"/>
+<text x="61" y="198" font-family="sans-serif" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">1</text>
+<text x="49" y="236" font-family="sans-serif" font-size="20" fill="#102e4b" font-weight="bold" text-anchor="start">Approve budget</text>
+<text x="49" y="265" font-family="sans-serif" font-size="17" fill="#475569" font-weight="normal" text-anchor="start">Duyệt ngân sách</text>
+<rect x="45" y="286" width="202" height="56" rx="10" fill="#e2e8f0"/>
+<text x="146" y="319" font-family="sans-serif" font-size="15" fill="#102e4b" font-weight="bold" text-anchor="middle">MOBILE_ALLOW_CLOUD</text>
+<path d="M261 264 h15 m-6 -6 l6 6 -6 6" stroke="#167b78" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="282" y="165" width="222" height="198" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="308" cy="192" r="16" fill="#167b78"/>
+<text x="308" y="198" font-family="sans-serif" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">2</text>
+<text x="296" y="236" font-family="sans-serif" font-size="20" fill="#102e4b" font-weight="bold" text-anchor="start">Pin build</text>
+<text x="296" y="265" font-family="sans-serif" font-size="17" fill="#475569" font-weight="normal" text-anchor="start">Ghim build</text>
+<rect x="292" y="286" width="202" height="56" rx="10" fill="#e2e8f0"/>
+<text x="393" y="319" font-family="sans-serif" font-size="15" fill="#102e4b" font-weight="bold" text-anchor="middle">SHA + app id</text>
+<path d="M508 264 h15 m-6 -6 l6 6 -6 6" stroke="#167b78" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="529" y="165" width="222" height="198" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="555" cy="192" r="16" fill="#167b78"/>
+<text x="555" y="198" font-family="sans-serif" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">3</text>
+<text x="543" y="236" font-family="sans-serif" font-size="20" fill="#102e4b" font-weight="bold" text-anchor="start">Target device</text>
+<text x="543" y="265" font-family="sans-serif" font-size="17" fill="#475569" font-weight="normal" text-anchor="start">Chọn thiết bị</text>
+<rect x="539" y="286" width="202" height="56" rx="10" fill="#e2e8f0"/>
+<text x="640" y="319" font-family="sans-serif" font-size="15" fill="#102e4b" font-weight="bold" text-anchor="middle">OS + device</text>
+<path d="M755 264 h15 m-6 -6 l6 6 -6 6" stroke="#167b78" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="776" y="165" width="222" height="198" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<circle cx="802" cy="192" r="16" fill="#167b78"/>
+<text x="802" y="198" font-family="sans-serif" font-size="16" fill="#fff" font-weight="bold" text-anchor="middle">4</text>
+<text x="790" y="236" font-family="sans-serif" font-size="20" fill="#102e4b" font-weight="bold" text-anchor="start">Evidence</text>
+<text x="790" y="265" font-family="sans-serif" font-size="17" fill="#475569" font-weight="normal" text-anchor="start">Bằng chứng</text>
+<rect x="786" y="286" width="202" height="56" rx="10" fill="#e2e8f0"/>
+<text x="887" y="319" font-family="sans-serif" font-size="15" fill="#102e4b" font-weight="bold" text-anchor="middle">session / log / video</text>
+<text x="40" y="401" font-family="sans-serif" font-size="19" fill="#102e4b" font-weight="bold" text-anchor="start">No upload, session or billing without explicit authorization</text>
+<text x="40" y="430" font-family="sans-serif" font-size="17" fill="#475569" font-weight="normal" text-anchor="start">Không upload, chạy phiên hay tính phí khi chưa duyệt</text>
+</svg>
