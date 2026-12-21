@@ -1,0 +1,7 @@
+{
+  "name": "qamaster-offline-ai-agent-labs",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": { "test": "node --test runtime.test.ts */agent.test.ts" }
+}

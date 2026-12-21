@@ -100,6 +100,22 @@ The [mobile lab index](mobile-testing/labs.json) now contains 40 labs: 2 origina
 
 - [Evaluation gate](ai-quality/evaluation-gate/README.md) — lesson 340, synthetic versioned case dataset and fail-closed critical gate. Local execution and four tests passed; live model and app publication not verified.
 
+
+### Runnable offline agent projects (#66)
+
+[Agent project index and verification](ai-quality/agents/README.md). Ten TypeScript projects with a shared deterministic mock-tool runtime; no external model/API, real writes, cloud sessions or credentials. Node 24+, no dependencies. Local 46/46 agent tests and 4/4 existing evaluation-gate tests passed; strict TypeScript also passed using installed compiler.
+
+- [Requirements ambiguity agent / Agent phân tích yêu cầu mơ hồ](ai-quality/agents/requirements-agent/README.md) — lesson 804
+- [Risk-driven test design agent / Agent thiết kế ca kiểm thử theo rủi ro](ai-quality/agents/test-design-agent/README.md) — lesson 810
+- [API automation evidence agent / Agent bằng chứng tự động hóa API](ai-quality/agents/automation-agent/README.md) — lesson 816
+- [Failure classification agent / Agent phân loại lỗi](ai-quality/agents/failure-classifier-agent/README.md) — lesson 823
+- [Defect triage and evidence agent / Agent phân loại bug và bằng chứng](ai-quality/agents/defect-triage-agent/README.md) — lesson 826
+- [Regression impact selection agent / Agent chọn hồi quy theo tác động](ai-quality/agents/regression-selection-agent/README.md) — lesson 838
+- [Requirement coverage gap agent / Agent phát hiện khoảng trống bao phủ](ai-quality/agents/coverage-agent/README.md) — lesson 814
+- [Performance evidence analysis agent / Agent phân tích bằng chứng hiệu năng](ai-quality/agents/performance-agent/README.md) — lesson 850
+- [AI evaluation regression agent / Agent hồi quy đánh giá AI](ai-quality/agents/ai-evaluation-agent/README.md) — lesson 849
+- [Release readiness and approval agent / Agent đánh giá sẵn sàng phát hành và phê duyệt](ai-quality/agents/release-readiness-agent/README.md) — lesson 842
+
 ## Security testing practice
 
 - [Authorization matrix](security/authorization-matrix/README.md) — lesson 432, original synthetic in-memory service and eleven positive/negative policy tests. Locally executed; no real system tested. App publication gated by #65.

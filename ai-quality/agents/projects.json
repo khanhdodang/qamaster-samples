@@ -1,0 +1,72 @@
+[
+  {
+    "id": "ai-requirements-agent",
+    "path": "ai-quality/agents/requirements-agent",
+    "lessonId": 804,
+    "language": "typescript",
+    "runCommand": "node --test agent.test.ts"
+  },
+  {
+    "id": "ai-test-design-agent",
+    "path": "ai-quality/agents/test-design-agent",
+    "lessonId": 810,
+    "language": "typescript",
+    "runCommand": "node --test agent.test.ts"
+  },
+  {
+    "id": "ai-automation-agent",
+    "path": "ai-quality/agents/automation-agent",
+    "lessonId": 816,
+    "language": "typescript",
+    "runCommand": "node --test agent.test.ts"
+  },
+  {
+    "id": "ai-failure-classifier-agent",
+    "path": "ai-quality/agents/failure-classifier-agent",
+    "lessonId": 823,
+    "language": "typescript",
+    "runCommand": "node --test agent.test.ts"
+  },
+  {
+    "id": "ai-defect-triage-agent",
+    "path": "ai-quality/agents/defect-triage-agent",
+    "lessonId": 826,
+    "language": "typescript",
+    "runCommand": "node --test agent.test.ts"
+  },
+  {
+    "id": "ai-regression-selection-agent",
+    "path": "ai-quality/agents/regression-selection-agent",
+    "lessonId": 838,
+    "language": "typescript",
+    "runCommand": "node --test agent.test.ts"
+  },
+  {
+    "id": "ai-coverage-agent",
+    "path": "ai-quality/agents/coverage-agent",
+    "lessonId": 814,
+    "language": "typescript",
+    "runCommand": "node --test agent.test.ts"
+  },
+  {
+    "id": "ai-performance-agent",
+    "path": "ai-quality/agents/performance-agent",
+    "lessonId": 850,
+    "language": "typescript",
+    "runCommand": "node --test agent.test.ts"
+  },
+  {
+    "id": "ai-ai-evaluation-agent",
+    "path": "ai-quality/agents/ai-evaluation-agent",
+    "lessonId": 849,
+    "language": "typescript",
+    "runCommand": "node --test agent.test.ts"
+  },
+  {
+    "id": "ai-release-readiness-agent",
+    "path": "ai-quality/agents/release-readiness-agent",
+    "lessonId": 842,
+    "language": "typescript",
+    "runCommand": "node --test agent.test.ts"
+  }
+]
