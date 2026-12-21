@@ -1,8 +1,8 @@
 # BookCart native automation / Tự động hóa native BookCart
 
-Original synthetic, offline demo apps (Android Java and iOS SwiftUI) share stable accessibility identifiers and one WebdriverIO TypeScript test. No network, real accounts or secrets. Local Appium only. Native builds and E2E are not verified by the author of this change; the configuration unit tests are not device evidence.
+Original synthetic, offline demo apps (Android Java and iOS SwiftUI) share stable accessibility identifiers and WebdriverIO TypeScript scenarios. No real accounts or secrets. Local Appium by default; cloud sessions require explicit cost authorization. Native builds and E2E are not verified by the author of this change; the configuration unit tests are not device evidence.
 
-Ứng dụng mẫu Android Java và iOS SwiftUI gốc, dữ liệu giả lập, chạy offline; cùng accessibility ID và một bài kiểm thử WebdriverIO TypeScript. Không dùng mạng, tài khoản thật hay bí mật. Chỉ Appium cục bộ. Chưa xác minh build native hoặc E2E; test cấu hình không phải bằng chứng chạy thiết bị.
+Ứng dụng mẫu Android Java và iOS SwiftUI gốc, dữ liệu giả lập, chạy offline; cùng accessibility ID và các bài kiểm thử WebdriverIO TypeScript. Không dùng tài khoản thật hay bí mật. Mặc định Appium cục bộ; cloud cần duyệt chi phí. Chưa xác minh build native hoặc E2E; test cấu hình không phải bằng chứng chạy thiết bị.
 
 ## Install / Cài đặt
 Node 22+, npm; separate Appium installation in an isolated tools folder:
@@ -56,3 +56,6 @@ For session failure, verify server address, installed driver, explicit device an
 The manually dispatched native-mobile workflow in this repository uses an Android emulator worker and macOS iPhone simulator worker. Both build the included source, install the pinned Appium driver in an isolated runner directory, run the same tests and retain JUnit, failure screenshots and Appium logs. Execute from GitHub Actions only when you intentionally authorize runner cost; no production devices or services are used. The workflow has not been executed here.
 
 Workflow native-mobile chạy thủ công dùng worker emulator Android và worker simulator iPhone macOS. Cả hai build source mẫu, cài driver Appium đã ghim trong thư mục runner cô lập, chạy cùng test và giữ JUnit, ảnh lỗi, log Appium. Chỉ chạy khi chủ động duyệt chi phí runner; không dùng thiết bị hay dịch vụ production. Chưa chạy workflow ở môi trường này.
+
+## Advanced capstone / Đồ án nâng cao
+See [bilingual capstone](../bookcart-capstone/README.md) for executable runner, isolated parallel devices, opt-in real Android emulator connectivity interruption, permission denial, lifecycle, hybrid WebView, cloud preflight and release evidence. Android API 33+ and iOS 16.4+ recommended; freshly installed debug build and matching ChromeDriver required. / Xem đồ án song ngữ để chạy, tách cổng song song, thử ngắt kết nối emulator Android có kiểm soát, từ chối quyền, vòng đời, WebView, kiểm tra cloud và bằng chứng release. Dùng Android API 33+ và iOS 16.4+, app debug cài mới và ChromeDriver tương thích. Native runs have not been executed in this change. / Chưa chạy native trong thay đổi này.

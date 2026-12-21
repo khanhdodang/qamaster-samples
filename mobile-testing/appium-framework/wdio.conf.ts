@@ -1,17 +1,21 @@
 import type {} from '@wdio/types';
 import { browser } from '@wdio/globals';
 import { existsSync,mkdirSync } from 'node:fs';
-import { mobileConfig } from './src/config.ts';
-const target=mobileConfig(process.env);
-if (!existsSync(target.capabilities['appium:app'])) throw new Error('Build the demo app first');
+import { randomUUID } from 'node:crypto';
+import { executionConfig } from './src/config.ts';
+const {app,...target}=executionConfig(process.env);
+if(app && !existsSync(app)) throw new Error('Build the demo app first');
 mkdirSync('artifacts',{recursive:true});
 export const config: WebdriverIO.Config = {
-  runner:'local', hostname:'127.0.0.1', port:target.port, path:'/',
-  specs:['./test/bookcart.e2e.ts'], maxInstances:1, capabilities:[target.capabilities],
-  framework:'mocha', reporters:['spec',['junit',{outputDir:'./artifacts'}]],
-  logLevel:'warn', waitforTimeout:10000, connectionRetryCount:0, connectionRetryTimeout:30000,
-  mochaOpts:{ui:'bdd',timeout:60000},
+  runner:'local', ...target,
+  specs:['./test/bookcart.e2e.ts'], 
+  framework:'mocha', reporters:['spec',['junit',{outputDir:'./artifacts'}],['allure',{outputDir:'./artifacts/allure-results',disableWebdriverStepsReporting:true}]],
+  logLevel:'warn', waitforTimeout:15000, connectionRetryCount:0, connectionRetryTimeout:30000,
+  mochaOpts:{ui:'bdd',timeout:120000},
   afterTest: async (_test,_context,{passed})=>{
-    if(!passed) await browser.saveScreenshot('./artifacts/failure-'+Date.now()+'.png');
+    if(!passed) {
+      try { await browser.saveScreenshot('./artifacts/failure-'+randomUUID()+'.png'); }
+      catch { console.warn('Session unavailable for failure screenshot'); }
+    }
   }
 };
