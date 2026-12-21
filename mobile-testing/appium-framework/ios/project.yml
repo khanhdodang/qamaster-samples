@@ -1,0 +1,14 @@
+name: BookCart
+options:
+  deploymentTarget:
+    iOS: '16.0'
+targets:
+  BookCart:
+    type: application
+    platform: iOS
+    sources: [BookCart]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: store.qamaster.demo
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: '5.0'
