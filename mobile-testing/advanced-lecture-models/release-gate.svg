@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" role="img" aria-labelledby="title desc">
+<title id="title">BookCart evidence gate / Cổng bằng chứng</title>
+<desc id="desc">Failed required checkout and skipped iOS cause hold; both pass allows proceed under the illustrated rule.</desc>
+<rect width="720" height="400" fill="#f8fafc"/>
+<g font-family="sans-serif" fill="#172554">
+<text x="24" y="35" font-size="23" font-weight="bold">BookCart evidence gate / Cổng bằng chứng</text>
+<rect x="25" y="70" width="310" height="88" rx="12" fill="#fee2e2" stroke="#b91c1c"/>
+<text x="43" y="100" font-size="17">Checkout: failed / Lỗi thanh toán</text><text x="43" y="126" font-size="15">Critical + required / Nghiêm trọng + bắt buộc</text>
+<rect x="385" y="70" width="310" height="88" rx="12" fill="#fef3c7" stroke="#92400e"/>
+<text x="403" y="100" font-size="17">iOS: skipped / Bỏ qua</text><text x="403" y="126" font-size="15">Required coverage unknown / Chưa biết độ phủ</text>
+<path d="M180 158 L180 193 L360 193 M540 158 L540 193 L360 193 L360 220" stroke="#475569" stroke-width="3" fill="none"/>
+<rect x="175" y="220" width="370" height="65" rx="12" fill="#fee2e2" stroke="#b91c1c"/>
+<text x="360" y="247" text-anchor="middle" font-weight="bold" font-size="20">HOLD / HOÃN</text><text x="360" y="270" text-anchor="middle" font-size="15">Record both reasons / Ghi cả hai lý do</text>
+<rect x="85" y="310" width="550" height="60" rx="12" fill="#dcfce7" stroke="#166534"/>
+<text x="360" y="335" font-size="17" text-anchor="middle">Both required checks pass → proceed under this rule</text><text x="360" y="356" font-size="15" text-anchor="middle">Cả hai đạt → tiếp tục theo quy tắc minh họa</text>
+</g></svg>
