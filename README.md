@@ -50,7 +50,7 @@ Five additional labs provide a local demo server and four bounded k6 scripts. In
 - [Device matrix](mobile-testing/device-matrix/README.md) — lesson 402, synthetic coverage planning.
 - [Offline synchronization and lost acknowledgement](mobile-testing/offline-sync/README.md) — lesson 405, loopback retry and conflict exercise. Local Node tests passed; physical device behavior remains unverified.
 
-The [mobile lab index](mobile-testing/labs.json) now contains 18 labs: 2 existing companions and 16 new original BookCart manual-testing oracles. Run all with `node mobile-testing/run-labs.mjs` from the repository root (Node 22+). Each new folder has bilingual instructions, a worked model, four executable checks and an authorized-device follow-up. Node 24.24.0 local verification: 71/71 tests passed (64 new + 7 existing); see [verification](mobile-testing/VERIFICATION.md). These are synthetic models and a loopback fixture, not native device or Appium results. App mapping must use the squash commit SHA and retain pinned status pending broader acceptance.
+The [mobile lab index](mobile-testing/labs.json) now contains 40 labs: 2 original companions, 16 manual-testing oracles and 22 additional manual/automation-design oracles. Run all with `node mobile-testing/run-labs.mjs` from the repository root (Node 22+). Each new folder has bilingual instructions, a worked model, four executable checks and an authorized-device follow-up. Node 24.24.0 local verification: 159/159 tests passed (88 new + 71 previous); see [verification](mobile-testing/VERIFICATION.md). These are synthetic models and a loopback fixture, not native device or Appium results. App mapping must use the squash commit SHA and retain pinned status pending broader acceptance.
 
 - [Install and upgrade migration / Cài đặt và di chuyển khi nâng cấp](mobile-testing/install-upgrade-migration/README.md) — lesson 403
 - [Permission denial and recovery / Từ chối quyền và khôi phục](mobile-testing/permission-recovery/README.md) — lesson 404
@@ -68,6 +68,29 @@ The [mobile lab index](mobile-testing/labs.json) now contains 18 labs: 2 existin
 - [Mobile release readiness gate / Điều kiện sẵn sàng phát hành di động](mobile-testing/mobile-release-gate/README.md) — lesson 709
 - [Synthetic storage privacy policy / Chính sách riêng tư lưu trữ giả lập](mobile-testing/privacy-storage-policy/README.md) — lesson 711
 - [Accessibility control evidence / Bằng chứng truy cập nút điều khiển](mobile-testing/accessibility-control-evidence/README.md) — lesson 714
+
+- [Mobile resource budget / Ngân sách tài nguyên di động](mobile-testing/resource-budget/README.md) — lesson 408
+- [Risk-ranked mobile test selection / Chọn ca kiểm thử di động theo rủi ro](mobile-testing/risk-sampling/README.md) — lesson 684
+- [OS and device compatibility gaps / Khoảng trống tương thích OS và thiết bị](mobile-testing/compatibility-evidence/README.md) — lesson 696
+- [ADB target selection and command plan / Chọn thiết bị ADB và lập lệnh](mobile-testing/adb-target-selection/README.md) — lesson 700
+- [Correlating filtered Logcat evidence / Tương quan bằng chứng Logcat đã lọc](mobile-testing/logcat-correlation/README.md) — lesson 701
+- [Time-boxed mobile exploratory charter / Charter khám phá di động giới hạn thời gian](mobile-testing/exploratory-charter/README.md) — lesson 706
+- [Isolated mobile test accounts / Tài khoản kiểm thử di động cô lập](mobile-testing/test-account-allocation/README.md) — lesson 707
+- [TalkBack focus-order evidence / Bằng chứng thứ tự tiêu điểm TalkBack](mobile-testing/talkback-focus-order/README.md) — lesson 712
+- [VoiceOver modal focus restoration / Khôi phục tiêu điểm modal VoiceOver](mobile-testing/voiceover-modal-focus/README.md) — lesson 713
+- [Appium server health response / Phản hồi sức khỏe máy chủ Appium](mobile-testing/appium-health-contract/README.md) — lesson 716
+- [W3C mobile capability contract / Hợp đồng capability di động W3C](mobile-testing/capability-contract/README.md) — lesson 724
+- [Session lifecycle and cleanup / Vòng đời session và dọn dẹp](mobile-testing/session-cleanup/README.md) — lesson 725
+- [Stable accessibility locator contract / Hợp đồng locator accessibility ổn định](mobile-testing/locator-uniqueness/README.md) — lesson 726
+- [Explicit wait and timeout budget / Chờ tường minh và ngân sách timeout](mobile-testing/explicit-wait-budget/README.md) — lesson 732
+- [Bounded scroll-to-element algorithm / Thuật toán cuộn tìm phần tử có giới hạn](mobile-testing/bounded-scroll/README.md) — lesson 734
+- [Hybrid WebView context selection / Chọn context WebView lai](mobile-testing/hybrid-context-routing/README.md) — lesson 742
+- [Parallel mobile driver port plan / Kế hoạch port driver di động song song](mobile-testing/parallel-port-plan/README.md) — lesson 744
+- [Mobile network fault recovery policy / Chính sách khôi phục lỗi mạng di động](mobile-testing/network-fault-policy/README.md) — lesson 747
+- [Mobile flaky-run triage / Phân loại lượt chạy di động không ổn định](mobile-testing/flaky-run-triage/README.md) — lesson 748
+- [Device fixture setup and cleanup isolation / Cô lập fixture thiết bị khi setup và cleanup](mobile-testing/fixture-isolation/README.md) — lesson 753
+- [Mobile result and artifact completeness / Độ đầy đủ kết quả và artifact di động](mobile-testing/artifact-completeness/README.md) — lesson 758
+- [Device lab capacity and wave planning / Lập năng lực lab thiết bị và đợt chạy](mobile-testing/device-capacity-plan/README.md) — lesson 764
 
 ## Optional programming practice
 

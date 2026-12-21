@@ -160,5 +160,203 @@
     "runCommand": "node --test model.test.mjs",
     "license": "MIT",
     "status": "unverified"
+  },
+  {
+    "id": "mobile-resource-budget",
+    "path": "mobile-testing/resource-budget",
+    "lessonId": 408,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-risk-sampling",
+    "path": "mobile-testing/risk-sampling",
+    "lessonId": 684,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-compatibility-evidence",
+    "path": "mobile-testing/compatibility-evidence",
+    "lessonId": 696,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-adb-target-selection",
+    "path": "mobile-testing/adb-target-selection",
+    "lessonId": 700,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-logcat-correlation",
+    "path": "mobile-testing/logcat-correlation",
+    "lessonId": 701,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-exploratory-charter",
+    "path": "mobile-testing/exploratory-charter",
+    "lessonId": 706,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-test-account-allocation",
+    "path": "mobile-testing/test-account-allocation",
+    "lessonId": 707,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-talkback-focus-order",
+    "path": "mobile-testing/talkback-focus-order",
+    "lessonId": 712,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-voiceover-modal-focus",
+    "path": "mobile-testing/voiceover-modal-focus",
+    "lessonId": 713,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-appium-health-contract",
+    "path": "mobile-testing/appium-health-contract",
+    "lessonId": 716,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-capability-contract",
+    "path": "mobile-testing/capability-contract",
+    "lessonId": 724,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-session-cleanup",
+    "path": "mobile-testing/session-cleanup",
+    "lessonId": 725,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-locator-uniqueness",
+    "path": "mobile-testing/locator-uniqueness",
+    "lessonId": 726,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-explicit-wait-budget",
+    "path": "mobile-testing/explicit-wait-budget",
+    "lessonId": 732,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-bounded-scroll",
+    "path": "mobile-testing/bounded-scroll",
+    "lessonId": 734,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-hybrid-context-routing",
+    "path": "mobile-testing/hybrid-context-routing",
+    "lessonId": 742,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-parallel-port-plan",
+    "path": "mobile-testing/parallel-port-plan",
+    "lessonId": 744,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-network-fault-policy",
+    "path": "mobile-testing/network-fault-policy",
+    "lessonId": 747,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-flaky-run-triage",
+    "path": "mobile-testing/flaky-run-triage",
+    "lessonId": 748,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-fixture-isolation",
+    "path": "mobile-testing/fixture-isolation",
+    "lessonId": 753,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-artifact-completeness",
+    "path": "mobile-testing/artifact-completeness",
+    "lessonId": 758,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
+  },
+  {
+    "id": "mobile-device-capacity-plan",
+    "path": "mobile-testing/device-capacity-plan",
+    "lessonId": 764,
+    "language": "javascript",
+    "runCommand": "node --test model.test.mjs",
+    "license": "MIT",
+    "status": "unverified"
   }
 ]
