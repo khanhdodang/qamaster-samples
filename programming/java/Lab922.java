@@ -1,0 +1,17 @@
+import java.util.*;
+import java.util.concurrent.*;
+import java.util.function.*;
+import java.math.BigDecimal;
+
+class Lab922 {
+  static void check(boolean condition,String message) { if(!condition)throw new AssertionError(message); }
+  
+  public static void main(String[] args) {
+    Predicate<String> coupon = value -> !value.strip().isEmpty();
+    check(!coupon.test(" "),"space");
+    check(!coupon.test(""),"empty");
+    check(coupon.test(" SAVE "),"nonempty");
+    check(!coupon.test("\t"),"tab");
+    System.out.println("PASS 922");
+  }
+}
