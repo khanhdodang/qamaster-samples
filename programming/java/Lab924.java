@@ -1,16 +1,34 @@
-import java.util.*;
-import java.util.concurrent.*;
-import java.util.function.*;
-import java.math.BigDecimal;
-
 class Lab924 {
-  static void check(boolean condition,String message) { if(!condition)throw new AssertionError(message); }
-  record Outcome(int status,int cents,int orders){}
-  static Outcome checkout(double q){ return q==Math.rint(q)&&q>=1&&q<=99?new Outcome(201,(int)q*199,1):new Outcome(422,0,0); }
-  public static void main(String[] args) {
-    int[][] cases={{1,201,199,1},{99,201,19701,1},{0,422,0,0},{100,422,0,0},{2,201,398,1}};
-    for (int[] c: cases) check(checkout(c[0]).equals(new Outcome(c[1],c[2],c[3])),"quantity "+c[0]);
-    check(checkout(1.5).equals(new Outcome(422,0,0)),"fractional");
-    System.out.println("PASS 924");
-  }
+    record Outcome(int status, int cents, int orders) {}
+    record Case(double quantity, Outcome expected) {}
+
+    static Outcome checkout(double q) {
+        if (Double.isFinite(q) && q == Math.rint(q) && q >= 1 && q <= 99) {
+            return new Outcome(201, (int) q * 199, 1);
+        }
+        return new Outcome(422, 0, 0);
+    }
+
+    public static void main(String[] args) {
+        Outcome rejected = new Outcome(422, 0, 0);
+        Case[] cases = {
+            new Case(1, new Outcome(201, 199, 1)),
+            new Case(2, new Outcome(201, 398, 1)),
+            new Case(98, new Outcome(201, 19502, 1)),
+            new Case(99, new Outcome(201, 19701, 1)),
+            new Case(-1, rejected), new Case(0, rejected),
+            new Case(100, rejected), new Case(1.5, rejected),
+            new Case(98.5, rejected), new Case(Double.NaN, rejected),
+            new Case(Double.POSITIVE_INFINITY, rejected),
+            new Case(Double.NEGATIVE_INFINITY, rejected)
+        };
+        for (Case c : cases) {
+            Outcome actual = checkout(c.quantity());
+            if (!c.expected().equals(actual)) {
+                throw new AssertionError("quantity=" + c.quantity()
+                    + " expected=" + c.expected() + " actual=" + actual);
+            }
+        }
+        System.out.println("PASS 924: " + cases.length + " cases");
+    }
 }
