@@ -1,7 +1,23 @@
+import unittest
+
+
 def checkout(q):
     if type(q) is int and 1 <= q <= 99:
-        return {"status":201,"cents":q*199,"orders":1}
-    return {"status":422,"cents":0,"orders":0}
-for q, status, cents, orders in [(1,201,199,1),(99,201,19701,1),(0,422,0,0),(100,422,0,0),(1.5,422,0,0)]:
-    assert checkout(q) == {"status":status,"cents":cents,"orders":orders}, f"quantity={q}"
-print("PASS 906")
+        return {"status": 201, "cents": q * 199, "orders": 1}
+    return {"status": 422, "cents": 0, "orders": 0}
+
+
+class CheckoutTests(unittest.TestCase):
+    def test_valid_quantities(self):
+        for q, cents in [(1, 199), (2, 398), (99, 19701)]:
+            with self.subTest(q=q):
+                self.assertEqual(checkout(q), {"status": 201, "cents": cents, "orders": 1})
+
+    def test_invalid_quantities(self):
+        for q in [-1, 0, 100, True, False, 1.0, 1.5, "2", None, []]:
+            with self.subTest(q=q):
+                self.assertEqual(checkout(q), {"status": 422, "cents": 0, "orders": 0})
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
