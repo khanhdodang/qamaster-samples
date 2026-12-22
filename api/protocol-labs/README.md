@@ -57,3 +57,15 @@ Consumer phụ thuộc operation GetOrder và tên message yêu cầu/response t
 Exercise/solution: Change GetOrderResponse to a different message: the compatibility assertion fails. Retain the old contract or coordinate an explicit versioned breaking change.
 
 Bài tập/lời giải: Đổi GetOrderResponse thành message khác: assertion tương thích thất bại. Giữ hợp đồng cũ hoặc phối hợp thay đổi phá vỡ có phiên bản rõ ràng.
+
+### Expanded WSDL QName exercise / Bài QName WSDL mở rộng
+
+![WSDL QName contract](wsdl-qname.svg)
+
+English: Run `python lab-930.py` (PASS 930), then `python -m unittest -v test_lab_930.py` (nine tests). The consumer depends on the WSDL 1.1 Orders/GetOrder input and output message qualified names. A prefix is an alias, not part of the business identity; compare namespace URI and local name. The parser retains in-scope namespace declarations for each element so local prefix shadowing cannot pass a root-only check. Validate the target namespace, one portType/operation/input/output, and each required message declaration.
+
+Beginner: rename tns to shop while retaining urn:bookstore. Solution: identical QName, PASS. Intermediate: change only namespace URI or output name. Solution: contract mismatch even if XML is well-formed. Advanced: shadow tns on the output element, remove or duplicate the response declaration, or use an unbound prefix. Solution: separate failures, no compatibility pass. Run the corresponding tests and inspect exact errors. This only checks a trusted local WSDL fragment; imported schemas, type changes, binding and transport, SOAP fault behavior and end-to-end compatibility require separate validation. It refuses DTD/entity declarations but is not a production XML security parser.
+
+Tiếng Việt: Chạy `python lab-930.py` (PASS 930), rồi `python -m unittest -v test_lab_930.py` (chín test). Consumer phụ thuộc QName message input/output của Orders/GetOrder WSDL 1.1. Prefix là bí danh, không phải định danh nghiệp vụ; đối chiếu URI namespace và tên cục bộ. Parser giữ khai báo namespace trong phạm vi mỗi element để shadow prefix cục bộ không thể qua kiểm tra chỉ ở root. Kiểm tra target namespace, đúng một portType/operation/input/output và khai báo message yêu cầu.
+
+Cơ bản: đổi tns thành shop nhưng giữ urn:bookstore. Lời giải: QName giống nhau, PASS. Trung cấp: chỉ đổi URI namespace hoặc tên output. Lời giải: sai hợp đồng dù XML well-formed. Nâng cao: shadow tns tại element output, xóa hoặc nhân đôi khai báo response hay dùng prefix chưa khai báo. Lời giải: lỗi riêng, không đạt tương thích. Chạy test tương ứng và xem lỗi chính xác. Chỉ kiểm fragment WSDL cục bộ tin cậy; import schema, đổi kiểu, binding/transport, SOAP fault và tương thích đầu cuối cần validation riêng. Từ chối khai báo DTD/entity nhưng không phải parser bảo mật XML sản xuất.
