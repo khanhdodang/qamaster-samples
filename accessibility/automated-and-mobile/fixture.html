@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Local accessible checkout fixture</title></head>
+<body>
+<header><h1>BookCart demo</h1></header>
+<main id="checkout">
+<p id="status" role="status">Ready</p>
+<ul id="books">
+ <li id="a">Book A <button aria-label="Remove Book A" onclick="document.querySelector('#a').remove();document.querySelector('#status').textContent='Book A removed'">Remove</button></li>
+ <li id="b">Book B <button aria-label="Remove Book B" onclick="document.querySelector('#b').remove();document.querySelector('#status').textContent='Book B removed'">Remove</button></li>
+</ul>
+<button id="open" onclick="document.querySelector('#dialog').showModal()">Confirm order</button>
+<dialog id="dialog" aria-labelledby="title"><h2 id="title">Confirm order</h2><button id="close" onclick="document.querySelector('#dialog').close()">Cancel</button><button id="broken" onclick="document.querySelector('#status').textContent='Confirmed'"></button></dialog>
+</main>
+<footer><p>Local demo</p></footer>
+</body></html>
