@@ -1,0 +1,17 @@
+{
+  "name": "automated-and-mobile",
+  "version": "1.0.0",
+  "description": "Local synthetic axe and Playwright accessibility fixture",
+  "main": "index.js",
+  "scripts": {
+    "test": "node browser-check.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "playwright": "1.66.1"
+  }
+}
