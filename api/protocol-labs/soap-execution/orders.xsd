@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:tns="urn:booknest:orders" targetNamespace="urn:booknest:orders" elementFormDefault="qualified">
+  <xs:simpleType name="OrderId"><xs:restriction base="xs:string"><xs:pattern value="O-[0-9]+"/></xs:restriction></xs:simpleType>
+  <xs:complexType name="Request"><xs:sequence><xs:element name="orderId" type="tns:OrderId"/></xs:sequence></xs:complexType>
+  <xs:complexType name="Response"><xs:sequence><xs:element name="orderId" type="tns:OrderId"/><xs:element name="total" type="xs:decimal"/></xs:sequence></xs:complexType>
+  <xs:complexType name="FaultDetail"><xs:sequence><xs:element name="code" type="xs:string"/></xs:sequence></xs:complexType>
+  <xs:element name="GetOrderRequest" type="tns:Request"/>
+  <xs:element name="GetOrderResponse" type="tns:Response"/>
+  <xs:element name="ValidationFault" type="tns:FaultDetail"/>
+</xs:schema>
