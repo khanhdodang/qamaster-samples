@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BookCart practice: recover from form errors</title>
+<style>
+  * { box-sizing:border-box; }
+  body { max-width:40rem; margin:auto; padding:1rem; font:1rem/1.5 system-ui,sans-serif; color:#182f46; background:#fff; }
+  label { display:block; font-weight:650; margin-top:1rem; }
+  input,button { font:inherit; max-width:100%; padding:.55rem; margin:.25rem 0; }
+  input { width:100%; border:2px solid #52728c; border-radius:.25rem; }
+  button { background:#183f63; color:white; border:2px solid #183f63; border-radius:.25rem; }
+  a { color:#0e4f87; text-decoration:underline; }
+  :focus-visible,#error-summary:focus { outline:3px solid #8a3e00; outline-offset:3px; }
+  .error { color:#8c1c13; font-weight:650; margin:.25rem 0; }
+  [aria-invalid="true"] { border-color:#8c1c13; }
+  #error-summary { padding:.75rem; border:3px solid #8c1c13; overflow-wrap:anywhere; }
+  #error-summary h2 { margin-top:0; }
+  [hidden] { display:none !important; }
+</style>
+</head>
+<body>
+<main>
+<h1>Practice checkout</h1>
+<p>Use only fictional data. Nothing is sent or purchased.</p>
+<section id="error-summary" aria-labelledby="error-title" tabindex="-1" hidden>
+  <h2 id="error-title">Correct the following fields</h2>
+  <ul id="error-items"></ul>
+</section>
+<form id="checkout" novalidate>
+  <label for="email">Email address (required)</label>
+  <input id="email" type="email" required autocomplete="off" aria-describedby="email-hint">
+  <p id="email-hint">Example: learner@example.test</p>
+  <p id="email-error" class="error" hidden></p>
+  <label for="quantity">Quantity (required)</label>
+  <input id="quantity" type="text" inputmode="numeric" required autocomplete="off" aria-describedby="quantity-hint">
+  <p id="quantity-hint">Enter a whole number from 1 to 5.</p>
+  <p id="quantity-error" class="error" hidden></p>
+  <label for="note">Delivery note (optional)</label>
+  <input id="note" type="text" autocomplete="off">
+  <button type="submit">Check order</button>
+</form>
+<p id="result" role="status" aria-atomic="true"></p>
+</main>
+<script>
+(() => {
+  const form = document.getElementById('checkout');
+  const summary = document.getElementById('error-summary');
+  const items = document.getElementById('error-items');
+  const result = document.getElementById('result');
+  const email = document.getElementById('email');
+  const qty = document.getElementById('quantity');
+  let attempted = false;
+  // Deliberately constrained fixture: no claim of full email address validation.
+  const rules = [
+    { field:email, hint:'email-hint', error:'email-error', message:'Email address: enter an address with @ and a domain, e.g. learner@example.test.',
+      valid:() => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim()) },
+    { field:qty, hint:'quantity-hint', error:'quantity-error', message:'Quantity: enter a whole number from 1 to 5.',
+      valid:() => /^[1-5]$/.test(qty.value.trim()) },
+  ];
+  function updateErrors(submit) {
+    const invalid = rules.filter(rule => !rule.valid());
+    for (const rule of rules) {
+      const error = document.getElementById(rule.error);
+      const failed = invalid.includes(rule);
+      error.hidden = !failed;
+      error.textContent = failed ? rule.message : '';
+      if (failed) rule.field.setAttribute('aria-invalid','true');
+      else rule.field.removeAttribute('aria-invalid');
+      rule.field.setAttribute('aria-describedby',failed ? rule.hint+' '+rule.error : rule.hint);
+    }
+    summary.hidden = invalid.length === 0;
+    items.replaceChildren(...invalid.map(rule => {
+      const li = document.createElement('li');
+      const link = document.createElement('a');
+      link.href = '#'+rule.field.id;
+      link.textContent = rule.message;
+      link.addEventListener('click', event => { event.preventDefault(); rule.field.focus(); });
+      li.append(link);
+      return li;
+    }));
+    if (submit && invalid.length) summary.focus();
+    return invalid.length === 0;
+  }
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    attempted = true;
+    result.textContent = '';
+    if (updateErrors(true)) result.textContent = 'Practice order checked. Nothing was sent.';
+  });
+  form.addEventListener('input', event => {
+    result.textContent = '';
+    // Keep entered values, clear corrected error associations, and never move
+    // focus while the learner is typing. No repeated assertive live alerts.
+    if (attempted && rules.some(r=>r.field===event.target)) updateErrors(false);
+  });
+})();
+</script>
+</body>
+</html>

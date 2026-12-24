@@ -1,0 +1,14 @@
+{
+  "name": "qamaster-accessible-form-error-recovery",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Original local accessible form error recovery fixture",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node --test form.test.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  }
+}
