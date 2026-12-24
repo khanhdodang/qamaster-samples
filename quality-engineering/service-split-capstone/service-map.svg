@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+<title id="title">Service split test boundaries</title><desc id="desc">Orders payment and shipping seams need owned contracts; inventory and notifications have distinct failure evidence. No deployed services.</desc>
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8Z" fill="#405878"/></marker></defs>
+<rect width="900" height="330" rx="18" fill="#f2f6fb"/><g font-family="sans-serif" font-size="17" fill="#14253f">
+<text x="25" y="30" font-size="21" font-weight="bold">BookNest synthetic service split / Tách dịch vụ giả lập</text>
+<g fill="#fff" stroke="#405878" stroke-width="2"><rect x="30" y="70" width="170" height="80" rx="10"/><rect x="360" y="70" width="170" height="80" rx="10"/><rect x="690" y="70" width="180" height="80" rx="10"/><rect x="30" y="220" width="170" height="80" rx="10"/><rect x="690" y="220" width="180" height="80" rx="10"/></g>
+<text x="45" y="100">Orders</text><text x="45" y="125">Identity + state</text><text x="375" y="100">Payments</text><text x="375" y="125">Retry + 1 capture</text><text x="705" y="100">Shipping</text><text x="705" y="125">1 dispatch intent</text><text x="45" y="250">Inventory</text><text x="45" y="275">1 reservation</text><text x="705" y="250">Notification</text><text x="705" y="275">Retry ≤ 3</text>
+<g stroke="#405878" stroke-width="3" fill="none" marker-end="url(#a)"><path d="M200 110H350"/><path d="M530 110H680"/><path d="M115 150V210"/><path d="M780 150V210"/></g><g font-size="13"><text x="225" y="98">contract: payments</text><text x="550" y="98">contract: shipping</text><text x="130" y="183">contract: orders</text><text x="795" y="183">async model</text></g>
+<text x="245" y="240" font-size="16">Unit → contract → targeted E2E</text><text x="245" y="265" font-size="14">Separate evidence, owner and residual risk</text></g></svg>
