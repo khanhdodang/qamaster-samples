@@ -99,6 +99,7 @@ The [mobile lab index](mobile-testing/labs.json) now contains 40 labs: 2 origina
 ## AI Quality Engineering practice
 
 - [Evaluation gate](ai-quality/evaluation-gate/README.md) — lesson 340, synthetic versioned case dataset and fail-closed critical gate. Local execution and four tests passed; live model and app publication not verified.
+- [AI release evaluation pipeline capstone / Capstone pipeline đánh giá phát hành AI](ai-quality/ci-release-capstone/README.md) — lessons 505, 866, 867. Version-bound golden fixture, baseline/candidate regression, critical and per-risk gates, exact classroom review; 12 local tests and ten CLI scenarios passed. Mock evidence only; no deployment or external AI calls.
 
 
 ### Runnable offline agent projects (#66)
