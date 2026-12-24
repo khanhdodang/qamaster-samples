@@ -1,0 +1,5 @@
+Synthetic recorded proposal — NOT an AI run, not executed:
+Task R1: for cart fixture-1, quantity 2, unit price 10, total must be 20.
+Proposed assertion: HTTP status is 200 and response has a total field.
+Review: rejects weak presence-only assertion; it would accept total=12 on the mutant.
+Reviewed replacement: checkout.test.mjs asserts exact fixture identity, quantity, price and total=20. No secrets, arbitrary code execution, external network or shared environment.

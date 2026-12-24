@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "sourceRevision": "ce146f141ee72eb85cb29f8c4f332e8a4ce60281",
+  "sourceBlobs": {
+    "qa-skill-contracts.json": "dcc75ac7ed70143e559afe84e5ec81e2ad2a2b36",
+    "qa-skill-contract.ts": "d6fdf9f5a11efac96a6c6c6a440eb22b7fd3fc8b"
+  },
+  "files": {
+    "qa-skill-contracts.json": "5f2a2d9908750851878db142e2047de4f9164d844b14a2d2dfd6906e8173a0ea",
+    "qa-skill-contract.ts": "b3f6cff5703caa6ba53c78f7d92e8274e38f189c747ceb1ef139c05a7adb3175",
+    "SKILL.md": "a0258052c9c4db22e1f16b6a37268bff43349a9d723b0e33d29c86eceea66c92"
+  },
+  "skills": [
+    {
+      "id": "qa-requirement-analysis",
+      "version": "1.0.0",
+      "sha256": "a0bc09de4f5291ec97226a1a6783858401427e7955d02144035e83dc53eb74a7"
+    },
+    {
+      "id": "qa-requirement-gap",
+      "version": "1.0.0",
+      "sha256": "ab3b88baf5329f24f87caf0887d5bcdbae32fa5bf7c33547a65ab51eba9abf0e"
+    },
+    {
+      "id": "qa-acceptance-criteria",
+      "version": "1.0.0",
+      "sha256": "4984854974db8123966c1d7c037ea807165a4247ec27ec98e2551662f9364eaf"
+    },
+    {
+      "id": "qa-impact-analysis",
+      "version": "1.0.0",
+      "sha256": "6ff3085086a50e8ccabf323c82590960683e5c9809bc096ac4f65c2fc3a170ed"
+    },
+    {
+      "id": "qa-test-strategy",
+      "version": "1.0.0",
+      "sha256": "863caea9fcb2ebe2aa4ff5f3940362b4d1794241ad6d5ec9fdec7ddf4e0d6258"
+    },
+    {
+      "id": "qa-test-plan",
+      "version": "1.0.0",
+      "sha256": "3e86a640e79d9d3c20c612433f8603db1fa7ff3f7b59a34f91098e756cc72b7e"
+    },
+    {
+      "id": "qa-risk-analysis",
+      "version": "1.0.0",
+      "sha256": "b79d37fd2d10c614cd3f0bff16918ebb6a3ce1828e39d5a6abed26e4b61ab2a4"
+    },
+    {
+      "id": "qa-rtm",
+      "version": "1.0.0",
+      "sha256": "7da3bc1d0ef8192aaed05e07acde6b93a3058615c5d2d73ab7bfe6bda1f0d31b"
+    },
+    {
+      "id": "qa-test-scenarios",
+      "version": "1.0.0",
+      "sha256": "4245bcd4c0cef16a1380179322d6309998ab29c951e6fd3686302febd51d3660"
+    },
+    {
+      "id": "qa-test-cases",
+      "version": "1.0.0",
+      "sha256": "298d77b88a6a97a1e78199b34907608a0fee95013d3c2f84a84fbe272de30065"
+    },
+    {
+      "id": "qa-negative-testing",
+      "version": "1.0.0",
+      "sha256": "88c1469ba4f08e21eb19837c69c60988558ebcf3617b151a703061803f1f0337"
+    },
+    {
+      "id": "qa-boundary-testing",
+      "version": "1.0.0",
+      "sha256": "0b0bf2b0760f110b3da956857bfc1e06f680629d4a3352641cbf9e2da4e4b1c7"
+    },
+    {
+      "id": "qa-decision-table",
+      "version": "1.0.0",
+      "sha256": "19b0e7e64900be5c330e3cb7486d23496a41dfd4bc22b34e4fdcc0a605cdf7e6"
+    },
+    {
+      "id": "qa-test-data",
+      "version": "1.0.0",
+      "sha256": "6437888f7386455099c0684d9f4f81a956071ab9a0335926eb76e7300cf0ea95"
+    },
+    {
+      "id": "qa-test-review",
+      "version": "1.0.0",
+      "sha256": "4c9e84d2af10b081b50d6f5761cecda8ed01a54e3f365d4aa7130861b6dfb839"
+    },
+    {
+      "id": "qa-defect-report",
+      "version": "1.0.0",
+      "sha256": "2fec58a5413d92e5e25fdf1defef4079025515d72ca04fcaedc0c69de1fd54c4"
+    },
+    {
+      "id": "qa-defect-priority",
+      "version": "1.0.0",
+      "sha256": "95c3e177e9f977c6363de3fa09b0965b1b27db57c207bde32ae3a9426d934df8"
+    },
+    {
+      "id": "qa-root-cause",
+      "version": "1.0.0",
+      "sha256": "d7e4a969b32330af0c865950c2003114347c4151c2ba2c39047e97f5b79a4db3"
+    },
+    {
+      "id": "qa-playwright",
+      "version": "1.0.0",
+      "sha256": "92a1cb8da43011c90afbd93b36bddd8e6711c0e8d6009c20969d0f8d615cabb3"
+    },
+    {
+      "id": "qa-api-testing",
+      "version": "1.0.0",
+      "sha256": "02d60d6a37414072c3b27b36d47a90c73d46e7853564207fdda10a6cc1bce631"
+    },
+    {
+      "id": "qa-sql-validation",
+      "version": "1.0.0",
+      "sha256": "42b9ba0f8151e8291e9de999d6e411755f1bc760041f430887290ce838a15d3f"
+    },
+    {
+      "id": "qa-flaky-analysis",
+      "version": "1.0.0",
+      "sha256": "8c2f05e9207d6abfe8258e2af856cc9069053c13c1799e22c965a6db7b6addb1"
+    },
+    {
+      "id": "qa-regression-optimization",
+      "version": "1.0.0",
+      "sha256": "f1e3aff6bdb9b5665fd293806a844ce718c68653e2ee9d4bc9e957b031d3ed38"
+    },
+    {
+      "id": "qa-mobile-testing",
+      "version": "1.0.0",
+      "sha256": "27999137b3f29a651d8f2f0a241b32af364e9b584cc2dfbe5d26ed35552a8537"
+    },
+    {
+      "id": "qa-failure-triage",
+      "version": "1.0.0",
+      "sha256": "8f7dd4d1d90203877b3038e8be9e988ae023cb94fdf3843e47917452fadf8e3d"
+    },
+    {
+      "id": "qa-coverage-analysis",
+      "version": "1.0.0",
+      "sha256": "9bb943a0e8f55180fadb7a918ecf0e771ea7a6beaf811fc10d966f513f9f8110"
+    },
+    {
+      "id": "qa-release-readiness",
+      "version": "1.0.0",
+      "sha256": "51ac0d07d855f5082b607f7d8590d8fc5091fb3e693a08eb26d65515e55e1842"
+    },
+    {
+      "id": "qa-ai-evaluation",
+      "version": "1.0.0",
+      "sha256": "c0b89fd412d43aade05ccfc75268966d270ce5f6dfbee88ea75148d7d110a305"
+    },
+    {
+      "id": "qa-rag-evaluation",
+      "version": "1.0.0",
+      "sha256": "01cb9f13abdd6a037405e71bc2742ac9df4a7a38e4020fdf3dfaa6e49a9f0687"
+    },
+    {
+      "id": "qa-agent-evaluation",
+      "version": "1.0.0",
+      "sha256": "2474a50a1e3d8f8cd60d0cc6bbda86082f217e6c3a216abdd037af40239fa488"
+    }
+  ]
+}
