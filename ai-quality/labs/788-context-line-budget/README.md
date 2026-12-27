@@ -1,5 +1,12 @@
 # 788 — Context budget and oversize-line check
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** ShopNow synthetic log lines, a rough 1.5 tokens/word estimate, context 500 and 100 reserved for answer.

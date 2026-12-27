@@ -2,7 +2,17 @@
 
 ![Simulator selection and cleanup](preflight.svg)
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`preflight.mjs`](preflight.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`preflight.svg`](preflight.svg) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`preflight.test.mjs`](preflight.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
+
 Objective: distinguish a simulator lane from physical-device signing; verify host, approved Xcode, exact runtime/UUID, artifact target and bundle ID before running. Node 22+; run `node --test preflight.test.mjs` offline. Expected seven passes; no simulator, Appium, CI minutes or cloud is used.
 
 The synthetic inventory has two simulator UUIDs, one shutdown authorized target and one already booted unrelated device. The pure planner returns argument arrays rather than executing shell commands. The selected target is supplied by the lab operator, not inferred from the name or first booted device. If it was originally shutdown, the plan includes boot, bootstatus, install and launch, and a cleanup command for that UUID only. A prebooted target produces no shutdown command; confirm its ownership and app-data policy separately.
@@ -16,6 +26,7 @@ On an authorized macOS host, gather actual evidence with `xcodebuild -version`, 
 Assessment: two devices are booted, launch uses "booted", and the job calls shutdown all. Is this isolated? No: the alias does not uniquely select the intended device and cleanup can affect another job. Exact UUID, explicit ownership and scoped cleanup are necessary; changing the retry count or report format is irrelevant.
 
 ## Tiếng Việt
+
 Mục tiêu: phân biệt làn simulator với ký thiết bị thật; xác minh host, Xcode đã duyệt, runtime/UUID chính xác, đích artifact và ID bundle trước khi chạy. Node 22+; chạy `node --test preflight.test.mjs` ngoại tuyến. Mong đợi bảy test đạt; không dùng simulator, Appium, phút CI hay cloud.
 
 Inventory giả lập có hai UUID simulator, một đích được phép đang Shutdown và một thiết bị không liên quan đang Booted. Planner thuần trả mảng đối số thay vì thực thi shell. Đích do người vận hành chỉ định, không suy từ tên hay thiết bị boot đầu tiên. Nếu ban đầu Shutdown, plan có boot, bootstatus, install, launch và lệnh dọn đúng UUID đó. Đích đã Booted không sinh lệnh shutdown; xác nhận riêng quyền sở hữu và chính sách dữ liệu app.

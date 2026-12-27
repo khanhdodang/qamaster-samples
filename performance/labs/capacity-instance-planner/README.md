@@ -1,5 +1,13 @@
 # Capacity instance planner / Lập kế hoạch số instance
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`model.mjs`](model.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`model.test.mjs`](model.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 Node.js 22+. Synthetic data; model only, execution of the named load tool is not part of this lab.

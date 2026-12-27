@@ -1,5 +1,12 @@
 # 813 — Synthetic order dataset schema
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Generated synthetic order rows with example.test email, positive price, quantity 1–10 and five-digit postcode.

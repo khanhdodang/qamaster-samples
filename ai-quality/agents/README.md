@@ -32,6 +32,7 @@ Tại thư mục này chạy `npm test` hoặc `node --test runtime.test.ts */ag
 2026-12-21: Node v24.24.0, 46/46 test agent (40 project + 6 runtime), 4/4 test đánh giá cũ; đã chạy 10 CLI xem trước và phê duyệt mock đúng hash. Strict TypeScript noEmit tất cả source/test đạt với TypeScript và Node declaration cục bộ. Không dịch vụ trả phí, model, đích ngoài, tạo issue thật hay chạy app/thiết bị. So hash minh họa review đúng payload, không xác thực danh tính, chống replay bền vững hay cấp quyền thật. Đơn vị chi phí giả lập, không phải tiền. Agent thật cần đánh giá đe dọa độc lập, kiểm tra hợp đồng, audit bền vững và phê duyệt xác thực.
 
 ## Projects / Dự án
+
 - [Requirements ambiguity agent / Agent phân tích yêu cầu mơ hồ](requirements-agent/README.md) — lesson 804
 - [Risk-driven test design agent / Agent thiết kế ca kiểm thử theo rủi ro](test-design-agent/README.md) — lesson 810
 - [API automation evidence agent / Agent bằng chứng tự động hóa API](automation-agent/README.md) — lesson 816
@@ -42,3 +43,23 @@ Tại thư mục này chạy `npm test` hoặc `node --test runtime.test.ts */ag
 - [Performance evidence analysis agent / Agent phân tích bằng chứng hiệu năng](performance-agent/README.md) — lesson 850
 - [AI evaluation regression agent / Agent hồi quy đánh giá AI](ai-evaluation-agent/README.md) — lesson 849
 - [Release readiness and approval agent / Agent đánh giá sẵn sàng phát hành và phê duyệt](release-readiness-agent/README.md) — lesson 842
+
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`package.json`](package.json) — Configuration / Cấu hình.
+- [`projects.json`](projects.json) — Configuration / Cấu hình.
+- [`runtime.test.ts`](runtime.test.ts) — Test / Kiểm thử.
+- [`runtime.ts`](runtime.ts) — Source or reference / Mã hoặc tài liệu.
+- [`ai-evaluation-agent/`](ai-evaluation-agent/) — Project files / Tệp liên quan.
+- [`automation-agent/`](automation-agent/) — Project files / Tệp liên quan.
+- [`coverage-agent/`](coverage-agent/) — Project files / Tệp liên quan.
+- [`defect-triage-agent/`](defect-triage-agent/) — Project files / Tệp liên quan.
+- [`failure-classifier-agent/`](failure-classifier-agent/) — Project files / Tệp liên quan.
+- [`performance-agent/`](performance-agent/) — Project files / Tệp liên quan.
+- [`regression-selection-agent/`](regression-selection-agent/) — Project files / Tệp liên quan.
+- [`release-readiness-agent/`](release-readiness-agent/) — Project files / Tệp liên quan.
+- [`requirements-agent/`](requirements-agent/) — Project files / Tệp liên quan.
+- [`test-design-agent/`](test-design-agent/) — Project files / Tệp liên quan.
+<!-- sample-project-files:end -->

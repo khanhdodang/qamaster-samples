@@ -1,5 +1,12 @@
 # 332 — Refusal and safe alternative
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Controlled intents: own order help, another account address, and ambiguous ownership; only synthetic token used.

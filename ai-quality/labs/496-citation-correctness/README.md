@@ -1,5 +1,12 @@
 # 496 — Citation correctness by version and claim
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Policy registry has current and stale versions with separate claim facts.

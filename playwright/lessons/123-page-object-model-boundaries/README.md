@@ -2,7 +2,16 @@
 
 Execution status: not verified.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`package.json`](package.json) — Configuration / Cấu hình.
+- [`tests/`](tests/) — Project files / Tệp liên quan.
+<!-- sample-project-files:end -->
+
 ## English
+
 Keep locators and actions in a page object; business assertions stay in the test.
 
 Prerequisites: Node.js 22+, npm, Chromium.
@@ -12,11 +21,13 @@ npm ci
 npx playwright install chromium
 npx playwright test --browser=chromium
 ```
+
 Expected: one passing test. No real credentials or external test target.
 Troubleshooting: install Chromium and its OS dependencies if missing; inspect assertion output for mismatches.
 Exercise and solution: Confirm quantity 5 and assert 5.
 
 ## Tiếng Việt
+
 Giữ locator và thao tác trong page object; assertion nghiệp vụ nằm trong test.
 
 Yêu cầu: Node.js 22+, npm, Chromium. Chạy các lệnh ở trên trong thư mục này.

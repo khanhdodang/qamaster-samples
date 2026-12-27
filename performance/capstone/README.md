@@ -28,3 +28,19 @@ The app cannot execute desktop load tools. / Ứng dụng không chạy công c�
 After starting the local fixture, run `node launch.mjs k6 laptop`, `node launch.mjs jmeter laptop`, or `node launch.mjs locust laptop` separately. Install the corresponding tool first. Each uses six weighted transaction choices and a 3-second pause. For the full authorized mode supply a genuine generator evidence JSON file (fields: authorized, target, sustainedUsers, cpuPercent, memoryPercent, droppedIterations, runId), then use `node launch.mjs k6 full generator-evidence.json` (or the other tool). Never make up evidence. JMeter uses a standard thread group with scheduled ramp and stop, not a gradual cooldown; use an approved ramp-down thread group if needed. Inspect JMeter JTL and Locust CSV by transaction against workload.json; tool exit alone does not prove latency gates. Short random runs may omit rare transactions, which makes that transaction inconclusive. No tool runtime has been verified in this environment.
 
 Sau khi chạy fixture, chạy riêng từng lệnh `node launch.mjs k6 laptop`, `node launch.mjs jmeter laptop` hoặc `node launch.mjs locust laptop`. Cài công cụ trước. Mỗi tệp dùng sáu giao dịch theo trọng số và nghỉ 3 giây. Chế độ full yêu cầu JSON bằng chứng máy sinh tải thật (authorized, target, sustainedUsers, cpuPercent, memoryPercent, droppedIterations, runId). Không bịa bằng chứng. JMeter dùng thread group chuẩn với tăng tải và dừng theo lịch, chưa giảm tải dần. Kiểm tra JTL/CSV từng giao dịch theo workload.json; mã thoát không chứng minh ngưỡng độ trễ. Nếu thiếu giao dịch hiếm thì chưa kết luận được. Chưa xác minh chạy ba công cụ tại môi trường này.
+
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`capstone.jmx`](capstone.jmx) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`capstone.k6.js`](capstone.k6.js) — Source or reference / Mã hoặc tài liệu.
+- [`launch.mjs`](launch.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`locustfile.py`](locustfile.py) — Source or reference / Mã hoặc tài liệu.
+- [`model.mjs`](model.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`model.test.mjs`](model.test.mjs) — Test / Kiểm thử.
+- [`server.mjs`](server.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`simulate.mjs`](simulate.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`smoke.mjs`](smoke.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`workload.json`](workload.json) — Configuration / Cấu hình.
+<!-- sample-project-files:end -->

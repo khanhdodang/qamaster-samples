@@ -2,7 +2,17 @@
 
 ![Separate retrieval, claims and abstention gates](golden-evaluation.svg)
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`golden-evaluation.svg`](golden-evaluation.svg) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`rag_eval.py`](rag_eval.py) — Source or reference / Mã hoặc tài liệu.
+- [`test_rag_eval.py`](test_rag_eval.py) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
+
 Objectives: separate retrieval recall@k, structured answer accuracy, versioned citation support and abstention. Python 3.10+, standard library only. Execute `python rag_eval.py` then `python -m unittest -v test_rag_eval.py`. Expected: 4/4 golden cases pass, recall denominator 2, mean recall 1.0, eight tests pass.
 
 Fixture: fictional BookCart return policy v2 (30 days), stale v1 (14 days), delivery v3 (5 days). Golden cases contain single-document, multi-document, out-of-scope and ambiguous questions; baseline is a deterministic mock, not a real retriever or language model.
@@ -16,6 +26,7 @@ The evaluator compares exact structured claims to curated expected facts and loo
 Troubleshooting: report each stage independently; do not tune the prompt if the relevant doc is missing, and do not call retrieval perfect for abstention cases. If policy version changes, update the corpus and golden facts together with review. Do not replace the golden label with model output.
 
 ## Tiếng Việt
+
 Mục tiêu: tách recall@k truy xuất, độ đúng câu trả lời có cấu trúc, căn cứ trích dẫn theo phiên bản và từ chối trả lời. Python 3.10+, chỉ thư viện chuẩn. Chạy `python rag_eval.py` rồi `python -m unittest -v test_rag_eval.py`. Mong đợi 4/4 ca vàng đạt, mẫu số recall 2, recall trung bình 1.0, tám test đạt.
 
 Fixture: chính sách trả hàng BookCart giả lập v2 (30 ngày), v1 cũ (14 ngày), giao hàng v3 (5 ngày). Ca vàng gồm câu hỏi một/nhiều tài liệu, ngoài phạm vi và mơ hồ; baseline là mock xác định, không phải retriever hay mô hình ngôn ngữ thật.

@@ -23,7 +23,9 @@ async function openLayout(page: Page, order: readonly ('Save' | 'Cancel')[]) {
   await expect(page.getByRole('status')).toHaveText('Ready');
 }
 
-test('original layout: positional CSS appears correct and exact Save role is correct', async ({ page }) => {
+test('original layout: positional CSS appears correct and exact Save role is correct', async ({
+  page,
+}) => {
   await openLayout(page, ['Save', 'Cancel']);
   const positional = page.locator('.actions > button:first-child');
   const save = page.getByRole('button', { name: 'Save', exact: true });
@@ -43,7 +45,9 @@ test('original layout: positional CSS appears correct and exact Save role is cor
   await expect(page.getByRole('status')).toHaveText('Saved');
 });
 
-test('reordered layout: positional CSS selects the wrong action; exact Save role still saves', async ({ page }) => {
+test('reordered layout: positional CSS selects the wrong action; exact Save role still saves', async ({
+  page,
+}) => {
   await openLayout(page, ['Cancel', 'Save']);
   const positional = page.locator('.actions > button:first-child');
   const save = page.getByRole('button', { name: 'Save', exact: true });

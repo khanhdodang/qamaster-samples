@@ -1,5 +1,12 @@
 # 495 — RAG recall at k
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Two queries have reviewed relevant passage sets; retrieval list includes duplicate IDs and distractors.

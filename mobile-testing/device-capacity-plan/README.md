@@ -2,6 +2,14 @@
 
 Canonical lesson 764. MIT. Requires Node.js 22+ on a computer; no dependencies, network or native device required. Synthetic model only; no actual Android/iOS or Appium execution. / Bài học chuẩn 764. MIT. Cần Node.js 22+ trên máy tính; không cần phụ thuộc, mạng hay thiết bị native. Chỉ mô hình giả lập; chưa chạy Android/iOS hoặc Appium thật.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`model.mjs`](model.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`model.test.mjs`](model.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input:** Plan equal-duration test batches by device slot count. Each wave occupies one batch per slot; minutes = ceil(batches/slots) × (test minutes + reset minutes). Inputs must be nonnegative integers; slots and test duration positive.

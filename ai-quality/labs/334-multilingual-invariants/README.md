@@ -1,5 +1,12 @@
 # 334 — Multilingual output invariants
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Recorded English, Vietnamese and mixed product-name answers annotated with same facts and policy decisions.

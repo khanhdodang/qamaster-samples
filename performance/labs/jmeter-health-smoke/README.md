@@ -1,5 +1,14 @@
 # JMeter health smoke / Smoke kiểm thử JMeter
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`check_jtl.py`](check_jtl.py) — Source or reference / Mã hoặc tài liệu.
+- [`health.jmx`](health.jmx) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`test_gate.py`](test_gate.py) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Prerequisites:** Node 22+ for the existing local demo, a supported Apache JMeter distribution with its compatible Java runtime, and Python 3 for the CSV gate. Install using the official tool instructions and confirm `jmeter --version` before running. Do not target real services.

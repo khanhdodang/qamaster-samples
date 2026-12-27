@@ -2,12 +2,26 @@
 
 Execution unverified.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`calendar-boundary.mjs`](calendar-boundary.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`calendar-boundary.svg`](calendar-boundary.svg) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`calendar-boundary.test.mjs`](calendar-boundary.test.mjs) — Test / Kiểm thử.
+- [`package.json`](package.json) — Configuration / Cấu hình.
+- [`playwright.config.ts`](playwright.config.ts) — Configuration / Cấu hình.
+- [`tests/`](tests/) — Project files / Tệp liên quan.
+<!-- sample-project-files:end -->
+
 ## English
+
 Node.js 22+, npm. Run from this directory: `npm ci`, `npx playwright install chromium`, `npx playwright test`.
 Expected two passes. Fixed UTC instant avoids dependence on wall clock. Exercise: change instant to 2026-01-01T12:00:00Z; both dates should be 2026-1-1. Locale and timezone are independent settings.
 Troubleshooting: install browser system dependencies if missing; inspect assertion output. Synthetic local targets only.
 
 ## Tiếng Việt
+
 Node.js 22+, npm. Chạy các lệnh trên trong thư mục này.
 Mong đợi hai test thành công. Dùng thời điểm UTC cố định. Bài tập: đổi thành 2026-01-01T12:00:00Z; cả hai ngày là 2026-1-1. Locale và múi giờ là hai cấu hình độc lập.
 Khắc phục: cài thư viện hệ thống nếu thiếu; xem kết quả assertion. Chỉ dùng trang giả lập cục bộ.
@@ -17,6 +31,7 @@ Khắc phục: cài thư viện hệ thống nếu thiếu; xem kết quả asse
 ![Same instant, different local date](calendar-boundary.svg)
 
 ### English
+
 Run `node --test calendar-boundary.test.mjs` with Node 22+; expected eight passes. No browser, network or npm install is required. On POSIX systems repeat with `TZ=UTC node --test calendar-boundary.test.mjs` and `TZ=America/Los_Angeles node --test calendar-boundary.test.mjs`; changing the host timezone must not change results.
 
 Beginner: predict the Vietnam business date for 2025-12-31T16:59:59Z and 2025-12-31T17:00:00Z. Solution: December 31 and January 1 respectively, because Vietnam is UTC+7. Check the first two tests.
@@ -28,6 +43,7 @@ Advanced: compute the length of the New York local day on March 8 and November 1
 For Playwright browser integration, use browser context timezoneId and locale separately, and fix the instant with page.clock.setFixedTime before app startup if the application reads Date.now(). A fixed browser clock does not freeze the server clock. If results drift across machines, check timezone database/ICU versions and the product's explicitly agreed business zone; never paper over a mismatch with arbitrary sleeps.
 
 ### Tiếng Việt
+
 Chạy `node --test calendar-boundary.test.mjs` với Node 22+; mong đợi tám kiểm tra đạt. Không cần trình duyệt, mạng hay npm install. Trên POSIX, lặp lại với `TZ=UTC node --test calendar-boundary.test.mjs` và `TZ=America/Los_Angeles node --test calendar-boundary.test.mjs`; đổi múi giờ máy chạy không được làm thay đổi kết quả.
 
 Cơ bản: dự đoán ngày nghiệp vụ Việt Nam tại 2025-12-31T16:59:59Z và 2025-12-31T17:00:00Z. Lời giải: lần lượt 31/12 và 1/1 vì Việt Nam là UTC+7. Kiểm tra hai test đầu.

@@ -1,5 +1,12 @@
 # 330 — Factuality and completeness
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Refund reply must contain 5 business days plus a bank-dependent caveat; guaranteed date is forbidden.

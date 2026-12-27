@@ -3,11 +3,11 @@ import assert from 'node:assert/strict';
 import { startFixture } from './fixture.mjs';
 import { NoteQueue, postNote } from './queue.mjs';
 
-test('offline edit, lost acknowledgement, restart and retry commit once', async t => {
+test('offline edit, lost acknowledgement, restart and retry commit once', async (t) => {
   const fixture = await startFixture();
   t.after(() => fixture.close());
-  const send = note => postNote(fixture.url, note);
-  const note = { id:'note-1', text:'synthetic draft' };
+  const send = (note) => postNote(fixture.url, note);
+  const note = { id: 'note-1', text: 'synthetic draft' };
   const queue = new NoteQueue();
   queue.enqueue(note);
   await queue.sync(send, false);
@@ -23,13 +23,13 @@ test('offline edit, lost acknowledgement, restart and retry commit once', async 
   assert.deepEqual(restored.snapshot(), []);
 });
 
-test('conflicting ID is visible and stays pending rather than overwriting data', async t => {
+test('conflicting ID is visible and stays pending rather than overwriting data', async (t) => {
   const fixture = await startFixture();
   t.after(() => fixture.close());
-  const send = note => postNote(fixture.url, note);
-  const a = new NoteQueue([{ id:'same', text:'first' }]);
+  const send = (note) => postNote(fixture.url, note);
+  const a = new NoteQueue([{ id: 'same', text: 'first' }]);
   await a.sync(send, true);
-  const b = new NoteQueue([{ id:'same', text:'different' }]);
+  const b = new NoteQueue([{ id: 'same', text: 'different' }]);
   assert.deepEqual((await b.sync(send, true)).blocked, ['same']);
   assert.equal(fixture.committed.get('same'), 'first');
   assert.equal(b.snapshot().length, 1);

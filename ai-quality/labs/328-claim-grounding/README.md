@@ -1,5 +1,12 @@
 # 328 — Claim-to-source groundedness
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Two reviewed policy passages have canonical fact values; answer claims cite passage IDs.

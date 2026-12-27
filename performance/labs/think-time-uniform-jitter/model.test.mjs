@@ -12,6 +12,6 @@ test('a pause is never negative, even with a large spread', () => {
   assert.equal(thinkTime(1, 5, 0), 0);
 });
 test('symmetric samples average to the mean', () => {
-  const samples = [0.1, 0.3, 0.5, 0.7, 0.9].map(u => thinkTime(3, 1, u));
+  const samples = [0.1, 0.3, 0.5, 0.7, 0.9].map((u) => thinkTime(3, 1, u));
   assert.ok(Math.abs(meanOf(samples) - 3) < 1e-12);
 });

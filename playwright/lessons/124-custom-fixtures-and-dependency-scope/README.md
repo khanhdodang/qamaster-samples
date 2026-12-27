@@ -2,7 +2,16 @@
 
 Execution status: not verified.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`package.json`](package.json) — Configuration / Cấu hình.
+- [`tests/`](tests/) — Project files / Tệp liên quan.
+<!-- sample-project-files:end -->
+
 ## English
+
 Use a test-scoped fixture with cleanup and independent state.
 
 Prerequisites: Node.js 22+, npm, Chromium.
@@ -12,11 +21,13 @@ npm ci
 npx playwright install chromium
 npx playwright test --browser=chromium
 ```
+
 Expected: two passing tests. No real credentials or external test target.
 Troubleshooting: install Chromium and its OS dependencies if missing; inspect assertion output for mismatches.
 Exercise and solution: Add a third test that adds a different item and asserts its own cart.
 
 ## Tiếng Việt
+
 Dùng fixture phạm vi test với dọn dẹp và trạng thái độc lập.
 
 Yêu cầu: Node.js 22+, npm, Chromium. Chạy các lệnh ở trên trong thư mục này.

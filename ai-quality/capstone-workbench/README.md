@@ -6,11 +6,11 @@ Three distinct existing-lesson capstones complete the practical gaps alongside t
 
 Ba capstone trên bài hiện có bổ sung khoảng trống bên cạnh RAG (856) và pipeline đánh giá phát hành CI (505). Không thay mười dự án agent mock hay thêm ID skill. Node.js **24+** chạy validator TypeScript gốc bằng type stripping tích hợp. Không cài package, thông tin xác thực, model live, API trả phí, chạy mã AI tùy ý, gọi tool ngoài hay ghi bên ngoài. Chỉ 820 gọi HTTP thật tới fixture 127.0.0.1 cổng tạm trong child process có giới hạn. Toàn bộ trạng thái và trace giả lập. Chạy trong thư mục này; dùng bản sao khi làm bài.
 
-| Capstone / Bài | Run test / Chạy test | Expected / Kỳ vọng |
-|---|---|---|
-| 820 · AI-assisted automation evidence | `node --test automation-evidence.test.mjs` | 2 pass / đạt |
-| 834 · QA skills library | `node --test skill-library.test.mjs` | 185 pass / đạt |
-| 857 · Tool-using QA agent evaluation | `node --test agent-evaluation.test.mjs` | 8 pass / đạt |
+| Capstone / Bài                        | Run test / Chạy test                       | Expected / Kỳ vọng |
+| ------------------------------------- | ------------------------------------------ | ------------------ |
+| 820 · AI-assisted automation evidence | `node --test automation-evidence.test.mjs` | 2 pass / đạt       |
+| 834 · QA skills library               | `node --test skill-library.test.mjs`       | 185 pass / đạt     |
+| 857 · Tool-using QA agent evaluation  | `node --test agent-evaluation.test.mjs`    | 8 pass / đạt       |
 
 All three test files: `node --test automation-evidence.test.mjs skill-library.test.mjs agent-evaluation.test.mjs` → 195 passing tests. The CLI outputs below are actual executable report generation, not prefilled execution results.
 
@@ -77,3 +77,26 @@ Troubleshooting: an intentional HOLD is a healthy gate, not an excuse to lower t
 4. Báo cáo cặp trạng thái/trace quan sát, hoàn thành, unaided, metric từng loại và số call. Không chấm từ lời nói đơn thuần. Cần rà policy độc lập trước khi sử dụng đầu ra.
 
 Khắc phục: HOLD có chủ ý là gate đúng, không phải lý do hạ ngưỡng. Bằng chứng là replay trace giả lập và kiểm snapshot, không phải biên nhận duyệt xác thực, chạy agent/tool thật, refund bên ngoài hay đánh giá đại diện thống kê.
+
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`SKILL.md`](SKILL.md) — Source or reference / Mã hoặc tài liệu.
+- [`agent-evaluation.mjs`](agent-evaluation.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`agent-evaluation.test.mjs`](agent-evaluation.test.mjs) — Test / Kiểm thử.
+- [`agent-fixtures.mjs`](agent-fixtures.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`agent-report.mjs`](agent-report.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`automation-evidence.mjs`](automation-evidence.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`automation-evidence.test.mjs`](automation-evidence.test.mjs) — Test / Kiểm thử.
+- [`capstone-flow.svg`](capstone-flow.svg) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`checkout-target.mjs`](checkout-target.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`checkout.test.mjs`](checkout.test.mjs) — Test / Kiểm thử.
+- [`qa-skill-contract.ts`](qa-skill-contract.ts) — Source or reference / Mã hoặc tài liệu.
+- [`qa-skill-contracts.json`](qa-skill-contracts.json) — Configuration / Cấu hình.
+- [`recorded-draft.txt`](recorded-draft.txt) — Configuration / Cấu hình.
+- [`skill-library-manifest.json`](skill-library-manifest.json) — Configuration / Cấu hình.
+- [`skill-library.mjs`](skill-library.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`skill-library.test.mjs`](skill-library.test.mjs) — Test / Kiểm thử.
+- [`skill-report.mjs`](skill-report.mjs) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->

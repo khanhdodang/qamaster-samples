@@ -7,3 +7,10 @@ Closed model controls VUs; open model controls iteration arrival rate. Each iter
 Exercise / Bài tập: change one expected response to an incorrect value and observe the threshold failure, then restore it. / Đổi kết quả mong đợi thành sai, quan sát threshold lỗi rồi khôi phục.
 
 Troubleshooting: check k6 version, port 3000 and server health.
+
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`scenarios.js`](scenarios.js) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->

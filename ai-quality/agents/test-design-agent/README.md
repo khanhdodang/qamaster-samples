@@ -2,6 +2,14 @@
 
 Canonical lesson 810. Node.js 24+, no dependencies. Synthetic BookCart fixture, deterministic planning and mock tools, never a live model or third-party write. Keep the full checkout so ../runtime.ts resolves.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`agent.test.ts`](agent.test.ts) — Test / Kiểm thử.
+- [`agent.ts`](agent.ts) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input:** Given synthetic quantity rules, derive a positive minimum and maximum, out-of-range neighbors, and a representative interior. Include requirement references and deduplicate when boundaries coincide.

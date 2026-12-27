@@ -13,3 +13,18 @@ Không phụ thuộc, không mạng/dữ liệu thật. Node.js 20+; chạy đ�
 - 991: Validate authorization when mobile deep links reopen private routes / Xác minh phân quyền khi deep link di động mở lại tuyến riêng
 - 992: Verify permission revocation during a mobile workflow / Xác minh thu hồi quyền trong luồng di động
 - 993: Test mobile cache isolation after logout and account switching / Kiểm thử cô lập cache sau đăng xuất và đổi tài khoản di động
+
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab-985.mjs`](lab-985.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-986.mjs`](lab-986.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-987.mjs`](lab-987.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-988.mjs`](lab-988.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-989.mjs`](lab-989.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-990.mjs`](lab-990.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-991.mjs`](lab-991.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-992.mjs`](lab-992.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-993.mjs`](lab-993.mjs) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->

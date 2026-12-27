@@ -7,7 +7,10 @@ async function session(context: APIRequestContext) {
   return await response.json();
 }
 
-test('isolated request contexts keep independent cookies; state is shared only by explicit import', async ({ playwright, apiBase }) => {
+test('isolated request contexts keep independent cookies; state is shared only by explicit import', async ({
+  playwright,
+  apiBase,
+}) => {
   const a = await playwright.request.newContext({ baseURL: apiBase });
   try {
     const b = await playwright.request.newContext({ baseURL: apiBase });
@@ -33,7 +36,10 @@ test('isolated request contexts keep independent cookies; state is shared only b
       expect(await session(a)).toEqual({ session: 'alpha' });
 
       const captured = await a.storageState();
-      const clone = await playwright.request.newContext({ baseURL: apiBase, storageState: captured });
+      const clone = await playwright.request.newContext({
+        baseURL: apiBase,
+        storageState: captured,
+      });
       try {
         expect(await session(clone)).toEqual({ session: 'alpha' });
         expect(await session(b)).toEqual({ session: 'beta' });
@@ -42,7 +48,10 @@ test('isolated request contexts keep independent cookies; state is shared only b
       }
       await expect(clone.get('/context-session')).rejects.toThrow(/disposed|closed/i);
 
-      const empty = await playwright.request.newContext({ baseURL: apiBase, storageState: { cookies: [], origins: [] } });
+      const empty = await playwright.request.newContext({
+        baseURL: apiBase,
+        storageState: { cookies: [], origins: [] },
+      });
       try {
         expect(await session(empty)).toEqual({ session: null });
       } finally {
@@ -56,7 +65,10 @@ test('isolated request contexts keep independent cookies; state is shared only b
   }
 });
 
-test('independent client contexts still see the same server-owned products', async ({ playwright, apiBase }) => {
+test('independent client contexts still see the same server-owned products', async ({
+  playwright,
+  apiBase,
+}) => {
   const a = await playwright.request.newContext({ baseURL: apiBase });
   try {
     const b = await playwright.request.newContext({ baseURL: apiBase });
@@ -67,7 +79,10 @@ test('independent client contexts still see the same server-owned products', asy
       const created = await a.post('/products', { data: { id: '2', name: 'Pear' } });
       expect(created.status()).toBe(201);
       expect(await created.json()).toEqual({ id: '2', name: 'Pear' });
-      const expected = [{ id: '1', name: 'Apple' }, { id: '2', name: 'Pear' }];
+      const expected = [
+        { id: '1', name: 'Apple' },
+        { id: '2', name: 'Pear' },
+      ];
       for (const context of [a, b]) {
         const list = await context.get('/products');
         expect(list.status()).toBe(200);

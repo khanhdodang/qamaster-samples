@@ -1,5 +1,12 @@
 # 337 — Evidence-backed structured severity
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Structured defect report with severity, evidence IDs and rationale against a synthetic severity policy.

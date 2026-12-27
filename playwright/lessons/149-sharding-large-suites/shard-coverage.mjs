@@ -8,14 +8,19 @@ export function checkCoverage(expected, manifests) {
   if (!Number.isInteger(expected.total) || expected.total < 1 || !expected.revision) {
     throw new Error('Expected revision and positive shard count are required');
   }
-  const shards = new Set(), tests = new Set();
+  const shards = new Set(),
+    tests = new Set();
   for (const manifest of manifests) {
     if (manifest.revision !== expected.revision) {
       errors.push('revision mismatch: ' + manifest.index);
       continue;
     }
-    if (manifest.total !== expected.total || !Number.isInteger(manifest.index)
-        || manifest.index < 1 || manifest.index > expected.total) {
+    if (
+      manifest.total !== expected.total ||
+      !Number.isInteger(manifest.index) ||
+      manifest.index < 1 ||
+      manifest.index > expected.total
+    ) {
       errors.push('invalid shard: ' + manifest.index);
       continue;
     }

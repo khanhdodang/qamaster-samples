@@ -1,6 +1,10 @@
 export function extractValue(body, key) {
   let parsed;
-  try { parsed = JSON.parse(body); } catch { return null; }
+  try {
+    parsed = JSON.parse(body);
+  } catch {
+    return null;
+  }
   const value = parsed && typeof parsed === 'object' ? parsed[key] : undefined;
   return typeof value === 'string' && value.length > 0 ? value : null;
 }

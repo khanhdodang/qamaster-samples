@@ -1,55 +1,56 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {evaluate} from './model.mjs';
+import { evaluate } from './model.mjs';
 const cases = [
   [
-    "partial wave",
+    'partial wave',
     {
-      "batches": 10,
-      "slots": 4,
-      "testMinutes": 12,
-      "resetMinutes": 3
+      batches: 10,
+      slots: 4,
+      testMinutes: 12,
+      resetMinutes: 3,
     },
     {
-      "waves": 3,
-      "minutes": 45
-    }
+      waves: 3,
+      minutes: 45,
+    },
   ],
   [
-    "exact",
+    'exact',
     {
-      "batches": 10,
-      "slots": 5,
-      "testMinutes": 12,
-      "resetMinutes": 3
+      batches: 10,
+      slots: 5,
+      testMinutes: 12,
+      resetMinutes: 3,
     },
     {
-      "waves": 2,
-      "minutes": 30
-    }
+      waves: 2,
+      minutes: 30,
+    },
   ],
   [
-    "zero work",
+    'zero work',
     {
-      "batches": 0,
-      "slots": 4,
-      "testMinutes": 12,
-      "resetMinutes": 3
+      batches: 0,
+      slots: 4,
+      testMinutes: 12,
+      resetMinutes: 3,
     },
     {
-      "waves": 0,
-      "minutes": 0
-    }
+      waves: 0,
+      minutes: 0,
+    },
   ],
   [
-    "invalid",
+    'invalid',
     {
-      "batches": 10,
-      "slots": 0,
-      "testMinutes": 12,
-      "resetMinutes": 3
+      batches: 10,
+      slots: 0,
+      testMinutes: 12,
+      resetMinutes: 3,
     },
-    null
-  ]
+    null,
+  ],
 ];
-for(const [name,input,expected] of cases)test(name,async()=>assert.deepEqual(await evaluate(input),expected));
+for (const [name, input, expected] of cases)
+  test(name, async () => assert.deepEqual(await evaluate(input), expected));

@@ -1,5 +1,12 @@
 # 500 — Agent loop stop and time budget
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Mock steps either progress, repeat a state, complete, or exceed bounded work budget.

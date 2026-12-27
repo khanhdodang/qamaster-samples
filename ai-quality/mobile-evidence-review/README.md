@@ -6,6 +6,17 @@
 
 ![Flow diagram: plan, allowlisted evidence, matrix oracle, mock AI claims, review](flow.svg)
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`fixture.mjs`](fixture.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`flow.svg`](flow.svg) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`review.mjs`](review.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`review.test.mjs`](review.test.mjs) — Test / Kiểm thử.
+- [`run.mjs`](run.mjs) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objectives (45 minutes):** compare expected against observed results for the exact build, device, run and scenario; distinguish supported facts, contradiction, missing citations and conflicting observations; reject unsupported root-cause claims; protect raw evidence before any AI prompt.
@@ -16,28 +27,28 @@
 
 1. Inspect the table before running code. Real device aliases, build versions, artifact association and identity must be collected in your authorized environment; this exercise uses fictional aliases only.
 
-| Case | Candidate scope | Expected | Available observation | Oracle |
-|---|---|---|---|---|
-| T01 | Android B2 R01 lifecycle | cartItems 1 | E01 = 1 | pass |
-| T02 | iOS B2 R02 lifecycle | cartItems 1 | E02 = 0 | fail |
-| T03 | Android B2 R03 permissions | checkoutAvailable true | E03 = true | pass |
-| T04 | iOS B2 R04 permissions | checkoutAvailable true | E04 true, **B1** | missing |
-| T05 | Android B2 R05 offline sync | confirmations 1 | E05 = 2 | fail |
-| T06 | iOS B2 R06 offline sync | confirmations 1 | E06 = 1 and E07 = 2 | conflict |
+| Case | Candidate scope             | Expected               | Available observation | Oracle   |
+| ---- | --------------------------- | ---------------------- | --------------------- | -------- |
+| T01  | Android B2 R01 lifecycle    | cartItems 1            | E01 = 1               | pass     |
+| T02  | iOS B2 R02 lifecycle        | cartItems 1            | E02 = 0               | fail     |
+| T03  | Android B2 R03 permissions  | checkoutAvailable true | E03 = true            | pass     |
+| T04  | iOS B2 R04 permissions      | checkoutAvailable true | E04 true, **B1**      | missing  |
+| T05  | Android B2 R05 offline sync | confirmations 1        | E05 = 2               | fail     |
+| T06  | iOS B2 R06 offline sync     | confirmations 1        | E06 = 1 and E07 = 2   | conflict |
 
 2. Run `node run.mjs`. Expect matrix total 6, pass 2, fail 2, missing 1, conflict 1; one out-of-plan record. Exit 1 and HUMAN_REVIEW_REQUIRED are intentional. In POSIX shell inspect `echo $?` immediately; PowerShell uses `$LASTEXITCODE`.
 3. Read `claimReviews`. Claims carry an exact scope, a single observed fact/value and citation IDs. A mock AI claim is not an evidence record. Separate the observation from the explanatory cause.
 
-| Claim | Predicted result | Why |
-|---|---|---|
-| C01 | supported | E01 matches observed cart count |
-| C02 | contradicted | E02 is 0, not claimed 1 |
-| C03 | unverifiable | cites Android while claiming iOS |
-| C04 | unverifiable | cites older build B1 |
-| C05 | supported | E05 shows 2 confirmations; product invariant fails, root cause unknown |
-| C06 | unverifiable | E07 conflicts with cherry-picked E06 |
-| C07 | unverifiable | E99 is invented/missing |
-| C08 | invalid | unsupported rootCause field and free-text value |
+| Claim | Predicted result | Why                                                                    |
+| ----- | ---------------- | ---------------------------------------------------------------------- |
+| C01   | supported        | E01 matches observed cart count                                        |
+| C02   | contradicted     | E02 is 0, not claimed 1                                                |
+| C03   | unverifiable     | cites Android while claiming iOS                                       |
+| C04   | unverifiable     | cites older build B1                                                   |
+| C05   | supported        | E05 shows 2 confirmations; product invariant fails, root cause unknown |
+| C06   | unverifiable     | E07 conflicts with cherry-picked E06                                   |
+| C07   | unverifiable     | E99 is invented/missing                                                |
+| C08   | invalid          | unsupported rootCause field and free-text value                        |
 
 4. Compare eight claim results: 2 supported, 1 contradicted, 4 unverifiable, 1 invalid. Only two of six case rows have a supported claim. Run `node --test review.test.mjs`; expect 13 tests passing.
 5. Follow the code: sanitize uses a closed schema for aliases, IDs, scenarios, facts and values, rejecting duplicate evidence IDs and ignoring raw fields. compare joins the full scope, keeps all planned cases in the denominator, and distinguishes null missing/conflict from real numeric zero and boolean false. reviewMobile checks citations and all matching observations, not only the claim's chosen record. It checks the entire matrix has supported claims and no rejected rows before reporting narrow evidence completeness. It never executes proposed AI commands or emits raw source text.
@@ -55,6 +66,7 @@
 **Independent practice (5 min):** create two new cases with distinct fictional run aliases R07/R08 and case IDs T07/T08. Start from T01; for T07 cite a stale B1 observation and verify that the planned B2 remains missing. For T08 create an exact B2 observation and cite it. Add one assertion for each result. Never use personal information as test data.
 
 **Quiz and answer key (5 min):**
+
 - Q: Does supported claim imply a passing test? A: No; C05 is supported evidence of failure.
 - Q: Can an old build fill a missing candidate result? A: No; use a scoped candidate rerun.
 - Q: Why reject one-of-two cited conflicts? A: Evidence must account for contradictory matching observations.
@@ -74,28 +86,28 @@
 
 1. Đọc bảng trước khi chạy mã. Alias thiết bị, build, liên kết artifact và danh tính cần thu từ môi trường được phép khi làm thật; bài này chỉ dùng alias hư cấu.
 
-| Case | Phạm vi candidate | Kỳ vọng | Quan sát | Oracle |
-|---|---|---|---|---|
-| T01 | Android B2 R01 lifecycle | cartItems 1 | E01 = 1 | đạt |
-| T02 | iOS B2 R02 lifecycle | cartItems 1 | E02 = 0 | lỗi |
-| T03 | Android B2 R03 permissions | checkoutAvailable true | E03 = true | đạt |
-| T04 | iOS B2 R04 permissions | checkoutAvailable true | E04 true nhưng **B1** | thiếu |
-| T05 | Android B2 R05 offline sync | confirmations 1 | E05 = 2 | lỗi |
-| T06 | iOS B2 R06 offline sync | confirmations 1 | E06 = 1 và E07 = 2 | xung đột |
+| Case | Phạm vi candidate           | Kỳ vọng                | Quan sát              | Oracle   |
+| ---- | --------------------------- | ---------------------- | --------------------- | -------- |
+| T01  | Android B2 R01 lifecycle    | cartItems 1            | E01 = 1               | đạt      |
+| T02  | iOS B2 R02 lifecycle        | cartItems 1            | E02 = 0               | lỗi      |
+| T03  | Android B2 R03 permissions  | checkoutAvailable true | E03 = true            | đạt      |
+| T04  | iOS B2 R04 permissions      | checkoutAvailable true | E04 true nhưng **B1** | thiếu    |
+| T05  | Android B2 R05 offline sync | confirmations 1        | E05 = 2               | lỗi      |
+| T06  | iOS B2 R06 offline sync     | confirmations 1        | E06 = 1 và E07 = 2    | xung đột |
 
 2. Chạy `node run.mjs`. Mong đợi tổng 6, đạt 2, lỗi 2, thiếu 1, xung đột 1; một dòng ngoài kế hoạch. Exit 1 và HUMAN_REVIEW_REQUIRED là chủ đích. Shell POSIX xem `echo $?` ngay lập tức; PowerShell dùng `$LASTEXITCODE`.
 3. Đọc `claimReviews`. Mỗi nhận định chứa đúng phạm vi, một dữ kiện/giá trị và ID trích dẫn. Nhận định AI giả lập không phải bằng chứng. Tách quan sát khỏi nguyên nhân diễn giải.
 
-| Claim | Kết quả dự đoán | Vì sao |
-|---|---|---|
-| C01 | supported (hỗ trợ) | E01 khớp số sách |
-| C02 | contradicted (mâu thuẫn) | E02 là 0, không phải 1 |
-| C03 | unverifiable (chưa xác minh) | trích Android nhưng nhận định iOS |
-| C04 | unverifiable | trích build B1 cũ |
-| C05 | supported | E05 có 2 xác nhận; vi phạm bất biến, chưa rõ nguyên nhân |
-| C06 | unverifiable | E07 xung đột với E06 được chọn |
-| C07 | unverifiable | E99 không có thật/thiếu |
-| C08 | invalid (không hợp lệ) | trường rootCause và giá trị văn bản ngoài hợp đồng |
+| Claim | Kết quả dự đoán              | Vì sao                                                   |
+| ----- | ---------------------------- | -------------------------------------------------------- |
+| C01   | supported (hỗ trợ)           | E01 khớp số sách                                         |
+| C02   | contradicted (mâu thuẫn)     | E02 là 0, không phải 1                                   |
+| C03   | unverifiable (chưa xác minh) | trích Android nhưng nhận định iOS                        |
+| C04   | unverifiable                 | trích build B1 cũ                                        |
+| C05   | supported                    | E05 có 2 xác nhận; vi phạm bất biến, chưa rõ nguyên nhân |
+| C06   | unverifiable                 | E07 xung đột với E06 được chọn                           |
+| C07   | unverifiable                 | E99 không có thật/thiếu                                  |
+| C08   | invalid (không hợp lệ)       | trường rootCause và giá trị văn bản ngoài hợp đồng       |
 
 4. So tám kết quả: hỗ trợ 2, mâu thuẫn 1, chưa xác minh 4, không hợp lệ 1. Chỉ hai trong sáu case có nhận định được hỗ trợ. Chạy `node --test review.test.mjs`; mong đợi 13 test đạt.
 5. Đọc mã: sanitize dùng schema đóng cho alias, ID, kịch bản, dữ kiện và giá trị; loại ID bằng chứng trùng và bỏ các trường log thô. compare nối đúng phạm vi, giữ mọi case trong mẫu số, phân biệt thiếu/xung đột (null) với số 0 hay boolean false thật. reviewMobile kiểm tra trích dẫn và toàn bộ quan sát khớp, không chỉ dòng AI chọn. Yêu cầu mọi case đều có nhận định hỗ trợ và không có dòng bị loại trước khi kết luận đủ bằng chứng trong phạm vi hẹp. Không thực thi lệnh AI hay xuất log thô.
@@ -113,6 +125,7 @@
 **Luyện độc lập (5 phút):** tạo hai case với alias run hư cấu R07 và R08: lấy T01 làm mẫu, case đầu trích B1 cũ, xác minh B2 vẫn thiếu; case thứ hai thêm quan sát B2 đúng và trích nó. Dùng ID case T07/T08 mới và scope riêng, vì oracle yêu cầu không trùng. Thêm mỗi kết quả một assertion. Không dùng dữ liệu cá nhân.
 
 **Quiz và đáp án (5 phút):**
+
 - Nhận định được hỗ trợ có nghĩa test đạt? Không; C05 hỗ trợ bằng chứng lỗi.
 - Build cũ có thay kết quả candidate thiếu? Không; cần lượt chạy candidate đúng phạm vi.
 - Vì sao không chọn một trong hai quan sát xung đột? Cần xét mọi quan sát khớp.

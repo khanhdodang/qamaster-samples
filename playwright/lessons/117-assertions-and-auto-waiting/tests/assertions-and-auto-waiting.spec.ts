@@ -27,7 +27,9 @@ const html = `<!doctype html><html lang="en"><head><title>Order review</title></
   });
 </script></body></html>`;
 
-test('auto-wait for enabled action and web-first assertion for completed order', async ({ page }) => {
+test('auto-wait for enabled action and web-first assertion for completed order', async ({
+  page,
+}) => {
   await page.goto(`data:text/html,${encodeURIComponent(html)}`);
   const status = page.getByRole('status');
   const confirm = page.getByRole('button', { name: 'Confirm order' });

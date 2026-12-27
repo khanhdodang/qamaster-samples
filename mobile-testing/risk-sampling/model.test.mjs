@@ -1,73 +1,66 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {evaluate} from './model.mjs';
+import { evaluate } from './model.mjs';
 const cases = [
   [
-    "score and mandatory",
+    'score and mandatory',
     [
       {
-        "id": "payment",
-        "impact": 2,
-        "likelihood": 2
+        id: 'payment',
+        impact: 2,
+        likelihood: 2,
       },
       {
-        "id": "sync",
-        "impact": 4,
-        "likelihood": 3
+        id: 'sync',
+        impact: 4,
+        likelihood: 3,
       },
       {
-        "id": "search",
-        "impact": 2,
-        "likelihood": 3
-      }
+        id: 'search',
+        impact: 2,
+        likelihood: 3,
+      },
     ],
-    [
-      "sync",
-      "payment"
-    ]
+    ['sync', 'payment'],
   ],
   [
-    "exact threshold",
+    'exact threshold',
     [
       {
-        "id": "cart",
-        "impact": 3,
-        "likelihood": 4
-      }
+        id: 'cart',
+        impact: 3,
+        likelihood: 4,
+      },
     ],
-    [
-      "cart"
-    ]
+    ['cart'],
   ],
   [
-    "tie stable",
+    'tie stable',
     [
       {
-        "id": "b",
-        "impact": 4,
-        "likelihood": 4
+        id: 'b',
+        impact: 4,
+        likelihood: 4,
       },
       {
-        "id": "a",
-        "impact": 4,
-        "likelihood": 4
-      }
+        id: 'a',
+        impact: 4,
+        likelihood: 4,
+      },
     ],
-    [
-      "a",
-      "b"
-    ]
+    ['a', 'b'],
   ],
   [
-    "invalid score",
+    'invalid score',
     [
       {
-        "id": "x",
-        "impact": 0,
-        "likelihood": 5
-      }
+        id: 'x',
+        impact: 0,
+        likelihood: 5,
+      },
     ],
-    "invalid"
-  ]
+    'invalid',
+  ],
 ];
-for(const [name,input,expected] of cases)test(name,async()=>assert.deepEqual(await evaluate(input),expected));
+for (const [name, input, expected] of cases)
+  test(name, async () => assert.deepEqual(await evaluate(input), expected));

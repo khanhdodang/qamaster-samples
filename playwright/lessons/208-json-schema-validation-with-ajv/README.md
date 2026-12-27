@@ -2,6 +2,14 @@
 
 Node.js 22+, npm. Uses @playwright/test 1.66.0 and Ajv 8.17.1. No browser, credentials or remote schema resolution are required for the test.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`package.json`](package.json) — Configuration / Cấu hình.
+- [`tests/`](tests/) — Project files / Tệp liên quan.
+<!-- sample-project-files:end -->
+
 ## English
 
 1. Open this lesson directory on your computer.

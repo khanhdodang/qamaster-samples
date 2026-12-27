@@ -5,21 +5,23 @@
 ## Start here / Bắt đầu
 
 Node.js 22+, standard library, no install, credentials, network, production data or actual microservices. From this directory:
+
 ```sh
 node --test architecture.test.mjs
 node report.mjs
 ```
+
 Expected 12 passing tests and a JSON worked report (illustrative evidence, not test runs on real deployments). Individual commands below select the corresponding existing lecture. Copy the sample to a scratch directory to perform changes; restore the baseline after each exercise.
 
 Node.js 22+, thư viện chuẩn, không cài đặt, thông tin xác thực, mạng, dữ liệu production hay microservice thật. Chạy hai lệnh trên trong thư mục mẫu. Kỳ vọng 12 test đạt và báo cáo JSON có lời giải (bằng chứng minh họa, không phải đo triển khai thật). Lệnh riêng bên dưới chọn bài hiện có. Sao chép sang thư mục thử nghiệm để chỉnh, khôi phục baseline sau mỗi bài.
 
-| Lecture / Bài | Command / Lệnh | Expected / Kỳ vọng |
-|---|---|---|
-| 238 | `node --test --test-name-pattern=238 architecture.test.mjs` | 1 pass / đạt |
-| 239 | `node --test --test-name-pattern=239 architecture.test.mjs` | 3 pass / đạt |
-| 245 | `node --test --test-name-pattern=245 architecture.test.mjs` | 1 pass / đạt |
-| 250 | `node --test --test-name-pattern=250 architecture.test.mjs` | 3 pass / đạt |
-| 295 | `node --test --test-name-pattern=295 architecture.test.mjs` | 4 pass / đạt |
+| Lecture / Bài | Command / Lệnh                                              | Expected / Kỳ vọng |
+| ------------- | ----------------------------------------------------------- | ------------------ |
+| 238           | `node --test --test-name-pattern=238 architecture.test.mjs` | 1 pass / đạt       |
+| 239           | `node --test --test-name-pattern=239 architecture.test.mjs` | 3 pass / đạt       |
+| 245           | `node --test --test-name-pattern=245 architecture.test.mjs` | 1 pass / đạt       |
+| 250           | `node --test --test-name-pattern=250 architecture.test.mjs` | 3 pass / đạt       |
+| 295           | `node --test --test-name-pattern=295 architecture.test.mjs` | 4 pass / đạt       |
 
 ## Scenario and worked architecture decision / Tình huống và quyết định kiến trúc có lời giải
 
@@ -27,15 +29,15 @@ BookNest splits a monolith into orders, payments and shipping services. Inventor
 
 BookNest tách monolith thành orders, payments, shipping. Tồn kho và thông báo bất đồng bộ bổ sung ranh giới lỗi. Có hai tuần QA (10 ngày QA ước tính × 480 phút/ngày) trước phát hành; toàn vẹn thanh toán có chi phí lỗi cao nhất. Chọn danh mục kiểm theo rủi ro, không lặp kiểm qua trình duyệt. Ghi owner và bằng chứng rủi ro còn lại; không suy ra thành công từ kế hoạch.
 
-| ADR field / Trường ADR | Worked decision / Quyết định tham khảo |
-|---|---|
-| Context / Bối cảnh | Customer payment, reservation and shipping seams; limited capacity / Ranh giới thanh toán, giữ hàng, giao hàng; năng lực hữu hạn |
-| Alternatives / Lựa chọn | Browser-only vs risk-layered portfolio / Chỉ browser so với danh mục nhiều tầng theo rủi ro |
-| Decision / Quyết định | Deep unit and contract checks on payment, owned contracts at every seam, targeted happy/recovery E2E / Unit và contract sâu cho thanh toán, contract có owner ở mỗi ranh giới, E2E happy/recovery có chọn lọc |
-| Consequences / Hệ quả | Faster isolated feedback; still need real integration and deployed observability / Phản hồi cô lập nhanh; vẫn cần tích hợp thật và quan sát triển khai |
-| Budget / Ngân sách | Select 10 QA-days: payment rules/retry 3, payment contract 2, shipping contract 1, inventory contract/retry 1, checkout happy/recovery 2, shipping smoke 1; defer label-format matrix 2 days / Chọn 10 ngày như trên; hoãn ma trận định dạng nhãn 2 ngày |
-| Residual risk / Rủi ro tồn dư | Untested label variations; explicit owner, mitigation and expiry required before acceptance, not automatic approval / Biến thể nhãn chưa kiểm; phải có owner, giảm thiểu và hạn trước chấp nhận, không tự phê duyệt |
-| Revisit trigger / Điều kiện xem lại | Changed payment contract, duplicate-charge defect, expired exception, actual runtime estimate miss / Hợp đồng thanh toán đổi, lỗi thu trùng, ngoại lệ hết hạn, ước lượng thời gian sai thực tế |
+| ADR field / Trường ADR              | Worked decision / Quyết định tham khảo                                                                                                                                                                                                                   |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Context / Bối cảnh                  | Customer payment, reservation and shipping seams; limited capacity / Ranh giới thanh toán, giữ hàng, giao hàng; năng lực hữu hạn                                                                                                                         |
+| Alternatives / Lựa chọn             | Browser-only vs risk-layered portfolio / Chỉ browser so với danh mục nhiều tầng theo rủi ro                                                                                                                                                              |
+| Decision / Quyết định               | Deep unit and contract checks on payment, owned contracts at every seam, targeted happy/recovery E2E / Unit và contract sâu cho thanh toán, contract có owner ở mỗi ranh giới, E2E happy/recovery có chọn lọc                                            |
+| Consequences / Hệ quả               | Faster isolated feedback; still need real integration and deployed observability / Phản hồi cô lập nhanh; vẫn cần tích hợp thật và quan sát triển khai                                                                                                   |
+| Budget / Ngân sách                  | Select 10 QA-days: payment rules/retry 3, payment contract 2, shipping contract 1, inventory contract/retry 1, checkout happy/recovery 2, shipping smoke 1; defer label-format matrix 2 days / Chọn 10 ngày như trên; hoãn ma trận định dạng nhãn 2 ngày |
+| Residual risk / Rủi ro tồn dư       | Untested label variations; explicit owner, mitigation and expiry required before acceptance, not automatic approval / Biến thể nhãn chưa kiểm; phải có owner, giảm thiểu và hạn trước chấp nhận, không tự phê duyệt                                      |
+| Revisit trigger / Điều kiện xem lại | Changed payment contract, duplicate-charge defect, expired exception, actual runtime estimate miss / Hợp đồng thanh toán đổi, lỗi thu trùng, ngoại lệ hết hạn, ước lượng thời gian sai thực tế                                                           |
 
 ## 238 — Risk ranking / Xếp hạng rủi ro
 
@@ -79,3 +81,14 @@ Bài tập: giảm retry thông báo tối đa hai và kỳ vọng đúng hai l�
 - Chạy đúng thư mục với Node 22+; lọc đúng ID bài.
 - Kiểm thứ tự, budget và readiness riêng bằng chứng pass/fail. Không đổi observations để ép xanh.
 - Fixture/mô hình xác định và giả lập. Mô hình local đạt không thay kiểm chứng service, contract, bảo mật, tích hợp, tải hoặc độ bền thật.
+
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`architecture.mjs`](architecture.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`architecture.test.mjs`](architecture.test.mjs) — Test / Kiểm thử.
+- [`fixture.mjs`](fixture.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`report.mjs`](report.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`service-map.svg`](service-map.svg) — Fixture or asset / Fixture hoặc tài nguyên.
+<!-- sample-project-files:end -->

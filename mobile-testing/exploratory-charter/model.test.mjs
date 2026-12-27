@@ -1,68 +1,55 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {evaluate} from './model.mjs';
+import { evaluate } from './model.mjs';
 const cases = [
   [
-    "complete",
+    'complete',
     {
-      "goal": "cart",
-      "device": "tablet",
-      "risks": [
-        "rotation"
-      ],
-      "notes": [
-        "cart retained"
-      ],
-      "minutes": 30,
-      "wrap": "completed"
+      goal: 'cart',
+      device: 'tablet',
+      risks: ['rotation'],
+      notes: ['cart retained'],
+      minutes: 30,
+      wrap: 'completed',
     },
-    "completed"
+    'completed',
   ],
   [
-    "blocked",
+    'blocked',
     {
-      "goal": "sync",
-      "device": "emulator",
-      "risks": [
-        "offline"
-      ],
-      "notes": [
-        "fixture unavailable"
-      ],
-      "minutes": 10,
-      "wrap": "blocked"
+      goal: 'sync',
+      device: 'emulator',
+      risks: ['offline'],
+      notes: ['fixture unavailable'],
+      minutes: 10,
+      wrap: 'blocked',
     },
-    "blocked"
+    'blocked',
   ],
   [
-    "over budget",
+    'over budget',
     {
-      "goal": "cart",
-      "device": "tablet",
-      "risks": [
-        "rotation"
-      ],
-      "notes": [
-        "cart retained"
-      ],
-      "minutes": 31,
-      "wrap": "completed"
+      goal: 'cart',
+      device: 'tablet',
+      risks: ['rotation'],
+      notes: ['cart retained'],
+      minutes: 31,
+      wrap: 'completed',
     },
-    "invalid"
+    'invalid',
   ],
   [
-    "no notes",
+    'no notes',
     {
-      "goal": "cart",
-      "device": "tablet",
-      "risks": [
-        "rotation"
-      ],
-      "notes": [],
-      "minutes": 20,
-      "wrap": "completed"
+      goal: 'cart',
+      device: 'tablet',
+      risks: ['rotation'],
+      notes: [],
+      minutes: 20,
+      wrap: 'completed',
     },
-    "invalid"
-  ]
+    'invalid',
+  ],
 ];
-for(const [name,input,expected] of cases)test(name,async()=>assert.deepEqual(await evaluate(input),expected));
+for (const [name, input, expected] of cases)
+  test(name, async () => assert.deepEqual(await evaluate(input), expected));

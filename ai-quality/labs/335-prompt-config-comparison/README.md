@@ -1,5 +1,12 @@
 # 335 — Versioned prompt configuration
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Recorded outputs for fixed support cases before/after citation instruction with model held constant.

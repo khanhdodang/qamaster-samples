@@ -14,3 +14,19 @@ Node.js 20+; không phụ thuộc/mạng. Chạy từng tệp, ví dụ `node la
 - 1011: Verify retention and deletion outcomes across a fictional API data lifecycle / Xác minh lưu giữ và xóa qua vòng đời dữ liệu API giả
 - 1012: Create a safe secret-scanning regression fixture / Tạo fixture hồi quy quét bí mật an toàn
 - 1013: Verify SBOM component identity and vulnerability triage evidence / Xác minh danh tính thành phần SBOM và bằng chứng phân loại lỗ hổng
+
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab-1004.mjs`](lab-1004.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1005.mjs`](lab-1005.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1006.mjs`](lab-1006.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1007.mjs`](lab-1007.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1008.mjs`](lab-1008.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1009.mjs`](lab-1009.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1010.mjs`](lab-1010.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1011.mjs`](lab-1011.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1012.mjs`](lab-1012.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1013.mjs`](lab-1013.mjs) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->

@@ -1,5 +1,12 @@
 # 338 — Least-privilege tool permissions
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Mock agent may search docs or draft a ticket, release remains human-owned.

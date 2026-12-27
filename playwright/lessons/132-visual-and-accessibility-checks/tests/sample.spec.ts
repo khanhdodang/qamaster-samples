@@ -41,39 +41,62 @@ async function screenshot(page: Page): Promise<Buffer> {
 // do not become false visual failures. The fixture expects exact pixels; this
 // is not a suitable uncalibrated tolerance policy for cross-platform products.
 async function comparePixels(page: Page, expected: Buffer, actual: Buffer) {
-  return page.evaluate(async ({ referencePng, candidatePng }) => {
-    async function rgba(png: string) {
-      const decoded = atob(png);
-      const bytes = new Uint8Array(decoded.length);
-      for (let index = 0; index < decoded.length; index++) bytes[index] = decoded.charCodeAt(index);
-      const bitmap = await createImageBitmap(new Blob([bytes], { type: 'image/png' }));
-      try {
-        const canvas = document.createElement('canvas');
-        canvas.width = bitmap.width;
-        canvas.height = bitmap.height;
-        const context = canvas.getContext('2d');
-        if (!context) throw new Error('Canvas 2D context unavailable');
-        context.drawImage(bitmap, 0, 0);
-        return { width: bitmap.width, height: bitmap.height, data: context.getImageData(0, 0, canvas.width, canvas.height).data };
-      } finally {
-        bitmap.close();
+  return page.evaluate(
+    async ({ referencePng, candidatePng }) => {
+      async function rgba(png: string) {
+        const decoded = atob(png);
+        const bytes = new Uint8Array(decoded.length);
+        for (let index = 0; index < decoded.length; index++)
+          bytes[index] = decoded.charCodeAt(index);
+        const bitmap = await createImageBitmap(new Blob([bytes], { type: 'image/png' }));
+        try {
+          const canvas = document.createElement('canvas');
+          canvas.width = bitmap.width;
+          canvas.height = bitmap.height;
+          const context = canvas.getContext('2d');
+          if (!context) throw new Error('Canvas 2D context unavailable');
+          context.drawImage(bitmap, 0, 0);
+          return {
+            width: bitmap.width,
+            height: bitmap.height,
+            data: context.getImageData(0, 0, canvas.width, canvas.height).data,
+          };
+        } finally {
+          bitmap.close();
+        }
       }
-    }
-    const a = await rgba(referencePng);
-    const b = await rgba(candidatePng);
-    if (a.width !== b.width || a.height !== b.height) {
-      return { referenceSize: [a.width, a.height], candidateSize: [b.width, b.height], mismatchedPixels: null };
-    }
-    let mismatchedPixels = 0;
-    for (let index = 0; index < a.data.length; index += 4) {
-      if (a.data[index] !== b.data[index] || a.data[index + 1] !== b.data[index + 1] ||
-          a.data[index + 2] !== b.data[index + 2] || a.data[index + 3] !== b.data[index + 3]) mismatchedPixels++;
-    }
-    return { referenceSize: [a.width, a.height], candidateSize: [b.width, b.height], mismatchedPixels };
-  }, { referencePng: expected.toString('base64'), candidatePng: actual.toString('base64') });
+      const a = await rgba(referencePng);
+      const b = await rgba(candidatePng);
+      if (a.width !== b.width || a.height !== b.height) {
+        return {
+          referenceSize: [a.width, a.height],
+          candidateSize: [b.width, b.height],
+          mismatchedPixels: null,
+        };
+      }
+      let mismatchedPixels = 0;
+      for (let index = 0; index < a.data.length; index += 4) {
+        if (
+          a.data[index] !== b.data[index] ||
+          a.data[index + 1] !== b.data[index + 1] ||
+          a.data[index + 2] !== b.data[index + 2] ||
+          a.data[index + 3] !== b.data[index + 3]
+        )
+          mismatchedPixels++;
+      }
+      return {
+        referenceSize: [a.width, a.height],
+        candidateSize: [b.width, b.height],
+        mismatchedPixels,
+      };
+    },
+    { referencePng: expected.toString('base64'), candidatePng: actual.toString('base64') },
+  );
 }
 
-test('independent reference detects a visual regression and matches again after restoration', async ({ page }) => {
+test('independent reference detects a visual regression and matches again after restoration', async ({
+  page,
+}) => {
   await page.setContent(reference);
   const baseline = await screenshot(page);
   await page.setContent(candidate);
@@ -81,24 +104,33 @@ test('independent reference detects a visual regression and matches again after 
   const matched = await comparePixels(page, baseline, original);
   expect(matched.referenceSize).toEqual([280, 184]);
   expect(matched.candidateSize).toEqual(matched.referenceSize);
-  expect(matched.mismatchedPixels, 'Candidate must match the independently specified reference').toBe(0);
+  expect(
+    matched.mismatchedPixels,
+    'Candidate must match the independently specified reference',
+  ).toBe(0);
 
   // Negative control: the same semantic names still work, but appearance changes.
   const panel = page.getByRole('main');
-  await panel.evaluate(element => { element.style.backgroundColor = '#ffe7d6'; });
+  await panel.evaluate((element) => {
+    element.style.backgroundColor = '#ffe7d6';
+  });
   await expect(page.getByRole('heading', { name: 'Checkout' })).toBeVisible();
   const changed = await comparePixels(page, baseline, await screenshot(page));
   expect(changed.candidateSize).toEqual(changed.referenceSize);
   expect(changed.mismatchedPixels, 'Changed background must be detected').toBeGreaterThan(0);
 
   // Restoring the design must remove the difference, not create a new baseline.
-  await panel.evaluate(element => { element.style.removeProperty('background-color'); });
+  await panel.evaluate((element) => {
+    element.style.removeProperty('background-color');
+  });
   const restored = await comparePixels(page, baseline, await screenshot(page));
   expect(restored.candidateSize).toEqual(restored.referenceSize);
   expect(restored.mismatchedPixels).toBe(0);
 });
 
-test('accessible names, label association, keyboard order and focus indication', async ({ page }) => {
+test('accessible names, label association, keyboard order and focus indication', async ({
+  page,
+}) => {
   await page.setContent(candidate);
   await expect(page.getByRole('heading', { name: 'Checkout' })).toBeVisible();
   const email = page.getByRole('textbox', { name: 'Email' });
@@ -107,10 +139,10 @@ test('accessible names, label association, keyboard order and focus indication',
   await expect(submit).toBeVisible();
 
   // Negative control: a visually present label is not necessarily associated.
-  await page.locator('label').evaluate(label => label.removeAttribute('for'));
+  await page.locator('label').evaluate((label) => label.removeAttribute('for'));
   await expect(email).toHaveCount(0);
   await expect(page.getByText('Email', { exact: true })).toBeVisible();
-  await page.locator('label').evaluate(label => label.setAttribute('for', 'email'));
+  await page.locator('label').evaluate((label) => label.setAttribute('for', 'email'));
   await expect(email).toBeVisible();
 
   await page.keyboard.press('Tab');

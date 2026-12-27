@@ -1,5 +1,12 @@
 # 796 — Bounded structured JSON retries
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Recorded replies contain prose, fenced JSON, wrong steps type, optional expected field.

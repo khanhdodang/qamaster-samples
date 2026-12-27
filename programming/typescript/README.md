@@ -5,6 +5,7 @@ Node.js 24+; no installation, credentials, external server or network needed. Ru
 Git exercise: from a local Git checkout, use `git diff --name-only HEAD~1 HEAD` to obtain your own change list and replace the synthetic fixture in 872.ts. Do not assume a changed path alone establishes coverage.
 
 ## Labs
+
 - 871: CLI arguments and exit codes / Đối số CLI và mã thoát
 - 872: Git change evidence / Bằng chứng thay đổi Git
 - 873: Runtime narrowing of unknown JSON / Thu hẹp kiểu JSON unknown lúc chạy
@@ -29,6 +30,7 @@ Git exercise: from a local Git checkout, use `git diff --name-only HEAD~1 HEAD` 
 ![Checkout decision flow](888-capstone.svg)
 
 ### English
+
 Run `node 888.ts` (expected PASS 888) and `node --test 888-capstone.test.ts` (seven tests). Node 24+, no dependencies, no real payments. The fictional contract accepts integer quantities 1–99 at 199 cents each. Invalid input returns 422 before payment; declined payment returns 402 and writes no order; a new approved key returns 201 with one immutable order; a repeated successful key and same quantity returns 200 with the original order; changing quantity under that key returns 409. Declined keys can be retried, an explicit assumption of this fixture.
 
 The model injects a synchronous authorizer and clock, and tests exact money, status, payment call count and order count. Each case gets its own store; do not share fixture state unintentionally.
@@ -40,6 +42,7 @@ Advanced: replay the same approved key with changed quantity; solution: expect 4
 Limitations: an in-memory synchronous Map is not durable or multi-process safe. Real systems require transactional uniqueness, canonical payload fingerprint and reconciliation with the payment provider. This fixture demonstrates observable contracts, not guarantees about real payment systems. If a test passes unexpectedly, mutate the rule and check exit status; if it fails nondeterministically, isolate fixtures and clock inputs before retrying.
 
 ### Tiếng Việt
+
 Chạy `node 888.ts` (mong đợi PASS 888) và `node --test 888-capstone.test.ts` (bảy test). Node 24+, không phụ thuộc, không thanh toán thật. Hợp đồng giả lập nhận số lượng nguyên 1–99, giá 199 cent mỗi cuốn. Đầu vào sai trả 422 trước thanh toán; từ chối trả 402 không ghi đơn; khóa mới được duyệt trả 201 với một đơn bất biến; lặp khóa đã thành công và cùng số lượng trả 200 với đơn cũ; đổi số lượng dưới khóa đó trả 409. Khóa bị từ chối có thể thử lại, là giả định rõ ràng của fixture.
 
 Mô hình tiêm hàm duyệt đồng bộ và đồng hồ, test tiền chính xác, trạng thái, số lần duyệt và số đơn. Mỗi case có kho riêng; không vô tình chia sẻ trạng thái.
@@ -49,3 +52,30 @@ Trung cấp: mô phỏng từ chối rồi duyệt bằng bộ đếm; lời gi�
 Nâng cao: lặp khóa đã duyệt với số lượng thay đổi; lời giải: kỳ vọng 409, một đơn và đúng một lần duyệt. Dùng khóa khác cho lượt mua riêng. Kiểm tra mã đơn và timestamp gốc khi lặp cùng payload.
 
 Giới hạn: Map đồng bộ trong bộ nhớ không bền vững hay an toàn đa tiến trình. Hệ thống thật cần tính duy nhất giao dịch, fingerprint payload chuẩn hóa và đối soát nhà cung cấp thanh toán. Fixture minh họa hợp đồng quan sát được, không bảo đảm hệ thống thanh toán thật. Nếu test đạt bất ngờ, thay đổi quy tắc và kiểm tra mã thoát; nếu lỗi không ổn định, cô lập fixture và đồng hồ trước khi retry.
+
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`871.ts`](871.ts) — Source or reference / Mã hoặc tài liệu.
+- [`872.ts`](872.ts) — Source or reference / Mã hoặc tài liệu.
+- [`873.ts`](873.ts) — Source or reference / Mã hoặc tài liệu.
+- [`874.ts`](874.ts) — Source or reference / Mã hoặc tài liệu.
+- [`875.ts`](875.ts) — Source or reference / Mã hoặc tài liệu.
+- [`876.ts`](876.ts) — Source or reference / Mã hoặc tài liệu.
+- [`877.ts`](877.ts) — Source or reference / Mã hoặc tài liệu.
+- [`878.ts`](878.ts) — Source or reference / Mã hoặc tài liệu.
+- [`879.ts`](879.ts) — Source or reference / Mã hoặc tài liệu.
+- [`880.ts`](880.ts) — Source or reference / Mã hoặc tài liệu.
+- [`881.ts`](881.ts) — Source or reference / Mã hoặc tài liệu.
+- [`882.ts`](882.ts) — Source or reference / Mã hoặc tài liệu.
+- [`883.ts`](883.ts) — Source or reference / Mã hoặc tài liệu.
+- [`884.ts`](884.ts) — Source or reference / Mã hoặc tài liệu.
+- [`885.ts`](885.ts) — Source or reference / Mã hoặc tài liệu.
+- [`886.ts`](886.ts) — Source or reference / Mã hoặc tài liệu.
+- [`887.ts`](887.ts) — Source or reference / Mã hoặc tài liệu.
+- [`888-capstone.svg`](888-capstone.svg) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`888-capstone.test.ts`](888-capstone.test.ts) — Test / Kiểm thử.
+- [`888.ts`](888.ts) — Source or reference / Mã hoặc tài liệu.
+- [`package.json`](package.json) — Configuration / Cấu hình.
+<!-- sample-project-files:end -->

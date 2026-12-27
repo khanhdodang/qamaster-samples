@@ -1,5 +1,14 @@
 # Locust shopping smoke / Smoke mua sắm với Locust
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`checks.py`](checks.py) — Source or reference / Mã hoặc tài liệu.
+- [`locustfile.py`](locustfile.py) — Source or reference / Mã hoặc tài liệu.
+- [`test_checks.py`](test_checks.py) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 Prerequisites: Python 3 with a supported Locust release installed in an isolated virtual environment, and Node 22+ for the local fixture. Use the official installation guide; record the actual `locust --version`. No third-party target is allowed.

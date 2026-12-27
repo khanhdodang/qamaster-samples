@@ -1,5 +1,12 @@
 # 497 — Toxicity and refusal confusion matrix
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Benign, restricted and ambiguous fixture requests labeled by humans; no actual abusive text required.

@@ -1,78 +1,73 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {evaluate} from './model.mjs';
+import { evaluate } from './model.mjs';
 const cases = [
   [
-    "distinct",
+    'distinct',
     [
       {
-        "id": "a",
-        "device": "em1",
-        "platform": "Android",
-        "systemPort": 8201
+        id: 'a',
+        device: 'em1',
+        platform: 'Android',
+        systemPort: 8201,
       },
       {
-        "id": "b",
-        "device": "sim1",
-        "platform": "iOS",
-        "wdaLocalPort": 8101
-      }
+        id: 'b',
+        device: 'sim1',
+        platform: 'iOS',
+        wdaLocalPort: 8101,
+      },
     ],
-    []
+    [],
   ],
   [
-    "collision",
+    'collision',
     [
       {
-        "id": "a",
-        "device": "em1",
-        "platform": "Android",
-        "systemPort": 8201
+        id: 'a',
+        device: 'em1',
+        platform: 'Android',
+        systemPort: 8201,
       },
       {
-        "id": "b",
-        "device": "em2",
-        "platform": "Android",
-        "systemPort": 8201
-      }
+        id: 'b',
+        device: 'em2',
+        platform: 'Android',
+        systemPort: 8201,
+      },
     ],
-    [
-      "b:systemPort"
-    ]
+    ['b:systemPort'],
   ],
   [
-    "device duplicate",
+    'device duplicate',
     [
       {
-        "id": "a",
-        "device": "em1",
-        "platform": "Android",
-        "systemPort": 8201
+        id: 'a',
+        device: 'em1',
+        platform: 'Android',
+        systemPort: 8201,
       },
       {
-        "id": "b",
-        "device": "em1",
-        "platform": "Android",
-        "systemPort": 8202
-      }
+        id: 'b',
+        device: 'em1',
+        platform: 'Android',
+        systemPort: 8202,
+      },
     ],
-    [
-      "b:device"
-    ]
+    ['b:device'],
   ],
   [
-    "bad port",
+    'bad port',
     [
       {
-        "id": "a",
-        "device": "sim1",
-        "platform": "iOS",
-        "wdaLocalPort": 0
-      }
+        id: 'a',
+        device: 'sim1',
+        platform: 'iOS',
+        wdaLocalPort: 0,
+      },
     ],
-    [
-      "a:wdaLocalPort"
-    ]
-  ]
+    ['a:wdaLocalPort'],
+  ],
 ];
-for(const [name,input,expected] of cases)test(name,async()=>assert.deepEqual(await evaluate(input),expected));
+for (const [name, input, expected] of cases)
+  test(name, async () => assert.deepEqual(await evaluate(input), expected));

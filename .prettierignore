@@ -1,0 +1,5 @@
+# Versioned exact canonical skill contract; changing whitespace changes its fingerprint.
+ai-quality/capstone-workbench/qa-skill-contract.ts
+# Preserve machine-generated dependencies and immutable fixture data.
+**/package-lock.json
+**/node_modules/**

@@ -6,10 +6,14 @@ export function localDay(instant, timeZone, locale = 'en-GB') {
   const date = new Date(instant);
   if (!Number.isFinite(date.getTime())) throw new RangeError('Invalid instant');
   const parts = new Intl.DateTimeFormat(locale, {
-    timeZone, calendar: 'gregory', numberingSystem: 'latn',
-    year: 'numeric', month: '2-digit', day: '2-digit',
+    timeZone,
+    calendar: 'gregory',
+    numberingSystem: 'latn',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
   }).formatToParts(date);
-  return ['year', 'month', 'day'].map(type => parts.find(p => p.type === type).value).join('-');
+  return ['year', 'month', 'day'].map((type) => parts.find((p) => p.type === type).value).join('-');
 }
 export function sameDay(instantA, instantB, timeZone) {
   return localDay(instantA, timeZone) === localDay(instantB, timeZone);

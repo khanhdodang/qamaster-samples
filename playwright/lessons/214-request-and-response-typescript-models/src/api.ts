@@ -15,14 +15,22 @@ export function parseProduct(value: unknown): Product {
     throw new Error('Invalid product response: name must be a nonempty string');
   if (body.description !== undefined && typeof body.description !== 'string')
     throw new Error('Invalid product response: description must be a string when present');
-  return { id: body.id, name: body.name, ...(typeof body.description === 'string' ? { description: body.description } : {}) };
+  return {
+    id: body.id,
+    name: body.name,
+    ...(typeof body.description === 'string' ? { description: body.description } : {}),
+  };
 }
 
 export class ProductApi {
-  constructor(private base: string, private request: APIRequestContext) {}
+  constructor(
+    private base: string,
+    private request: APIRequestContext,
+  ) {}
   async create(input: CreateProduct): Promise<Product> {
     const response = await this.request.post(this.base + '/products', { data: input });
-    if (response.status() !== 201) throw new Error('Create failed (HTTP ' + response.status() + ')');
+    if (response.status() !== 201)
+      throw new Error('Create failed (HTTP ' + response.status() + ')');
     const body: unknown = await response.json();
     return parseProduct(body);
   }

@@ -2,12 +2,26 @@
 
 Execution unverified.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`package.json`](package.json) — Configuration / Cấu hình.
+- [`playwright.config.ts`](playwright.config.ts) — Configuration / Cấu hình.
+- [`shard-coverage.mjs`](shard-coverage.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`shard-coverage.svg`](shard-coverage.svg) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`shard-coverage.test.mjs`](shard-coverage.test.mjs) — Test / Kiểm thử.
+- [`tests/`](tests/) — Project files / Tệp liên quan.
+<!-- sample-project-files:end -->
+
 ## English
+
 Node.js 22+, npm. Run from this directory: `npm ci`, `npx playwright install chromium`, `npx playwright test`.
 Expected four passes in full run. Run npx playwright test --shard=1/2 --reporter=list and then --shard=2/2 --reporter=list; each selects two tests. For report merging run each shard with --reporter=blob and distinct PLAYWRIGHT_BLOB_OUTPUT_DIR values, collect ZIPs into one directory, then npx playwright merge-reports --reporter=html ./collected. Exercise: add two cases and expect three per shard.
 Troubleshooting: install browser system dependencies if missing; inspect assertion output. Synthetic local targets only.
 
 ## Tiếng Việt
+
 Node.js 22+, npm. Chạy các lệnh trên trong thư mục này.
 Mong đợi bốn test thành công. Chạy --shard=1/2 --reporter=list rồi --shard=2/2 --reporter=list; mỗi shard chọn hai test. Để gộp báo cáo, dùng --reporter=blob và PLAYWRIGHT_BLOB_OUTPUT_DIR riêng, gom ZIP vào collected rồi chạy npx playwright merge-reports --reporter=html ./collected. Bài tập: thêm hai case, mong đợi ba test mỗi shard.
 Khắc phục: cài thư viện hệ thống nếu thiếu; xem kết quả assertion. Chỉ dùng trang giả lập cục bộ.
@@ -17,6 +31,7 @@ Khắc phục: cài thư viện hệ thống nếu thiếu; xem kết quả asse
 ![Shard coverage / Độ bao phủ shard](shard-coverage.svg)
 
 ### English
+
 Run `node --test shard-coverage.test.mjs` with Node 22+; no browser, installation or network is needed. Expected: nine passing checks (the browser exercise above has a separate execution status).
 
 Beginner: compare workers (within one machine) with shards (separate invocations, potentially separate machines). All shards must use the same test selection, project configuration and revision. With fullyParallel enabled, Playwright can distribute individual tests; otherwise distribution is primarily at file level. Equal numbers of tests do not guarantee equal runtime.
@@ -32,6 +47,7 @@ Solution: each defect is rejected independently by the corresponding test. Colle
 Troubleshooting: if the merged HTML report lists fewer cases than the baseline, inspect upload failures, mismatched revisions and filters before increasing retries. If a shard is slow, measure duration per test/file and inspect shared resource contention before adding workers. No cloud service required.
 
 ### Tiếng Việt
+
 Chạy `node --test shard-coverage.test.mjs` với Node 22+; không cần trình duyệt, cài đặt thư viện hay kết nối mạng. Mong đợi chín kiểm tra thành công (bài tập trình duyệt ở trên có trạng thái xác minh riêng).
 
 Cơ bản: phân biệt worker (trong một máy) và shard (các lần gọi riêng, có thể trên nhiều máy). Mọi shard phải dùng cùng bộ lọc test, cấu hình project và phiên bản mã. Với fullyParallel, Playwright có thể phân phối từng test; nếu tắt, chủ yếu phân phối theo tệp. Số lượng bằng nhau không có nghĩa thời gian bằng nhau.

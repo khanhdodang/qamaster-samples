@@ -7,6 +7,8 @@ export default defineConfig({
     deviceScaleFactor: 1,
     headless: true,
     // Optional compatible binary for authorized local environments.
-    launchOptions: process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : undefined,
+    launchOptions: process.env.CHROMIUM_PATH
+      ? { executablePath: process.env.CHROMIUM_PATH }
+      : undefined,
   },
 });
