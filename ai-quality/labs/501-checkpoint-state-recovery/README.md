@@ -1,5 +1,12 @@
 # 501 — Checkpointed agent state recovery
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Three synthetic read/draft/review steps; completed operations and execution version recorded.

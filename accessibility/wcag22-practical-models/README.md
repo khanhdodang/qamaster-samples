@@ -14,3 +14,19 @@ Không phụ thuộc/mạng. Node.js 20+; chạy từng tệp theo ID. Mong đ�
 - 1001: Test modal focus containment and return on dismissal / Kiểm thử giữ focus modal và trả focus khi đóng
 - 1002: Test actionable form error recovery and preserved input / Kiểm thử phục hồi lỗi biểu mẫu và giữ dữ liệu nhập
 - 1003: Review prerecorded captions against a timed teaching clip / Review phụ đề ghi sẵn đối chiếu clip dạy có mốc thời gian
+
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab-1000.mjs`](lab-1000.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1001.mjs`](lab-1001.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1002.mjs`](lab-1002.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1003.mjs`](lab-1003.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-994.mjs`](lab-994.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-995.mjs`](lab-995.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-996.mjs`](lab-996.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-997.mjs`](lab-997.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-998.mjs`](lab-998.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-999.mjs`](lab-999.mjs) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->

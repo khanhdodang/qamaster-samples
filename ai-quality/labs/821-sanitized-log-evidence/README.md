@@ -1,5 +1,12 @@
 # 821 — Sanitized diagnostic log evidence
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Invented checkout log contains fake bearer token, password, session cookie, card-like number and request ID/status.

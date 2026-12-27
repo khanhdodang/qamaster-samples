@@ -1,5 +1,12 @@
 # 326 — Semantic answer oracle
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Three phrasings share reviewer-approved fact IDs; unsupported claims and unsafe disclosures fail independently of fluency.

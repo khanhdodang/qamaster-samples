@@ -1,5 +1,12 @@
 # 499 — Strict tool argument contract
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Mock read-only ticket lookup accepts one allowlisted key, within an authorized synthetic project.

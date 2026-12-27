@@ -1,5 +1,14 @@
 # Lesson 118 — Browser contexts and page lifecycle
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`package.json`](package.json) — Configuration / Cấu hình.
+- [`playwright.config.ts`](playwright.config.ts) — Configuration / Cấu hình.
+- [`tests/`](tests/) — Project files / Tệp liên quan.
+<!-- sample-project-files:end -->
+
 ## English
 
 Use Node.js 22+, npm and Chromium. From this directory:

@@ -1,66 +1,48 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {evaluate} from './model.mjs';
+import { evaluate } from './model.mjs';
 const cases = [
   [
-    "unique",
+    'unique',
     {
-      "contexts": [
-        "NATIVE_APP",
-        "WEBVIEW_com.example.bookcart"
-      ]
+      contexts: ['NATIVE_APP', 'WEBVIEW_com.example.bookcart'],
     },
     {
-      "status": "pass",
-      "switches": [
-        "WEBVIEW_com.example.bookcart",
-        "NATIVE_APP"
-      ]
-    }
+      status: 'pass',
+      switches: ['WEBVIEW_com.example.bookcart', 'NATIVE_APP'],
+    },
   ],
   [
-    "missing",
+    'missing',
     {
-      "contexts": [
-        "NATIVE_APP",
-        "WEBVIEW_com.example.bookcart.fake"
-      ]
+      contexts: ['NATIVE_APP', 'WEBVIEW_com.example.bookcart.fake'],
     },
     {
-      "status": "blocked",
-      "switches": []
-    }
+      status: 'blocked',
+      switches: [],
+    },
   ],
   [
-    "ambiguous",
+    'ambiguous',
     {
-      "contexts": [
-        "NATIVE_APP",
-        "WEBVIEW_com.example.bookcart:1",
-        "WEBVIEW_com.example.bookcart:2"
-      ]
+      contexts: ['NATIVE_APP', 'WEBVIEW_com.example.bookcart:1', 'WEBVIEW_com.example.bookcart:2'],
     },
     {
-      "status": "blocked",
-      "switches": []
-    }
+      status: 'blocked',
+      switches: [],
+    },
   ],
   [
-    "restore after failure",
+    'restore after failure',
     {
-      "contexts": [
-        "NATIVE_APP",
-        "WEBVIEW_com.example.bookcart"
-      ],
-      "checkFails": true
+      contexts: ['NATIVE_APP', 'WEBVIEW_com.example.bookcart'],
+      checkFails: true,
     },
     {
-      "status": "failed",
-      "switches": [
-        "WEBVIEW_com.example.bookcart",
-        "NATIVE_APP"
-      ]
-    }
-  ]
+      status: 'failed',
+      switches: ['WEBVIEW_com.example.bookcart', 'NATIVE_APP'],
+    },
+  ],
 ];
-for(const [name,input,expected] of cases)test(name,async()=>assert.deepEqual(await evaluate(input),expected));
+for (const [name, input, expected] of cases)
+  test(name, async () => assert.deepEqual(await evaluate(input), expected));

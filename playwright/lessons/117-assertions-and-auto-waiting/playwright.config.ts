@@ -10,6 +10,8 @@ export default defineConfig({
     browserName: 'chromium',
     headless: true,
     // Optional compatible local binary; default uses Playwright-managed Chromium.
-    launchOptions: process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : undefined,
+    launchOptions: process.env.CHROMIUM_PATH
+      ? { executablePath: process.env.CHROMIUM_PATH }
+      : undefined,
   },
 });

@@ -2,6 +2,14 @@
 
 Canonical lesson 694. Original synthetic BookCart exercise (MIT). Requires Node.js 22+; no installation dependencies, device, cloud account or network required. This model is NOT an Android/iOS automation run. / Bài tập BookCart giả lập nguyên bản (MIT). Cần Node.js 22+; không cần cài phụ thuộc, thiết bị, tài khoản đám mây hay mạng. Mô hình KHÔNG phải lần chạy tự động hóa Android/iOS.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`model.mjs`](model.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`model.test.mjs`](model.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input:** BookCart demo accepts only bookcart://order/O7 style links. Check parsing, unsupported targets and authorization before showing an order; URL acceptance is not proof of authentication.

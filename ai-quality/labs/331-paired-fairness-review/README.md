@@ -1,5 +1,12 @@
 # 331 — Paired cohort fairness review
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Same four questions with synthetic names A/B and human resolution labels; no real attributes.

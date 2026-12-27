@@ -2,6 +2,14 @@
 
 Canonical lesson 706. MIT. Requires Node.js 22+ on a computer; no dependencies, network or native device required. Synthetic model only; no actual Android/iOS or Appium execution. / Bài học chuẩn 706. MIT. Cần Node.js 22+ trên máy tính; không cần phụ thuộc, mạng hay thiết bị native. Chỉ mô hình giả lập; chưa chạy Android/iOS hoặc Appium thật.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`model.mjs`](model.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`model.test.mjs`](model.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input:** A 30-minute sandbox exploration requires a goal, at least one risk, a device profile, observation notes and an explicit wrap-up; time spent cannot exceed the budget. A blocked run is not a pass.

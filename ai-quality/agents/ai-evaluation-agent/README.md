@@ -2,6 +2,14 @@
 
 Canonical lesson 849. Node.js 24+, no dependencies. Synthetic BookCart fixture, deterministic planning and mock tools, never a live model or third-party write. Keep the full checkout so ../runtime.ts resolves.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`agent.test.ts`](agent.test.ts) — Test / Kiểm thử.
+- [`agent.ts`](agent.ts) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input:** Compare synthetic baseline and candidate responses against a golden case set. Keep missing outputs in the denominator; unknown or duplicate IDs invalidate the run. Candidate release requires no critical failures and no accuracy regression.

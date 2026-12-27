@@ -4,6 +4,7 @@ from checks import health_ready, products_ready
 
 LOOPBACK = "http://127.0.0.1:3000"
 
+
 class Shopper(HttpUser):
     host = LOOPBACK
     wait_time = between(1, 2)
@@ -15,7 +16,9 @@ class Shopper(HttpUser):
             raise StopUser()
 
     def checked_get(self, path, name, predicate):
-        with self.client.get(path, name=name, catch_response=True, timeout=2, allow_redirects=False) as response:
+        with self.client.get(
+            path, name=name, catch_response=True, timeout=2, allow_redirects=False
+        ) as response:
             try:
                 if not predicate(response.status_code, response.json()):
                     response.failure("Unexpected synthetic response")

@@ -10,11 +10,31 @@ examples.json                           index of the samples that exist in this 
 .github/workflows/validate.yml          CI that installs and runs each sample
 ```
 
-Currently available: 40 indexed web testing projects for lessons 116–155 and 40 API testing projects for lessons 196–235. See [examples.json](examples.json) for exact paths. Source availability is not execution verification; newer samples remain unverified and app links remain planned. Other sample blocks are not added yet. Some samples require additional browsers, baseline creation or special commands; follow each README.
+The [examples.json](examples.json) index lists 80 Playwright web and API lesson projects. Additional academies provide independent projects, grouped labs, and separate lab indexes. Source availability is not execution verification. Follow each README for the required tools, actual run command, expected result and evidence limits.
+
+## Project directory / Danh mục dự án
+
+Each project guide links to its own files. See the [sample project standard](docs/SAMPLE_PROJECT_STANDARD.md) for the bilingual README and code conventions. Counts below are README guides, not individual lectures or verified runs.
+
+| Area / Nhóm                                 | Guides / Hướng dẫn |
+| ------------------------------------------- | -----------------: |
+| [accessibility](accessibility/)             |                  4 |
+| [ai-quality](ai-quality/)                   |                 50 |
+| [api](api/)                                 |                  4 |
+| [manual-testing](manual-testing/)           |                  1 |
+| [mobile-testing](mobile-testing/)           |                 46 |
+| [performance](performance/)                 |                 32 |
+| [playwright](playwright/)                   |                 81 |
+| [programming](programming/)                 |                  4 |
+| [quality-engineering](quality-engineering/) |                  2 |
+| [security](security/)                       |                  5 |
+| [testing](testing/)                         |                  1 |
+
+Total: 230 project and lab guides. / Tổng: 230 hướng dẫn dự án và bài thực hành.
 
 ## Run a sample
 
-Requires Node.js 22 or newer.
+The following Playwright example requires Node.js 22 or newer. Other examples may require Python, Java, a supported browser, or native tooling; use their own README.
 
 ```sh
 cd playwright/lessons/116-accessible-locators-and-selector-contracts
@@ -35,7 +55,7 @@ The core app does not depend on this repository. All lessons and code snippets s
 
 ## Source coverage milestone
 
-The sample index now contains 40 web projects (116–155) and 40 API projects (196–235). Source presence is not runtime verification. App manifest pinning, dependency and fixture corrections, and full execution evidence remain pending.
+The web/API index contains 40 web projects (116–155) and 40 API projects (196–235). App integration and execution status must be checked against each immutable app pin and its actual verification evidence.
 
 ## Performance foundation labs
 
@@ -102,7 +122,6 @@ The [mobile lab index](mobile-testing/labs.json) now contains 40 labs: 2 origina
 - [AI release evaluation pipeline capstone / Capstone pipeline đánh giá phát hành AI](ai-quality/ci-release-capstone/README.md) — lessons 505, 866, 867. Version-bound golden fixture, baseline/candidate regression, critical and per-risk gates, exact classroom review; 12 local tests and ten CLI scenarios passed. Mock evidence only; no deployment or external AI calls.
 - [Mobile AI-assisted evidence review / Rà soát bằng chứng kiểm thử di động với AI hỗ trợ](ai-quality/mobile-evidence-review/README.md) — lesson 817, with mobile companion topics 708/748/758. Six-case synthetic device/build matrix, eight mock claims with exact citations, missing/conflicting evidence and raw-field exclusion. 13 local tests passed; no native or live AI execution.
 
-
 ### Runnable offline agent projects (#66)
 
 [Agent project index and verification](ai-quality/agents/README.md). Ten TypeScript projects with a shared deterministic mock-tool runtime; no external model/API, real writes, cloud sessions or credentials. Node 24+, no dependencies. Local 46/46 agent tests and 4/4 existing evaluation-gate tests passed; strict TypeScript also passed using installed compiler.
@@ -121,7 +140,6 @@ The [mobile lab index](mobile-testing/labs.json) now contains 40 labs: 2 origina
 ## Security testing practice
 
 - [Authorization matrix](security/authorization-matrix/README.md) — lesson 432, original synthetic in-memory service and eleven positive/negative policy tests. Locally executed; no real system tested. App publication gated by #65.
-
 
 ## JMeter, Locust and monitoring companions
 

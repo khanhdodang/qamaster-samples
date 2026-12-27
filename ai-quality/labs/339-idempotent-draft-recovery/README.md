@@ -1,5 +1,12 @@
 # 339 — Idempotent agent recovery
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Simulated draft-ticket write commits before timeout; lookup may confirm absent, present or indeterminate.

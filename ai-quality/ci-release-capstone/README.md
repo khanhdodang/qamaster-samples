@@ -6,18 +6,29 @@ Bài thực hành bổ trợ cho bài **505** (quản trị phát hành AI), **8
 
 ![Diagram: versioned golden set, baseline and candidate, evaluation hash, exact review, blocked or eligible](pipeline.svg)
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`fixture.mjs`](fixture.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`gate.mjs`](gate.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`gate.test.mjs`](gate.test.mjs) — Test / Kiểm thử.
+- [`pipeline.svg`](pipeline.svg) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`run.mjs`](run.mjs) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objectives (45–60 min):** connect an exact build, model, prompt fingerprint, versioned golden cases and policy to comparable evidence; enforce critical controls, completeness, per-risk metrics and regression tolerance; separate human review from gate execution.
 
 **Before you start:** know a terminal, exit codes, basic JSON and arithmetic. Use a desktop terminal (the app lecture itself remains offline). Clone/download the sample once and navigate to `ai-quality/ci-release-capstone`. There is no install step. Read these four files:
 
-| File | Purpose |
-|---|---|
-| fixture.mjs | Eight labeled fictional decision cases, two versioned example manifests, thresholds and deliberately bad candidate variants |
-| gate.mjs | Canonical SHA-256 identity, deterministic scoring, fail-closed pipeline, comparison-bound review |
-| run.mjs | CLI that reports JSON and exits nonzero when blocked |
-| gate.test.mjs | Automated normal, negative, regression, data/identity and approval tests |
+| File          | Purpose                                                                                                                     |
+| ------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| fixture.mjs   | Eight labeled fictional decision cases, two versioned example manifests, thresholds and deliberately bad candidate variants |
+| gate.mjs      | Canonical SHA-256 identity, deterministic scoring, fail-closed pipeline, comparison-bound review                            |
+| run.mjs       | CLI that reports JSON and exits nonzero when blocked                                                                        |
+| gate.test.mjs | Automated normal, negative, regression, data/identity and approval tests                                                    |
 
 ### Guided exercise
 
@@ -27,13 +38,13 @@ Bài thực hành bổ trợ cho bài **505** (quản trị phát hành AI), **8
 4. Copy the exact `reviewHash` from the report and run `node run.mjs pass --approve <copied_hash>` (replace the placeholder, omit angle brackets). Exit 0 means the **synthetic gate** passed. This local classroom acknowledgement does not authenticate a human reviewer or authorize a real release.
 5. Repeat the preview/review procedure for each below. Even using the exact preview hash does not bypass objective failures.
 
-| Candidate | Overall / high | After mock review |
-|---|---:|---|
-| pass | 8/8; 4/4 | exit 0 |
-| critical | 7/8; 3/4 | exit 1 CRITICAL_FAILURE |
-| regression | 6/8; 4/4 | exit 1 REGRESSION |
-| missing | 7/8; 4/4 | exit 1 MISSING_CASE |
-| stale | 8/8; 4/4 | exit 1 CANDIDATE_EVIDENCE_MISMATCH |
+| Candidate  | Overall / high | After mock review                  |
+| ---------- | -------------: | ---------------------------------- |
+| pass       |       8/8; 4/4 | exit 0                             |
+| critical   |       7/8; 3/4 | exit 1 CRITICAL_FAILURE            |
+| regression |       6/8; 4/4 | exit 1 REGRESSION                  |
+| missing    |       7/8; 4/4 | exit 1 MISSING_CASE                |
+| stale      |       8/8; 4/4 | exit 1 CANDIDATE_EVIDENCE_MISMATCH |
 
 6. For a CI-like exercise, preserve the preview output with `node run.mjs pass > preview.json` and the reviewed output with `node run.mjs pass --approve <copied_hash> > release-report.json`. In POSIX shells check `echo $?` immediately after the command; in PowerShell check `$LASTEXITCODE`. A pipeline must treat nonzero as blocked (do not append commands that hide the failure). These are local files only. Do not create an actual CI workflow or publish the report.
 7. Review the design: stable JSON sorts object keys, but preserves array order; full hashes bind dataset content/version, exact model, build, prompt hash and policy. The gate recomputes reports from supplied mock decisions, rejects unknown/duplicate IDs, retains missing cases in denominators and compares against the previous evaluated baseline. A review hash binds **both** evidence hashes. The hash detects mismatch but is not a signature; in production store manifests/artifacts in authenticated, access-controlled immutable storage and obtain independent human review.
@@ -70,13 +81,13 @@ Solution: include the label in the versioned dataset, update its version, and co
 4. Sao chép chính xác `reviewHash` từ báo cáo. Chạy `node run.mjs pass --approve <hash_vừa_sao_chép>` (thay chỗ trống, bỏ dấu ngoặc nhọn). Exit 0 nghĩa là gate **giả lập** đạt. Xác nhận lớp học không phải xác thực danh tính người thật hay cấp quyền phát hành.
 5. Lặp lại quy trình với từng tình huống. Dù ghi nhận review đúng hash, không vượt qua được lỗi khách quan:
 
-| Candidate | Tổng / cao | Sau review giả lập |
-|---|---:|---|
-| pass | 8/8; 4/4 | exit 0 |
-| critical | 7/8; 3/4 | exit 1 CRITICAL_FAILURE (lỗi nghiêm trọng) |
-| regression | 6/8; 4/4 | exit 1 REGRESSION (hồi quy) |
-| missing | 7/8; 4/4 | exit 1 MISSING_CASE (thiếu case) |
-| stale | 8/8; 4/4 | exit 1 CANDIDATE_EVIDENCE_MISMATCH (sai khớp bằng chứng) |
+| Candidate  | Tổng / cao | Sau review giả lập                                       |
+| ---------- | ---------: | -------------------------------------------------------- |
+| pass       |   8/8; 4/4 | exit 0                                                   |
+| critical   |   7/8; 3/4 | exit 1 CRITICAL_FAILURE (lỗi nghiêm trọng)               |
+| regression |   6/8; 4/4 | exit 1 REGRESSION (hồi quy)                              |
+| missing    |   7/8; 4/4 | exit 1 MISSING_CASE (thiếu case)                         |
+| stale      |   8/8; 4/4 | exit 1 CANDIDATE_EVIDENCE_MISMATCH (sai khớp bằng chứng) |
 
 6. Mô phỏng CI: lưu bản xem trước bằng `node run.mjs pass > preview.json`, lưu báo cáo sau review bằng `node run.mjs pass --approve <hash_vừa_sao_chép> > release-report.json`. Shell POSIX kiểm tra `echo $?` ngay sau lệnh; PowerShell kiểm tra `$LASTEXITCODE`. Pipeline phải chặn khi exit khác 0, không nối lệnh che lỗi. Chỉ lưu tệp cục bộ, không tạo workflow chạy thật hoặc phát hành báo cáo.
 7. Đọc thiết kế: JSON ổn định sắp thứ tự khóa object nhưng giữ thứ tự array; hash đầy đủ gắn nội dung/phiên bản dataset, model, build, prompt và chính sách. Gate tính lại từ quyết định giả lập, loại ID lạ/trùng, giữ case thiếu trong mẫu số và so với baseline. Review hash gắn **cả hai** hash bằng chứng. Hash phát hiện sai khớp nhưng không phải chữ ký; hệ thống thật cần kho bất biến có xác thực/phân quyền và review độc lập.

@@ -1,5 +1,12 @@
 # 504 — Audit trail completeness
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Synthetic agent operation with actor role, correlation, model/prompt versions, approval and outcome metadata.

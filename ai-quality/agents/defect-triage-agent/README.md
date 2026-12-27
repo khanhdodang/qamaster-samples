@@ -2,6 +2,14 @@
 
 Canonical lesson 826. Node.js 24+, no dependencies. Synthetic BookCart fixture, deterministic planning and mock tools, never a live model or third-party write. Keep the full checkout so ../runtime.ts resolves.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`agent.test.ts`](agent.test.ts) — Test / Kiểm thử.
+- [`agent.ts`](agent.ts) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input:** Rank synthetic defects by severity only when build ID, reproducible steps, expected/actual and safe evidence ID are present. Incomplete and non-reproduced records need review; do not create a real issue.

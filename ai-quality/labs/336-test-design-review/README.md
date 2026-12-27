@@ -1,5 +1,12 @@
 # 336 — AI draft test-design review
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Checkout acceptance criteria require total and duplicate submit, but a draft invents tax rules and omits a duplicate case.

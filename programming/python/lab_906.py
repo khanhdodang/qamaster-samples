@@ -11,7 +11,9 @@ class CheckoutTests(unittest.TestCase):
     def test_valid_quantities(self):
         for q, cents in [(1, 199), (2, 398), (99, 19701)]:
             with self.subTest(q=q):
-                self.assertEqual(checkout(q), {"status": 201, "cents": cents, "orders": 1})
+                self.assertEqual(
+                    checkout(q), {"status": 201, "cents": cents, "orders": 1}
+                )
 
     def test_invalid_quantities(self):
         for q in [-1, 0, 100, True, False, 1.0, 1.5, "2", None, []]:

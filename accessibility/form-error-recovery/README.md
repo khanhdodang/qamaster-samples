@@ -6,6 +6,16 @@ Bài chuẩn **1002 — Kiểm thử phục hồi lỗi biểu mẫu có hướn
 
 ![Workflow: submit, focus summary, correct individual errors, retain data, submit again](flow.svg)
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`flow.svg`](flow.svg) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`form.html`](form.html) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`form.test.mjs`](form.test.mjs) — Test / Kiểm thử.
+- [`package.json`](package.json) — Configuration / Cấu hình.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Learning objectives (35–45 min):** experience a keyboard-only form recovery; verify one label and two independent error associations; focus an error summary after invalid submission without moving focus during editing; preserve an optional note; distinguish browser automation and manual assistive-technology evidence.

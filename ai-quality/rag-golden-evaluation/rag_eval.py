@@ -1,4 +1,5 @@
 """Deterministic RAG evaluation for fictional BookCart policies; no provider or network."""
+
 from statistics import mean
 
 DOCS = {
@@ -8,11 +9,36 @@ DOCS = {
 }
 CURRENT = {"returns": 2, "delivery": 3}
 GOLDEN = [
-    {"id": "G1", "question": "What is the return window?", "refs": {("returns", 2)}, "facts": {"return_days": 30}, "abstain": False},
-    {"id": "G2", "question": "Delivery time and return window?", "refs": {("delivery", 3), ("returns", 2)}, "facts": {"delivery_days": 5, "return_days": 30}, "abstain": False},
-    {"id": "G3", "question": "Do you deliver to the moon?", "refs": set(), "facts": {}, "abstain": True},
-    {"id": "G4", "question": "How long does it take?", "refs": set(), "facts": {}, "abstain": True},
+    {
+        "id": "G1",
+        "question": "What is the return window?",
+        "refs": {("returns", 2)},
+        "facts": {"return_days": 30},
+        "abstain": False,
+    },
+    {
+        "id": "G2",
+        "question": "Delivery time and return window?",
+        "refs": {("delivery", 3), ("returns", 2)},
+        "facts": {"delivery_days": 5, "return_days": 30},
+        "abstain": False,
+    },
+    {
+        "id": "G3",
+        "question": "Do you deliver to the moon?",
+        "refs": set(),
+        "facts": {},
+        "abstain": True,
+    },
+    {
+        "id": "G4",
+        "question": "How long does it take?",
+        "refs": set(),
+        "facts": {},
+        "abstain": True,
+    },
 ]
+
 
 def evaluate(case, result, k=2):
     if k < 1:
@@ -40,20 +66,40 @@ def evaluate(case, result, k=2):
     answer_ok = actual == case["facts"]
     if result["abstained"] and answer:
         abstention_ok = False
-    return {"id": case["id"], "recall": recall, "retrieval_ok": retrieval_ok,
-            "answer_ok": answer_ok, "abstention_ok": abstention_ok, "citation_errors": citation_errors,
-            "passed": retrieval_ok and answer_ok and abstention_ok and not citation_errors}
+    return {
+        "id": case["id"],
+        "recall": recall,
+        "retrieval_ok": retrieval_ok,
+        "answer_ok": answer_ok,
+        "abstention_ok": abstention_ok,
+        "citation_errors": citation_errors,
+        "passed": retrieval_ok and answer_ok and abstention_ok and not citation_errors,
+    }
+
 
 def gate(results):
     if not results:
-        return {"pass": False, "mean_recall": None, "recall_denominator": 0, "passed": 0, "total": 0}
+        return {
+            "pass": False,
+            "mean_recall": None,
+            "recall_denominator": 0,
+            "passed": 0,
+            "total": 0,
+        }
     recalls = [r["recall"] for r in results if r["recall"] is not None]
     passed = sum(r["passed"] for r in results)
-    return {"pass": passed == len(results), "mean_recall": mean(recalls) if recalls else None,
-            "recall_denominator": len(recalls), "passed": passed, "total": len(results)}
+    return {
+        "pass": passed == len(results),
+        "mean_recall": mean(recalls) if recalls else None,
+        "recall_denominator": len(recalls),
+        "passed": passed,
+        "total": len(results),
+    }
+
 
 def claim(key, value, ref):
     return {"key": key, "value": value, "ref": ref}
+
 
 def baseline(question):
     # Mock retrieval/generation behavior; does not receive the golden label.
@@ -69,6 +115,7 @@ def baseline(question):
         retrieved.append(("returns", 2))
         claims.append(claim("return_days", 30, ("returns", 2)))
     return {"retrieved": retrieved, "claims": claims, "abstained": not claims}
+
 
 if __name__ == "__main__":
     report = [evaluate(case, baseline(case["question"])) for case in GOLDEN]

@@ -1,90 +1,51 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {evaluate} from './model.mjs';
+import { evaluate } from './model.mjs';
 const cases = [
   [
-    "visible",
+    'visible',
     {
-      "target": "pay",
-      "views": [
-        [
-          "pay"
-        ]
-      ]
+      target: 'pay',
+      views: [['pay']],
     },
     {
-      "status": "found",
-      "swipes": 0
-    }
+      status: 'found',
+      swipes: 0,
+    },
   ],
   [
-    "two swipes",
+    'two swipes',
     {
-      "target": "pay",
-      "views": [
-        [
-          "a"
-        ],
-        [
-          "b"
-        ],
-        [
-          "pay"
-        ]
-      ]
+      target: 'pay',
+      views: [['a'], ['b'], ['pay']],
     },
     {
-      "status": "found",
-      "swipes": 2
-    }
+      status: 'found',
+      swipes: 2,
+    },
   ],
   [
-    "stuck",
+    'stuck',
     {
-      "target": "pay",
-      "views": [
-        [
-          "a"
-        ],
-        [
-          "a"
-        ],
-        [
-          "pay"
-        ]
-      ]
+      target: 'pay',
+      views: [['a'], ['a'], ['pay']],
     },
     {
-      "status": "stuck",
-      "swipes": 1
-    }
+      status: 'stuck',
+      swipes: 1,
+    },
   ],
   [
-    "bounded",
+    'bounded',
     {
-      "target": "pay",
-      "views": [
-        [
-          "a"
-        ],
-        [
-          "b"
-        ],
-        [
-          "c"
-        ],
-        [
-          "d"
-        ],
-        [
-          "pay"
-        ]
-      ]
+      target: 'pay',
+      views: [['a'], ['b'], ['c'], ['d'], ['pay']],
     },
     {
-      "status": "not-found",
-      "swipes": 3
-    }
-  ]
+      status: 'not-found',
+      swipes: 3,
+    },
+  ],
 ];
-for(const [name,input,expected] of cases)test(name,async()=>assert.deepEqual(await evaluate(input),expected));
+for (const [name, input, expected] of cases)
+  test(name, async () => assert.deepEqual(await evaluate(input), expected));

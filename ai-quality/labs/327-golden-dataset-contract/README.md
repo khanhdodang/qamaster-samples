@@ -1,5 +1,12 @@
 # 327 — Versioned golden cases
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Fictional shipping questions include answerable and unknown cases, source paragraph and two reviewer labels.

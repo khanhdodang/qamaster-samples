@@ -1,5 +1,12 @@
 # 329 — Separate retrieval and answer checks
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Local refund index with one policy and two distractors; generated answers represented by recorded fixtures.

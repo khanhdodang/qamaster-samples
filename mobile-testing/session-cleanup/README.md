@@ -2,6 +2,14 @@
 
 Canonical lesson 725. MIT. Requires Node.js 22+ on a computer; no dependencies, network or native device required. Synthetic model only; no actual Android/iOS or Appium execution. / Bài học chuẩn 725. MIT. Cần Node.js 22+ trên máy tính; không cần phụ thuộc, mạng hay thiết bị native. Chỉ mô hình giả lập; chưa chạy Android/iOS hoặc Appium thật.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`model.mjs`](model.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`model.test.mjs`](model.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input:** Create a session using an injected mock driver, attempt one test, and always close exactly once after successful creation even on assertion failure. Never close an absent session; report close failure separately.

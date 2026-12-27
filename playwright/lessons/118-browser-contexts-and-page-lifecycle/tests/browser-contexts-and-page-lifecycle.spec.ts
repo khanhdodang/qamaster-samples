@@ -4,8 +4,14 @@ import { test, expect, type BrowserContext } from '@playwright/test';
 // unexpected requests. No external server or credentials are needed.
 const origin = 'http://demo.test';
 async function installFixture(context: BrowserContext) {
-  await context.route('**/*', route => {
-    if (!route.request().url().startsWith(origin + '/')) return route.abort();
+  await context.route('**/*', (route) => {
+    if (
+      !route
+        .request()
+        .url()
+        .startsWith(origin + '/')
+    )
+      return route.abort();
     return route.fulfill({
       contentType: 'text/html',
       body: '<!doctype html><html lang="en"><head><title>Context demo</title></head><body><h1>Context demo</h1></body></html>',
@@ -13,7 +19,9 @@ async function installFixture(context: BrowserContext) {
   });
 }
 
-test('context boundaries isolate state; pages in one context share state and close together', async ({ browser }) => {
+test('context boundaries isolate state; pages in one context share state and close together', async ({
+  browser,
+}) => {
   const first = await browser.newContext();
   try {
     await installFixture(first);
@@ -28,17 +36,23 @@ test('context boundaries isolate state; pages in one context share state and clo
       const peer = await first.newPage();
       await peer.goto(origin + '/');
       expect(await peer.evaluate(() => localStorage.getItem('demo-user'))).toBe('alpha');
-      expect((await first.cookies(origin)).find(cookie => cookie.name === 'demo-session')?.value).toBe('alpha');
+      expect(
+        (await first.cookies(origin)).find((cookie) => cookie.name === 'demo-session')?.value,
+      ).toBe('alpha');
 
       const isolated = await other.newPage();
       await isolated.goto(origin + '/');
       expect(await isolated.evaluate(() => localStorage.getItem('demo-user'))).toBeNull();
-      expect((await other.cookies(origin)).some(cookie => cookie.name === 'demo-session')).toBe(false);
+      expect((await other.cookies(origin)).some((cookie) => cookie.name === 'demo-session')).toBe(
+        false,
+      );
       await isolated.evaluate(() => localStorage.setItem('demo-user', 'beta'));
       await other.addCookies([{ name: 'demo-session', value: 'beta', url: origin }]);
       expect(await isolated.evaluate(() => localStorage.getItem('demo-user'))).toBe('beta');
       expect(await peer.evaluate(() => localStorage.getItem('demo-user'))).toBe('alpha');
-      expect((await first.cookies(origin)).find(cookie => cookie.name === 'demo-session')?.value).toBe('alpha');
+      expect(
+        (await first.cookies(origin)).find((cookie) => cookie.name === 'demo-session')?.value,
+      ).toBe('alpha');
 
       // Closing one page does not end its context or the other context.
       await original.close();

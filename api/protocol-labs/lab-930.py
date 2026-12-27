@@ -1,16 +1,18 @@
 """Trusted local WSDL 1.1 interface fragment, not full WSDL/XSD validation."""
+
 import io
 import re
 import xml.etree.ElementTree as ET
 
 W = "http://schemas.xmlsoap.org/wsdl/"
 NS = "urn:bookstore"
-WSDL = f'''<w:definitions xmlns:w="{W}" xmlns:tns="{NS}" targetNamespace="{NS}">
+WSDL = f"""<w:definitions xmlns:w="{W}" xmlns:tns="{NS}" targetNamespace="{NS}">
   <w:message name="GetOrderRequest"/><w:message name="GetOrderResponse"/>
   <w:portType name="Orders"><w:operation name="GetOrder">
     <w:input message="tns:GetOrderRequest"/><w:output message="tns:GetOrderResponse"/>
   </w:operation></w:portType>
-</w:definitions>'''
+</w:definitions>"""
+
 
 def parse_scopes(text):
     # This exercise accepts only trusted small fixtures; no schema imports or network.
@@ -18,7 +20,9 @@ def parse_scopes(text):
         raise ValueError("DTD/entity declaration not allowed")
     pending, stack, scopes = [], [], {}
     root = None
-    for event, value in ET.iterparse(io.StringIO(text), events=("start-ns", "start", "end")):
+    for event, value in ET.iterparse(
+        io.StringIO(text), events=("start-ns", "start", "end")
+    ):
         if event == "start-ns":
             pending.append(value)
         elif event == "start":
@@ -33,6 +37,7 @@ def parse_scopes(text):
             stack.pop()
     return root, scopes
 
+
 def resolve_qname(value, scope):
     if not value or value.count(":") > 1:
         raise ValueError("invalid QName")
@@ -42,6 +47,7 @@ def resolve_qname(value, scope):
     if not name or (separator and (not prefix or prefix not in scope)):
         raise ValueError("unbound QName")
     return scope.get(prefix, ""), name
+
 
 def check_contract(text):
     root, scopes = parse_scopes(text)
@@ -71,6 +77,7 @@ def check_contract(text):
         if messages.count(expected) != 1:
             errors.append(f"{expected} declaration missing or ambiguous")
     return errors
+
 
 if __name__ == "__main__":
     errors = check_contract(WSDL)

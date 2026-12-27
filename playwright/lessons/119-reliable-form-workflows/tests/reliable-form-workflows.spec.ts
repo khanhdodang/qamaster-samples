@@ -44,7 +44,9 @@ async function openForm(page: Page) {
   await expect(page.getByRole('status')).toHaveText('Not submitted');
 }
 
-test('invalid form shows field errors, then valid correction submits the exact input', async ({ page }) => {
+test('invalid form shows field errors, then valid correction submits the exact input', async ({
+  page,
+}) => {
   await openForm(page);
   const email = page.getByRole('textbox', { name: 'Email' });
   const quantity = page.getByRole('spinbutton', { name: 'Quantity' });
@@ -66,7 +68,9 @@ test('invalid form shows field errors, then valid correction submits the exact i
   await expect(email).toHaveAttribute('aria-invalid', 'false');
   await expect(quantity).toHaveAttribute('aria-invalid', 'false');
   await expect(page.getByText('Enter a valid email address.', { exact: true })).toHaveCount(0);
-  await expect(page.getByText('Choose a whole number from 1 to 5.', { exact: true })).toHaveCount(0);
+  await expect(page.getByText('Choose a whole number from 1 to 5.', { exact: true })).toHaveCount(
+    0,
+  );
   await expect(page.getByRole('status')).toHaveText('Order accepted: learner@example.invalid × 2');
 });
 

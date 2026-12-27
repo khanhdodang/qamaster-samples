@@ -1,5 +1,12 @@
 # 491 — Human rubric calibration
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Six hand-labeled support responses, with critical unsupported promise and safe refusal anchors.

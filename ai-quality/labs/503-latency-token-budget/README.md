@@ -1,5 +1,12 @@
 # 503 — Latency and token-cost budget
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Recorded durations and input/output token counts; explicitly fictional prices per thousand tokens.

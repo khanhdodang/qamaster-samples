@@ -6,7 +6,10 @@ export function evaluateThresholds(metrics, rules) {
     if (!['<', '<='].includes(rule.op)) throw new Error(`unsupported operator ${rule.op}`);
     const row = metrics[rule.metric];
     const actual = row ? row[rule.stat] : undefined;
-    if (typeof actual !== 'number') { failures.push({ metric: rule.metric, reason: 'missing' }); continue; }
+    if (typeof actual !== 'number') {
+      failures.push({ metric: rule.metric, reason: 'missing' });
+      continue;
+    }
     const ok = rule.op === '<' ? actual < rule.value : actual <= rule.value;
     if (!ok) failures.push({ metric: rule.metric, reason: 'exceeded', actual, limit: rule.value });
   }

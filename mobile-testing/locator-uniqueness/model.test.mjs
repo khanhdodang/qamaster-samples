@@ -1,68 +1,69 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {evaluate} from './model.mjs';
+import { evaluate } from './model.mjs';
 const cases = [
   [
-    "localized",
+    'localized',
     {
-      "id": "checkout",
-      "elements": [
+      id: 'checkout',
+      elements: [
         {
-          "id": "checkout",
-          "label": "Thanh toán",
-          "visible": true,
-          "enabled": true
-        }
-      ]
+          id: 'checkout',
+          label: 'Thanh toán',
+          visible: true,
+          enabled: true,
+        },
+      ],
     },
-    "ready"
+    'ready',
   ],
   [
-    "missing",
+    'missing',
     {
-      "id": "checkout",
-      "elements": [
+      id: 'checkout',
+      elements: [
         {
-          "id": "cart",
-          "visible": true,
-          "enabled": true
-        }
-      ]
+          id: 'cart',
+          visible: true,
+          enabled: true,
+        },
+      ],
     },
-    "missing"
+    'missing',
   ],
   [
-    "duplicate",
+    'duplicate',
     {
-      "id": "checkout",
-      "elements": [
+      id: 'checkout',
+      elements: [
         {
-          "id": "checkout",
-          "visible": true,
-          "enabled": true
+          id: 'checkout',
+          visible: true,
+          enabled: true,
         },
         {
-          "id": "checkout",
-          "visible": false,
-          "enabled": true
-        }
-      ]
+          id: 'checkout',
+          visible: false,
+          enabled: true,
+        },
+      ],
     },
-    "duplicate"
+    'duplicate',
   ],
   [
-    "disabled",
+    'disabled',
     {
-      "id": "checkout",
-      "elements": [
+      id: 'checkout',
+      elements: [
         {
-          "id": "checkout",
-          "visible": true,
-          "enabled": false
-        }
-      ]
+          id: 'checkout',
+          visible: true,
+          enabled: false,
+        },
+      ],
     },
-    "not-interactable"
-  ]
+    'not-interactable',
+  ],
 ];
-for(const [name,input,expected] of cases)test(name,async()=>assert.deepEqual(await evaluate(input),expected));
+for (const [name, input, expected] of cases)
+  test(name, async () => assert.deepEqual(await evaluate(input), expected));

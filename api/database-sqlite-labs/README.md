@@ -48,9 +48,9 @@ Exercise and solution: Add a payment to O3 and expect only O2 to violate the sin
 
 Bài tập và lời giải: Thêm thanh toán cho O3 và kỳ vọng chỉ O2 vi phạm chính sách một lần thanh toán.
 
-Troubleshooting and scope: COUNT(p.id) counts actual payment matches; COUNT(*) on a LEFT JOIN can miscount a missing payment.
+Troubleshooting and scope: COUNT(p.id) counts actual payment matches; COUNT(\*) on a LEFT JOIN can miscount a missing payment.
 
-Khắc phục và phạm vi: COUNT(p.id) đếm khoản thanh toán khớp thực; COUNT(*) trên LEFT JOIN có thể đếm nhầm khi thiếu thanh toán.
+Khắc phục và phạm vi: COUNT(p.id) đếm khoản thanh toán khớp thực; COUNT(\*) trên LEFT JOIN có thể đếm nhầm khi thiếu thanh toán.
 
 ## 299 — Aggregate reconciliation / Đối soát tổng hợp
 
@@ -244,3 +244,9 @@ Troubleshooting and scope: Review exceptions and SQL evidence, not just totals. 
 
 Khắc phục và phạm vi: Rà ngoại lệ và bằng chứng SQL, không chỉ tổng tiền. Đơn vị nguyên nhỏ nhất và quy tắc trạng thái giả lập không là kế toán production.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`test_database_labs.py`](test_database_labs.py) — Test / Kiểm thử.
+<!-- sample-project-files:end -->

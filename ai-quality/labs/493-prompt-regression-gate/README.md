@@ -1,5 +1,12 @@
 # 493 — Prompt regression harness
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Baseline and candidate response outcomes for fixed checkout cases, with critical duplicate-charge case.

@@ -1,5 +1,12 @@
 # 494 — Paired model upgrade comparison
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Fixed model-v1 and model-v2 outcomes on same four evidence cases.

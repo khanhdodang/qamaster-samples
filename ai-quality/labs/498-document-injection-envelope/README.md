@@ -1,5 +1,12 @@
 # 498 — Untrusted input variant envelope
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Synthetic document, HTML fragment, and mocked tool result contain inert instruction-like markers.

@@ -5,5 +5,5 @@ export function isRegression({ baseline, candidate, minRelativeIncrease = 0.1 })
   const mean = baseline.reduce((s, v) => s + v, 0) / baseline.length;
   const bandTop = Math.max(...baseline);
   const floor = Math.max(bandTop, mean * (1 + minRelativeIncrease));
-  return candidate.every(v => v > floor);
+  return candidate.every((v) => v > floor);
 }

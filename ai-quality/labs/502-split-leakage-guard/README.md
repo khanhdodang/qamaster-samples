@@ -1,5 +1,12 @@
 # 502 — Evaluation dataset leakage guard
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Train and evaluation rows share exact normalized text or synthetic lineage IDs, including variants.

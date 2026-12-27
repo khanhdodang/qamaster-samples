@@ -5,22 +5,25 @@ This supplement retains the original trusted XML replay labs in the parent folde
 Bài bổ sung giữ mẫu phát lại XML tin cậy gốc ở thư mục cha. Zeep phân tích tài liệu WSDL 1.1 cục bộ thật, giải quyết import Orders XSD, tạo client từ từng binding document/literal và gọi endpoint HTTP loopback giả lập. lxml kiểm element request/response/chi tiết fault theo XSD đã import. Fixture chỉ đọc, chỉ biết đơn O-1 tổng 19,40. Không gọi endpoint ngoài, không kiểm xác thực, thông tin xác thực, đơn hàng thật, bảo mật parser production hay tuân thủ đầy đủ chuẩn WSDL. SOAP 1.2 trả HTTP 400 khi từ chối là chính sách fixture, không phải quy tắc phổ quát.
 
 ## Setup / Chuẩn bị
+
 Python 3.11+; use a virtual environment. From this directory run:
+
 ```sh
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest -v test_soap_labs.py
 ```
+
 On Windows use `.venv\Scripts\activate`. The first install uses the configured Python package index; subsequent runs use local files and an ephemeral 127.0.0.1 port, with proxy environment disabled; never point the tests at external service addresses. Run the individual command in the activated environment. Expected all seven tests pass. Do not use Python -O.
 
 Python 3.11+; dùng môi trường ảo và chạy lệnh trên tại thư mục này. Windows dùng `.venv\Scripts\activate`. Chỉ lần cài đặt tải phụ thuộc từ index Python đã cấu hình; các lần chạy sau dùng tệp cục bộ và cổng 127.0.0.1 tạm, tắt proxy môi trường; không hướng test vào dịch vụ ngoài. Chạy lệnh riêng trong môi trường đã kích hoạt. Kỳ vọng cả bảy test đạt. Không dùng Python -O.
 
-| Lecture / Bài | Command / Lệnh | Expected / Kỳ vọng |
-|---|---|---|
-| 928 | `python -m unittest -v -k 928 test_soap_labs.py` | 2 passing tests / 2 test đạt |
-| 929 | `python -m unittest -v -k 929 test_soap_labs.py` | 2 passing tests / 2 test đạt |
-| 930 | `python -m unittest -v -k 930 test_soap_labs.py` | 3 passing tests / 3 test đạt |
+| Lecture / Bài | Command / Lệnh                                   | Expected / Kỳ vọng           |
+| ------------- | ------------------------------------------------ | ---------------------------- |
+| 928           | `python -m unittest -v -k 928 test_soap_labs.py` | 2 passing tests / 2 test đạt |
+| 929           | `python -m unittest -v -k 929 test_soap_labs.py` | 2 passing tests / 2 test đạt |
+| 930           | `python -m unittest -v -k 930 test_soap_labs.py` | 3 passing tests / 3 test đạt |
 
 ## 928 — SOAP 1.1 namespaces and schema / Namespace và schema SOAP 1.1
 
@@ -48,3 +51,13 @@ Nạp WSDL thực giải quyết orders.xsd cục bộ, cả hai binding SOAP v�
 - ImportError: kích hoạt venv và cài requirements đã ghim.
 - Lỗi XMLSchema hoặc Zeep: xem vị trí orders.xsd cục bộ, URI QName, trường bắt buộc, kiểu thập phân và binding/operation trước sửa client.
 - Connection refused: test tự khởi động fixture loopback. Kiểm quyền loopback cục bộ; không thay thành endpoint SOAP bên ngoài.
+
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`orders.wsdl`](orders.wsdl) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`orders.xsd`](orders.xsd) — Fixture or asset / Fixture hoặc tài nguyên.
+- [`requirements.txt`](requirements.txt) — Configuration / Cấu hình.
+- [`test_soap_labs.py`](test_soap_labs.py) — Test / Kiểm thử.
+<!-- sample-project-files:end -->

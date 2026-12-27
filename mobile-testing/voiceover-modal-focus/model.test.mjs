@@ -1,65 +1,43 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {evaluate} from './model.mjs';
+import { evaluate } from './model.mjs';
 const cases = [
   [
-    "pass",
+    'pass',
     {
-      "openFocus": "Discount code",
-      "sequence": [
-        "Discount code",
-        "Apply",
-        "Cancel"
-      ],
-      "closeFocus": "Apply discount"
+      openFocus: 'Discount code',
+      sequence: ['Discount code', 'Apply', 'Cancel'],
+      closeFocus: 'Apply discount',
     },
-    []
+    [],
   ],
   [
-    "background",
+    'background',
     {
-      "openFocus": "Discount code",
-      "sequence": [
-        "Discount code",
-        "Apply",
-        "Cancel",
-        "Cart total"
-      ],
-      "closeFocus": "Apply discount"
+      openFocus: 'Discount code',
+      sequence: ['Discount code', 'Apply', 'Cancel', 'Cart total'],
+      closeFocus: 'Apply discount',
     },
-    [
-      "containment"
-    ]
+    ['containment'],
   ],
   [
-    "wrong entry",
+    'wrong entry',
     {
-      "openFocus": "Apply",
-      "sequence": [
-        "Discount code",
-        "Apply",
-        "Cancel"
-      ],
-      "closeFocus": "Apply discount"
+      openFocus: 'Apply',
+      sequence: ['Discount code', 'Apply', 'Cancel'],
+      closeFocus: 'Apply discount',
     },
-    [
-      "entry"
-    ]
+    ['entry'],
   ],
   [
-    "wrong restore",
+    'wrong restore',
     {
-      "openFocus": "Discount code",
-      "sequence": [
-        "Discount code",
-        "Apply",
-        "Cancel"
-      ],
-      "closeFocus": "Cart total"
+      openFocus: 'Discount code',
+      sequence: ['Discount code', 'Apply', 'Cancel'],
+      closeFocus: 'Cart total',
     },
-    [
-      "restore"
-    ]
-  ]
+    ['restore'],
+  ],
 ];
-for(const [name,input,expected] of cases)test(name,async()=>assert.deepEqual(await evaluate(input),expected));
+for (const [name, input, expected] of cases)
+  test(name, async () => assert.deepEqual(await evaluate(input), expected));

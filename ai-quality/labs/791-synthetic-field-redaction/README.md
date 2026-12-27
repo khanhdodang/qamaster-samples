@@ -1,5 +1,12 @@
 # 791 — Privacy redaction of synthetic fields
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Fake order ID, address, email and session cookie in deliberately structured local records.

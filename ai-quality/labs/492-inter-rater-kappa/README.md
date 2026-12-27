@@ -1,5 +1,12 @@
 # 492 — Inter-rater agreement and kappa
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab.test.mjs`](lab.test.mjs) — Test / Kiểm thử.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input.** Two raters classify six identical response IDs with pass/fail labels.

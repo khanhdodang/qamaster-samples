@@ -10,3 +10,15 @@ Node.js 20+, không phụ thuộc/mạng. Chạy từng mô hình theo ID 1033�
 - 1036: Design error-guessing tests from a defect history / Thiết kế test error guessing từ lịch sử lỗi
 - 1037: Build a checklist-based test for checkout readiness / Xây test theo checklist cho sẵn sàng checkout
 - 1038: Design user acceptance evidence and business sign-off criteria / Thiết kế bằng chứng nghiệm thu người dùng và tiêu chí sign-off nghiệp vụ
+
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`lab-1033.mjs`](lab-1033.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1034.mjs`](lab-1034.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1035.mjs`](lab-1035.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1036.mjs`](lab-1036.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1037.mjs`](lab-1037.mjs) — Source or reference / Mã hoặc tài liệu.
+- [`lab-1038.mjs`](lab-1038.mjs) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->

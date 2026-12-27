@@ -2,6 +2,14 @@
 
 Canonical lesson 804. Node.js 24+, no dependencies. Synthetic BookCart fixture, deterministic planning and mock tools, never a live model or third-party write. Keep the full checkout so ../runtime.ts resolves.
 
+## Project files / Tệp dự án
+
+<!-- sample-project-files:start -->
+
+- [`agent.test.ts`](agent.test.ts) — Test / Kiểm thử.
+- [`agent.ts`](agent.ts) — Source or reference / Mã hoặc tài liệu.
+<!-- sample-project-files:end -->
+
 ## English
 
 **Objective and input:** BookCart requirement records use stable IDs, textual requirements and explicit acceptance checks. Flag missing checks and vague terms (fast, easy, seamless, appropriate); cite the exact requirement ID rather than inventing rules.

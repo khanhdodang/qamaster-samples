@@ -1,58 +1,59 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {evaluate} from './model.mjs';
+import { evaluate } from './model.mjs';
 const cases = [
   [
-    "deadline inclusive",
+    'deadline inclusive',
     [
       {
-        "ms": 0,
-        "displayed": false,
-        "enabled": false
+        ms: 0,
+        displayed: false,
+        enabled: false,
       },
       {
-        "ms": 2000,
-        "displayed": true,
-        "enabled": true
-      }
+        ms: 2000,
+        displayed: true,
+        enabled: true,
+      },
     ],
     {
-      "readyAt": 2000
-    }
+      readyAt: 2000,
+    },
   ],
   [
-    "late",
+    'late',
     [
       {
-        "ms": 2001,
-        "displayed": true,
-        "enabled": true
-      }
+        ms: 2001,
+        displayed: true,
+        enabled: true,
+      },
     ],
-    "timeout"
+    'timeout',
   ],
   [
-    "disabled",
+    'disabled',
     [
       {
-        "ms": 100,
-        "displayed": true,
-        "enabled": false
-      }
+        ms: 100,
+        displayed: true,
+        enabled: false,
+      },
     ],
-    "timeout"
+    'timeout',
   ],
   [
-    "unordered",
+    'unordered',
     [
       {
-        "ms": 500
+        ms: 500,
       },
       {
-        "ms": 100
-      }
+        ms: 100,
+      },
     ],
-    "invalid"
-  ]
+    'invalid',
+  ],
 ];
-for(const [name,input,expected] of cases)test(name,async()=>assert.deepEqual(await evaluate(input),expected));
+for (const [name, input, expected] of cases)
+  test(name, async () => assert.deepEqual(await evaluate(input), expected));
