@@ -1,0 +1,1 @@
+{"name":"qamaster-cypress-intercepts","private":true,"scripts":{"serve":"node server.cjs","test":"cypress run --headless --browser electron"},"devDependencies":{"cypress":"16.7.0"}}

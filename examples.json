@@ -728,5 +728,95 @@
     "language": "typescript",
     "runCommand": "npx playwright test",
     "license": "MIT"
+  },
+  {
+    "id": "modern-practical-1043",
+    "academy": "api",
+    "lessonId": 1043,
+    "path": "api/modern-protocols/1043-grpc-unary",
+    "language": "python",
+    "runCommand": "python -m pytest -q",
+    "license": "MIT"
+  },
+  {
+    "id": "modern-practical-1044",
+    "academy": "api",
+    "lessonId": 1044,
+    "path": "api/modern-protocols/1044-websocket-events",
+    "language": "javascript",
+    "runCommand": "npm test",
+    "license": "MIT"
+  },
+  {
+    "id": "modern-practical-1045",
+    "academy": "api",
+    "lessonId": 1045,
+    "path": "api/modern-protocols/1045-sse-resume",
+    "language": "javascript",
+    "runCommand": "node --test lab.test.mjs",
+    "license": "MIT"
+  },
+  {
+    "id": "modern-practical-1046",
+    "academy": "programming",
+    "lessonId": 1046,
+    "path": "automation/framework-labs/1046-selenium-waits",
+    "language": "python",
+    "runCommand": "python -m pytest -q",
+    "license": "MIT"
+  },
+  {
+    "id": "modern-practical-1047",
+    "academy": "programming",
+    "lessonId": 1047,
+    "path": "automation/framework-labs/1047-cypress-intercepts",
+    "language": "javascript",
+    "runCommand": "npm test",
+    "license": "MIT"
+  },
+  {
+    "id": "modern-practical-1048",
+    "academy": "programming",
+    "lessonId": 1048,
+    "path": "automation/framework-labs/1048-pytest-parametrize",
+    "language": "python",
+    "runCommand": "python -m pytest -q",
+    "license": "MIT"
+  },
+  {
+    "id": "modern-practical-1049",
+    "academy": "programming",
+    "lessonId": 1049,
+    "path": "automation/framework-labs/1049-rest-assured-contract",
+    "language": "java",
+    "runCommand": "mvn test",
+    "license": "MIT"
+  },
+  {
+    "id": "modern-practical-1050",
+    "academy": "ai-quality",
+    "lessonId": 1050,
+    "path": "ai-quality/labs/1050-image-localization",
+    "language": "javascript",
+    "runCommand": "node --test lab.test.mjs",
+    "license": "MIT"
+  },
+  {
+    "id": "modern-practical-1051",
+    "academy": "ai-quality",
+    "lessonId": 1051,
+    "path": "ai-quality/labs/1051-document-evidence",
+    "language": "javascript",
+    "runCommand": "node --test lab.test.mjs",
+    "license": "MIT"
+  },
+  {
+    "id": "modern-practical-1052",
+    "academy": "ai-quality",
+    "lessonId": 1052,
+    "path": "ai-quality/labs/1052-voice-transcript",
+    "language": "javascript",
+    "runCommand": "node --test lab.test.mjs",
+    "license": "MIT"
   }
 ]
