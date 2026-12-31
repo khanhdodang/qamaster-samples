@@ -1,0 +1,1 @@
+{"name":"qamaster-websocket-events","private":true,"type":"module","scripts":{"test":"node --test lab.test.mjs"},"dependencies":{"ws":"8.23.4"}}

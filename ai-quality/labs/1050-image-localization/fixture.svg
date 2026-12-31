@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="120" viewBox="0 0 200 120">
+  <title>Synthetic catalog label on a 200 by 120 canvas</title>
+  <rect width="200" height="120" fill="#eef4f6"/>
+  <rect x="20" y="20" width="80" height="40" rx="0" fill="#327a83"/>
+  <text x="30" y="45" font-size="15" fill="#fff">BOOK-1</text>
+  <rect x="120" y="70" width="60" height="25" fill="#bccbd3"/>
+</svg>
