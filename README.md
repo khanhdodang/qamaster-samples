@@ -2,6 +2,12 @@
 
 Runnable sample projects for the QA Masterclass app, kept in one public repository with one directory per academy. Every sample is original work and is covered by the MIT license in [LICENSE](LICENSE).
 
+## Try a free Playwright lab / Thử bài thực hành Playwright miễn phí
+
+[Practice accessible locators and selector contracts](https://github.com/khanhdodang/qamaster-samples/blob/main/playwright/lessons/116-accessible-locators-and-selector-contracts/README.md).
+
+**Continue learning free / Học tiếp miễn phí:** [Google Play](https://play.google.com/store/apps/details?id=store.qamaster) · [App Store](https://apps.apple.com/app/id6852329428).
+
 ## Layout
 
 ```
